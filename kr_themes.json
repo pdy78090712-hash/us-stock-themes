@@ -1,0 +1,908 @@
+[
+  {
+    "id": "kr_1",
+    "market": "KR",
+    "emoji": "💾",
+    "name": "반도체",
+    "desc": "3개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "000660.KS",
+        "name": "SK하이닉스"
+      },
+      {
+        "symbol": "005930.KS",
+        "name": "삼성전자"
+      },
+      {
+        "symbol": "402340.KS",
+        "name": "SK스퀘어"
+      }
+    ]
+  },
+  {
+    "id": "kr_2",
+    "market": "KR",
+    "emoji": "🔧",
+    "name": "반도체 소부장",
+    "desc": "10개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "036930.KQ",
+        "name": "주성엔지니어링"
+      },
+      {
+        "symbol": "240810.KQ",
+        "name": "원익IPS"
+      },
+      {
+        "symbol": "080220.KQ",
+        "name": "제주반도체"
+      },
+      {
+        "symbol": "042700.KS",
+        "name": "한미반도체"
+      },
+      {
+        "symbol": "007660.KS",
+        "name": "이수페타시스"
+      },
+      {
+        "symbol": "353200.KS",
+        "name": "대덕전자"
+      },
+      {
+        "symbol": "222800.KQ",
+        "name": "심텍"
+      },
+      {
+        "symbol": "095610.KQ",
+        "name": "테스"
+      },
+      {
+        "symbol": "323280.KQ",
+        "name": "태성"
+      },
+      {
+        "symbol": "356860.KQ",
+        "name": "티엘비"
+      }
+    ]
+  },
+  {
+    "id": "kr_3",
+    "market": "KR",
+    "emoji": "⚡",
+    "name": "변압&전선",
+    "desc": "7개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "267260.KS",
+        "name": "HD현대일렉트릭"
+      },
+      {
+        "symbol": "298040.KS",
+        "name": "효성중공업"
+      },
+      {
+        "symbol": "010120.KS",
+        "name": "LS ELECTRIC"
+      },
+      {
+        "symbol": "062040.KS",
+        "name": "산일전기"
+      },
+      {
+        "symbol": "000500.KS",
+        "name": "가온전선"
+      },
+      {
+        "symbol": "006340.KS",
+        "name": "대원전선"
+      },
+      {
+        "symbol": "024840.KQ",
+        "name": "KBI메탈"
+      }
+    ]
+  },
+  {
+    "id": "kr_4",
+    "market": "KR",
+    "emoji": "🔋",
+    "name": "MLCC",
+    "desc": "3개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "009150.KS",
+        "name": "삼성전기"
+      },
+      {
+        "symbol": "001820.KS",
+        "name": "삼화콘덴서"
+      },
+      {
+        "symbol": "011070.KS",
+        "name": "LG이노텍"
+      }
+    ]
+  },
+  {
+    "id": "kr_5",
+    "market": "KR",
+    "emoji": "🤖",
+    "name": "로봇",
+    "desc": "14개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "319400.KQ",
+        "name": "현대무벡스"
+      },
+      {
+        "symbol": "108490.KQ",
+        "name": "로보티즈"
+      },
+      {
+        "symbol": "058610.KQ",
+        "name": "에스피지"
+      },
+      {
+        "symbol": "090360.KQ",
+        "name": "로보스타"
+      },
+      {
+        "symbol": "466100.KQ",
+        "name": "클로봇"
+      },
+      {
+        "symbol": "125490.KQ",
+        "name": "한라캐스트"
+      },
+      {
+        "symbol": "448900.KQ",
+        "name": "한국피아이엠"
+      },
+      {
+        "symbol": "437730.KQ",
+        "name": "삼현"
+      },
+      {
+        "symbol": "030530.KQ",
+        "name": "원익홀딩스"
+      },
+      {
+        "symbol": "101170.KQ",
+        "name": "우림피티에스"
+      },
+      {
+        "symbol": "277810.KQ",
+        "name": "레인보우로보틱스"
+      },
+      {
+        "symbol": "484810.KQ",
+        "name": "티엑스알로보틱스"
+      },
+      {
+        "symbol": "270660.KQ",
+        "name": "에브리봇"
+      },
+      {
+        "symbol": "264850.KQ",
+        "name": "이랜시스"
+      }
+    ]
+  },
+  {
+    "id": "kr_6",
+    "market": "KR",
+    "emoji": "🔌",
+    "name": "이차전지&ESS",
+    "desc": "6개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "373220.KS",
+        "name": "LG에너지솔루션"
+      },
+      {
+        "symbol": "006400.KS",
+        "name": "삼성SDI"
+      },
+      {
+        "symbol": "003670.KS",
+        "name": "포스코퓨처엠"
+      },
+      {
+        "symbol": "086520.KQ",
+        "name": "에코프로"
+      },
+      {
+        "symbol": "247540.KQ",
+        "name": "에코프로비엠"
+      },
+      {
+        "symbol": "178320.KQ",
+        "name": "서진시스템"
+      }
+    ]
+  },
+  {
+    "id": "kr_7",
+    "market": "KR",
+    "emoji": "💊",
+    "name": "바이오",
+    "desc": "11개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "141080.KQ",
+        "name": "리가켐바이오"
+      },
+      {
+        "symbol": "196170.KQ",
+        "name": "알테오젠"
+      },
+      {
+        "symbol": "298380.KQ",
+        "name": "에이비엘바이오"
+      },
+      {
+        "symbol": "476830.KQ",
+        "name": "알지노믹스"
+      },
+      {
+        "symbol": "0009K0.KQ",
+        "name": "에임드바이오"
+      },
+      {
+        "symbol": "237690.KQ",
+        "name": "에스티팜"
+      },
+      {
+        "symbol": "347850.KQ",
+        "name": "디앤디파마텍"
+      },
+      {
+        "symbol": "310210.KQ",
+        "name": "보로노이"
+      },
+      {
+        "symbol": "290650.KQ",
+        "name": "엘앤씨바이오"
+      },
+      {
+        "symbol": "226950.KQ",
+        "name": "올릭스"
+      },
+      {
+        "symbol": "456160.KQ",
+        "name": "지투지바이오"
+      }
+    ]
+  },
+  {
+    "id": "kr_8",
+    "market": "KR",
+    "emoji": "☢️",
+    "name": "원전",
+    "desc": "9개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "034020.KS",
+        "name": "두산에너빌리티"
+      },
+      {
+        "symbol": "052690.KS",
+        "name": "한전기술"
+      },
+      {
+        "symbol": "000720.KS",
+        "name": "현대건설"
+      },
+      {
+        "symbol": "032820.KQ",
+        "name": "우리기술"
+      },
+      {
+        "symbol": "083650.KQ",
+        "name": "비에이치아이"
+      },
+      {
+        "symbol": "044490.KQ",
+        "name": "태웅"
+      },
+      {
+        "symbol": "006910.KQ",
+        "name": "보성파워텍"
+      },
+      {
+        "symbol": "130660.KS",
+        "name": "한전산업"
+      },
+      {
+        "symbol": "046120.KQ",
+        "name": "오르비텍"
+      }
+    ]
+  },
+  {
+    "id": "kr_9",
+    "market": "KR",
+    "emoji": "🚢",
+    "name": "조선",
+    "desc": "11개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "329180.KS",
+        "name": "HD현대중공업"
+      },
+      {
+        "symbol": "042660.KS",
+        "name": "한화오션"
+      },
+      {
+        "symbol": "010140.KS",
+        "name": "삼성중공업"
+      },
+      {
+        "symbol": "009540.KS",
+        "name": "HD한국조선해양"
+      },
+      {
+        "symbol": "097230.KS",
+        "name": "HJ중공업"
+      },
+      {
+        "symbol": "082740.KS",
+        "name": "한화엔진"
+      },
+      {
+        "symbol": "077970.KS",
+        "name": "STX엔진"
+      },
+      {
+        "symbol": "075580.KS",
+        "name": "세진중공업"
+      },
+      {
+        "symbol": "460930.KQ",
+        "name": "현대힘스"
+      },
+      {
+        "symbol": "054540.KQ",
+        "name": "삼영엠텍"
+      },
+      {
+        "symbol": "413630.KQ",
+        "name": "씨피시스템"
+      }
+    ]
+  },
+  {
+    "id": "kr_10",
+    "market": "KR",
+    "emoji": "🛡️",
+    "name": "방산",
+    "desc": "7개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "079550.KS",
+        "name": "LIG디펜스앤에어로스페이스"
+      },
+      {
+        "symbol": "064350.KS",
+        "name": "현대로템"
+      },
+      {
+        "symbol": "272210.KS",
+        "name": "한화시스템"
+      },
+      {
+        "symbol": "012450.KS",
+        "name": "한화에어로스페이스"
+      },
+      {
+        "symbol": "047810.KS",
+        "name": "한국항공우주"
+      },
+      {
+        "symbol": "103140.KS",
+        "name": "풍산"
+      },
+      {
+        "symbol": "010820.KS",
+        "name": "퍼스텍"
+      }
+    ]
+  },
+  {
+    "id": "kr_11",
+    "market": "KR",
+    "emoji": "📡",
+    "name": "광통신",
+    "desc": "9개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "010170.KQ",
+        "name": "대한광통신"
+      },
+      {
+        "symbol": "050890.KQ",
+        "name": "쏠리드"
+      },
+      {
+        "symbol": "218410.KQ",
+        "name": "RFHIC"
+      },
+      {
+        "symbol": "327260.KQ",
+        "name": "RF머트리얼즈"
+      },
+      {
+        "symbol": "138080.KQ",
+        "name": "오이솔루션"
+      },
+      {
+        "symbol": "217590.KS",
+        "name": "티엠씨"
+      },
+      {
+        "symbol": "017900.KS",
+        "name": "광전자"
+      },
+      {
+        "symbol": "069540.KQ",
+        "name": "빛과전자"
+      },
+      {
+        "symbol": "046970.KQ",
+        "name": "우리로"
+      }
+    ]
+  },
+  {
+    "id": "kr_12",
+    "market": "KR",
+    "emoji": "🧱",
+    "name": "전고체",
+    "desc": "5개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "006400.KS",
+        "name": "삼성SDI"
+      },
+      {
+        "symbol": "457190.KS",
+        "name": "이수스페셜티케미컬"
+      },
+      {
+        "symbol": "011500.KS",
+        "name": "한농화성"
+      },
+      {
+        "symbol": "281740.KQ",
+        "name": "레이크머티리얼즈"
+      },
+      {
+        "symbol": "222080.KQ",
+        "name": "SFA넥셀"
+      }
+    ]
+  },
+  {
+    "id": "kr_13",
+    "market": "KR",
+    "emoji": "⚛️",
+    "name": "양자",
+    "desc": "3개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "356680.KQ",
+        "name": "엑스게이트"
+      },
+      {
+        "symbol": "456010.KQ",
+        "name": "아이씨티케이"
+      },
+      {
+        "symbol": "158430.KQ",
+        "name": "아톤"
+      }
+    ]
+  },
+  {
+    "id": "kr_14",
+    "market": "KR",
+    "emoji": "🔒",
+    "name": "보안",
+    "desc": "3개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "053800.KQ",
+        "name": "안랩"
+      },
+      {
+        "symbol": "263860.KQ",
+        "name": "지니언스"
+      },
+      {
+        "symbol": "042510.KQ",
+        "name": "라온시큐어"
+      }
+    ]
+  },
+  {
+    "id": "kr_15",
+    "market": "KR",
+    "emoji": "🚀",
+    "name": "우주",
+    "desc": "8개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "347700.KQ",
+        "name": "스피어"
+      },
+      {
+        "symbol": "295310.KQ",
+        "name": "에이치브이엠"
+      },
+      {
+        "symbol": "189300.KQ",
+        "name": "인텔리안테크"
+      },
+      {
+        "symbol": "417010.KQ",
+        "name": "나노팀"
+      },
+      {
+        "symbol": "001430.KS",
+        "name": "세아베스틸지주"
+      },
+      {
+        "symbol": "478340.KQ",
+        "name": "나라스페이스테크놀로지"
+      },
+      {
+        "symbol": "274090.KQ",
+        "name": "켄코아에어로스페이스"
+      },
+      {
+        "symbol": "099320.KQ",
+        "name": "쎄트렉아이"
+      }
+    ]
+  },
+  {
+    "id": "kr_16",
+    "market": "KR",
+    "emoji": "💼",
+    "name": "창투사",
+    "desc": "4개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "100790.KQ",
+        "name": "미래에셋벤처투자"
+      },
+      {
+        "symbol": "289080.KQ",
+        "name": "SV인베스트먼트"
+      },
+      {
+        "symbol": "027360.KQ",
+        "name": "아주IB투자"
+      },
+      {
+        "symbol": "241520.KQ",
+        "name": "DSC인베스트먼트"
+      }
+    ]
+  },
+  {
+    "id": "kr_17",
+    "market": "KR",
+    "emoji": "☀️",
+    "name": "태양광",
+    "desc": "4개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "009830.KS",
+        "name": "한화솔루션"
+      },
+      {
+        "symbol": "322000.KS",
+        "name": "HD현대에너지솔루션"
+      },
+      {
+        "symbol": "010060.KS",
+        "name": "OCI홀딩스"
+      },
+      {
+        "symbol": "475150.KS",
+        "name": "SK이터닉스"
+      }
+    ]
+  },
+  {
+    "id": "kr_18",
+    "market": "KR",
+    "emoji": "🌬️",
+    "name": "풍력",
+    "desc": "2개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "112610.KS",
+        "name": "씨에스윈드"
+      },
+      {
+        "symbol": "100090.KS",
+        "name": "SK오션플랜트"
+      }
+    ]
+  },
+  {
+    "id": "kr_19",
+    "market": "KR",
+    "emoji": "💧",
+    "name": "수소",
+    "desc": "1개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "336260.KS",
+        "name": "두산퓨얼셀"
+      }
+    ]
+  },
+  {
+    "id": "kr_20",
+    "market": "KR",
+    "emoji": "🏗️",
+    "name": "건설&재건",
+    "desc": "5개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "047040.KS",
+        "name": "대우건설"
+      },
+      {
+        "symbol": "028050.KS",
+        "name": "삼성E&A"
+      },
+      {
+        "symbol": "267270.KS",
+        "name": "HD건설기계"
+      },
+      {
+        "symbol": "375500.KS",
+        "name": "DL이앤씨"
+      },
+      {
+        "symbol": "006360.KS",
+        "name": "GS건설"
+      }
+    ]
+  },
+  {
+    "id": "kr_21",
+    "market": "KR",
+    "emoji": "📈",
+    "name": "증권",
+    "desc": "4개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "006800.KS",
+        "name": "미래에셋증권"
+      },
+      {
+        "symbol": "003530.KS",
+        "name": "한화투자증권"
+      },
+      {
+        "symbol": "039490.KS",
+        "name": "키움증권"
+      },
+      {
+        "symbol": "016360.KS",
+        "name": "삼성증권"
+      }
+    ]
+  },
+  {
+    "id": "kr_22",
+    "market": "KR",
+    "emoji": "🏢",
+    "name": "지주사",
+    "desc": "3개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "267250.KS",
+        "name": "HD현대"
+      },
+      {
+        "symbol": "000150.KS",
+        "name": "두산"
+      },
+      {
+        "symbol": "000880.KS",
+        "name": "한화"
+      }
+    ]
+  },
+  {
+    "id": "kr_23",
+    "market": "KR",
+    "emoji": "🪟",
+    "name": "유리기판",
+    "desc": "1개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "011790.KS",
+        "name": "SKC"
+      }
+    ]
+  },
+  {
+    "id": "kr_24",
+    "market": "KR",
+    "emoji": "🪙",
+    "name": "스테이블코인",
+    "desc": "12개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "035420.KS",
+        "name": "NAVER"
+      },
+      {
+        "symbol": "035720.KS",
+        "name": "카카오"
+      },
+      {
+        "symbol": "377300.KS",
+        "name": "카카오페이"
+      },
+      {
+        "symbol": "201490.KQ",
+        "name": "미투온"
+      },
+      {
+        "symbol": "060250.KQ",
+        "name": "NHN KCP"
+      },
+      {
+        "symbol": "294570.KQ",
+        "name": "쿠콘"
+      },
+      {
+        "symbol": "006220.KS",
+        "name": "제주은행"
+      },
+      {
+        "symbol": "234340.KQ",
+        "name": "헥토파이낸셜"
+      },
+      {
+        "symbol": "124500.KQ",
+        "name": "아이티센글로벌"
+      },
+      {
+        "symbol": "163730.KQ",
+        "name": "핑거"
+      },
+      {
+        "symbol": "094480.KQ",
+        "name": "갤럭시아머니트리"
+      },
+      {
+        "symbol": "064260.KQ",
+        "name": "다날"
+      }
+    ]
+  },
+  {
+    "id": "kr_25",
+    "market": "KR",
+    "emoji": "⚙️",
+    "name": "철강",
+    "desc": "3개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "071090.KS",
+        "name": "하이스틸"
+      },
+      {
+        "symbol": "092790.KS",
+        "name": "넥스틸"
+      },
+      {
+        "symbol": "058430.KS",
+        "name": "포스코스틸리온"
+      }
+    ]
+  },
+  {
+    "id": "kr_26",
+    "market": "KR",
+    "emoji": "🎵",
+    "name": "엔터",
+    "desc": "5개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "037270.KS",
+        "name": "YG PLUS"
+      },
+      {
+        "symbol": "122870.KQ",
+        "name": "와이지엔터테인먼트"
+      },
+      {
+        "symbol": "041510.KQ",
+        "name": "에스엠"
+      },
+      {
+        "symbol": "352820.KS",
+        "name": "하이브"
+      },
+      {
+        "symbol": "376300.KQ",
+        "name": "디어유"
+      }
+    ]
+  },
+  {
+    "id": "kr_27",
+    "market": "KR",
+    "emoji": "💄",
+    "name": "화장품",
+    "desc": "6개 종목",
+    "etfs": [],
+    "stocks": [
+      {
+        "symbol": "257720.KQ",
+        "name": "실리콘투"
+      },
+      {
+        "symbol": "123690.KS",
+        "name": "한국화장품"
+      },
+      {
+        "symbol": "161890.KS",
+        "name": "한국콜마"
+      },
+      {
+        "symbol": "192820.KS",
+        "name": "코스맥스"
+      },
+      {
+        "symbol": "241710.KQ",
+        "name": "코스메카코리아"
+      },
+      {
+        "symbol": "278470.KS",
+        "name": "에이피알"
+      }
+    ]
+  }
+]

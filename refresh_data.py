@@ -3,6 +3,7 @@
 import concurrent.futures
 import json
 import os
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -27,7 +28,7 @@ INDICES = [
     {"symbol": "KOSPI_DAY", "name": "☀️ 코스피200 주간선물", "market": "KR"},
 ]
 
-THEMES = [
+US_THEMES = [
     {
         "id": "semi", "market": "US", "emoji": "💾", "name": "AI 반도체 · HBM",
         "desc": "수출통제 변수 속 대형주·메모리·장비 차별화", "etfs": ["SOXX", "SMH"],
@@ -74,78 +75,65 @@ THEMES = [
             {"symbol": "LLY", "name": "일라이 릴리"}, {"symbol": "TEM", "name": "템퍼스 AI"},
         ],
     },
-    {
-        "id": "kr_semi", "market": "KR", "emoji": "💾", "name": "국내 반도체",
-        "desc": "SK하이닉스·삼성전자·SK스퀘어 대형 메모리 축", "etfs": ["091160.KS"],
-        "stocks": [
-            {"symbol": "000660.KS", "name": "SK하이닉스"}, {"symbol": "005930.KS", "name": "삼성전자"}, {"symbol": "402340.KS", "name": "SK스퀘어"},
-        ],
-    },
-    {
-        "id": "kr_sobujang", "market": "KR", "emoji": "🔧", "name": "국내 반도체 소부장",
-        "desc": "전공정·HBM 본더·기판·패키징 핵심 소부장", "etfs": [],
-        "stocks": [
-            {"symbol": "036930.KQ", "name": "주성엔지니어링"}, {"symbol": "240810.KQ", "name": "원익IPS"},
-            {"symbol": "080220.KQ", "name": "제주반도체"}, {"symbol": "042700.KS", "name": "한미반도체"},
-            {"symbol": "007660.KS", "name": "이수페타시스"}, {"symbol": "353200.KS", "name": "대덕전자"},
-            {"symbol": "222800.KQ", "name": "심텍"}, {"symbol": "095610.KQ", "name": "테스"},
-            {"symbol": "323280.KQ", "name": "태성"}, {"symbol": "356860.KQ", "name": "티엘비"},
-        ],
-    },
-    {
-        "id": "kr_power", "market": "KR", "emoji": "⚡", "name": "국내 변압 & 전선",
-        "desc": "북미 전력망 증설·초고압 변압기·전선 수혜", "etfs": [],
-        "stocks": [
-            {"symbol": "267260.KS", "name": "HD현대일렉트릭"}, {"symbol": "298040.KS", "name": "효성중공업"},
-            {"symbol": "010120.KS", "name": "LS ELECTRIC"}, {"symbol": "062040.KS", "name": "산일전기"},
-            {"symbol": "000500.KS", "name": "가온전선"}, {"symbol": "006340.KS", "name": "대원전선"}, {"symbol": "024840.KQ", "name": "KBI메탈"},
-        ],
-    },
-    {
-        "id": "kr_mlcc", "market": "KR", "emoji": "🔋", "name": "국내 MLCC",
-        "desc": "AI 서버·전장용 적층세라믹콘덴서·기판", "etfs": [],
-        "stocks": [
-            {"symbol": "009150.KS", "name": "삼성전기"}, {"symbol": "001820.KS", "name": "삼화콘덴서"}, {"symbol": "011070.KS", "name": "LG이노텍"},
-        ],
-    },
-    {
-        "id": "kr_robot", "market": "KR", "emoji": "🤖", "name": "국내 로봇",
-        "desc": "휴머노이드·감속기·액추에이터·물류로봇 전 종목", "etfs": [],
-        "stocks": [
-            {"symbol": "319400.KQ", "name": "현대무벡스"}, {"symbol": "108490.KQ", "name": "로보티즈"},
-            {"symbol": "058610.KQ", "name": "에스피지"}, {"symbol": "090360.KQ", "name": "로보스타"},
-            {"symbol": "466100.KQ", "name": "클로봇"}, {"symbol": "125490.KQ", "name": "한라캐스트"},
-            {"symbol": "448900.KQ", "name": "한국피아이엠"}, {"symbol": "437730.KQ", "name": "삼현"},
-            {"symbol": "030530.KQ", "name": "원익홀딩스"}, {"symbol": "101170.KQ", "name": "우림피티에스"},
-            {"symbol": "277810.KQ", "name": "레인보우로보틱스"}, {"symbol": "484810.KQ", "name": "티엑스알로보틱스"},
-            {"symbol": "270660.KQ", "name": "에브리봇"}, {"symbol": "264850.KQ", "name": "이랜시스"},
-        ],
-    },
-    {
-        "id": "kr_battery", "market": "KR", "emoji": "🔌", "name": "국내 이차전지&ESS",
-        "desc": "ESS 전력저장장치·배터리 셀·양극재", "etfs": [],
-        "stocks": [
-            {"symbol": "373220.KS", "name": "LG에너지솔루션"}, {"symbol": "006400.KS", "name": "삼성SDI"},
-            {"symbol": "003670.KS", "name": "포스코퓨처엠"}, {"symbol": "086520.KQ", "name": "에코프로"},
-        ],
-    },
-    {
-        "id": "kr_cyber", "market": "KR", "emoji": "🛡️", "name": "국내 보안 · 양자암호",
-        "desc": "지수 헷지 성격의 보안·양자내성암호(PQC)", "etfs": [],
-        "stocks": [
-            {"symbol": "053800.KQ", "name": "안랩"}, {"symbol": "356680.KQ", "name": "엑스게이트"},
-            {"symbol": "263860.KQ", "name": "지니언스"}, {"symbol": "042510.KQ", "name": "라온시큐어"},
-        ],
-    },
-    {
-        "id": "kr_defense", "market": "KR", "emoji": "🚀", "name": "국내 방산 · 원전 · 바이오",
-        "desc": "두산에너빌리티·방산·바이오 주요주", "etfs": [],
-        "stocks": [
-            {"symbol": "034020.KS", "name": "두산에너빌리티"}, {"symbol": "012450.KS", "name": "한화에어로스페이스"},
-            {"symbol": "207940.KS", "name": "삼성바이오로직스"}, {"symbol": "196170.KQ", "name": "알테오젠"},
-        ],
-    },
 ]
+
+KR_THEMES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kr_themes.json")
+with open(KR_THEMES_PATH, "r", encoding="utf-8") as _f:
+    THEMES = US_THEMES + json.load(_f)
+
+AUDIO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "audio")
+DOWNLOADS_DIR = "/workspace/downloads"
+BRIEFING_RE = re.compile(r"^(morning|closing)-briefing-(\d{4}-\d{2}-\d{2})\.mp3$")
+DEFAULT_SUMMARIES = {
+    "2026-12-25_closing": {
+        "title": "성탄절 저녁 증권 브리핑", "duration": "11:40",
+        "highlights": ["연말 3거래일(12/28 배당·대주주 50억 기준일 → 12/29 배당락 → 12/30 폐장)", "중국 빅테크 서버 메모리 재협상 요구 & 미 수출통제법 세부 조항", "일본 도쿄 근원 CPI +3.1% · 닛케이225 -0.6% · 월가 2027 S&P500 전망"],
+    },
+    "2026-12-25_morning": {
+        "title": "크리스마스 아침 증권 브리핑", "duration": "15:13",
+        "highlights": ["트럼프 대중 반도체 수출통제법 서명 예고에 필라델피아 반도체(SOX) -0.90%", "중국 희토류 전면 수출금지 검토 보도 & 서버용 DDR5 현물가 급락 소식", "일본 도쿄 12월 CPI 발표 예고 및 SK하이닉스 배당·수급 체크"],
+    },
+    "2026-12-24_closing": {
+        "title": "12월 24일 장 마감 브리핑", "duration": "12:10",
+        "highlights": ["코스피 5,246.43(+0.44%) · SK하이닉스 1,178,000원(+0.08%) 마감", "SK하이닉스 13.4조 AI·반도체 펀드 출자 & 소부장(테스·제너셈) 강세", "미·중 무역 휴전 6개월 연장 및 우에다 BOJ 총재 추가 인상 시사"],
+    },
+    "2026-12-24_morning": {
+        "title": "12월 24일 아침 증권 브리핑", "duration": "14:20",
+        "highlights": ["뉴욕증시 반등(S&P500 +0.79%, 나스닥 +1.10%, SOX +1.08%)", "미·중 무역 휴전 6개월 연장 & 트럼프 수출통제법 서명 유보", "한국은행 12월 소비자동향조사(CCSI 102.0) 확인"],
+    },
+}
+
+
+def load_briefings():
+    summaries = dict(DEFAULT_SUMMARIES)
+    sjson = os.path.join(DOWNLOADS_DIR, "briefing-summaries.json")
+    if os.path.isfile(sjson):
+        try:
+            with open(sjson, "r", encoding="utf-8") as f:
+                extra = json.load(f)
+            if isinstance(extra, dict):
+                summaries.update(extra)
+        except Exception:
+            pass
+    items = []
+    if os.path.isdir(AUDIO_DIR):
+        for fname in os.listdir(AUDIO_DIR):
+            m = BRIEFING_RE.match(fname)
+            if not m:
+                continue
+            kind, date_str = m.group(1), m.group(2)
+            bid = f"{date_str}_{kind}"
+            meta = summaries.get(bid, {})
+            kind_label = "아침 브리핑" if kind == "morning" else "장 마감 브리핑"
+            items.append({
+                "id": bid, "date": date_str, "kind": kind, "kind_label": kind_label,
+                "title": meta.get("title", f"{date_str} {kind_label}"),
+                "duration": meta.get("duration", ""),
+                "highlights": meta.get("highlights", []),
+                "filename": fname,
+            })
+    items.sort(key=lambda x: (x["date"], 1 if x["kind"] == "closing" else 0), reverse=True)
+    return items
 
 
 def fetch_yahoo(symbol):
@@ -272,7 +260,7 @@ def main():
     all_symbols = list(dict.fromkeys(all_symbols))
 
     quotes = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
         futs = {ex.submit(fetch_yahoo, sym): sym for sym in all_symbols}
         for fut in concurrent.futures.as_completed(futs):
             sym = futs[fut]
@@ -294,6 +282,7 @@ def main():
         ],
         "news": fetch_news(),
         "charts": fetch_charts(),
+        "briefings": load_briefings(),
         "updated": time.strftime("%m/%d %H:%M", time.localtime()),
     }
     with open(OUT_PATH, "w", encoding="utf-8") as f:
