@@ -383,6 +383,38 @@ let activeFilter = "all";
 let activeChart = "KOSPI_FUT";
 let viewMode = "board";
 let loadedAt = null;
+let themeOrder = [];
+try { themeOrder = JSON.parse(localStorage.getItem("us_themes_order_v1") || "[]"); } catch(e) {}
+function stockUrl(sym, mkt) {
+  if (mkt === "KR" || /\.(KS|KQ)$/.test(sym)) {
+    return "https://finance.naver.com/item/main.naver?code=" + sym.replace(/\.(KS|KQ)$/, "");
+  }
+  return "https://finance.yahoo.com/quote/" + encodeURIComponent(sym);
+}
+function getOrderedThemes(list) {
+  if (!themeOrder.length) return list;
+  const idxMap = new Map(themeOrder.map((id, idx) => [id, idx]));
+  return [...list].sort((a, b) => {
+    const ia = idxMap.has(a.id) ? idxMap.get(a.id) : 9999;
+    const ib = idxMap.has(b.id) ? idxMap.get(b.id) : 9999;
+    return ia - ib;
+  });
+}
+function moveTheme(id, dir) {
+  const allIds = getOrderedThemes(state.themes || []).map(t => t.id);
+  const visIds = getOrderedThemes((state.themes || []).filter(t => activeMarket === "ALL" || t.market === activeMarket)).map(t => t.id);
+  const vi = visIds.indexOf(id);
+  const ti = vi + dir;
+  if (vi < 0 || ti < 0 || ti >= visIds.length) return;
+  const swapId = visIds[ti];
+  const ai = allIds.indexOf(id);
+  const bi = allIds.indexOf(swapId);
+  if (ai < 0 || bi < 0) return;
+  [allIds[ai], allIds[bi]] = [allIds[bi], allIds[ai]];
+  themeOrder = allIds;
+  localStorage.setItem("us_themes_order_v1", JSON.stringify(themeOrder));
+  render();
+}
 
 function setViewMode(vm) {
   viewMode = vm;
@@ -888,7 +920,7 @@ function render() {
       </div>`;
   }).join("");
 
-  const visibleThemes = (state.themes || []).filter(t => activeMarket === "ALL" || t.market === activeMarket);
+  const visibleThemes = getOrderedThemes((state.themes || []).filter(t => activeMarket === "ALL" || t.market === activeMarket));
   const chipItems = [{ id: "all", label: "전체" }, { id: "pinned", label: `⭐ 관심 (${pins.length})` }];
   visibleThemes.forEach(t => chipItems.push({ id: t.id, label: `${t.emoji} ${t.name.replace("국내 ", "").split(" · ")[0]}` }));
   const modeBar = `<div style="display:flex;gap:6px;margin-right:6px;padding-right:8px;border-right:1px solid var(--line);">
@@ -923,22 +955,27 @@ function render() {
       const tilesHtml = stocks.map(s => {
         const isPinned = pins.includes(s.symbol);
         const symLabel = s.symbol.replace(".KS", "").replace(".KQ", "");
-        return `<div onclick="togglePin('${s.symbol}')" style="cursor:pointer;border:1px solid;border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;justify-content:space-between;min-height:68px;${tileColors(Number(s.chg_1d || 0))}">
+        const href = stockUrl(s.symbol, s.market || t.market);
+        return `<a href="${href}" target="_blank" rel="noopener" style="text-decoration:none;cursor:pointer;border:1px solid;border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;justify-content:space-between;min-height:68px;${tileColors(Number(s.chg_1d || 0))}">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:4px;">
-            <div style="font-size:15px;font-weight:800;line-height:1.2;word-break:keep-all;">${isPinned ? "★ " : ""}${s.name}</div>
-            <span style="font-size:11px;opacity:0.78;font-weight:700;">${symLabel}</span>
+            <div style="font-size:15px;font-weight:800;line-height:1.2;word-break:keep-all;">${s.name}</div>
+            <button type="button" onclick="event.preventDefault();event.stopPropagation();togglePin('${s.symbol}')" title="관심 고정" style="border:0;background:transparent;color:inherit;cursor:pointer;padding:0 2px;font-size:13px;line-height:1;opacity:${isPinned ? "1" : "0.6"};">${isPinned ? "★" : "☆"}</button>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;">
             <span style="font-size:13px;font-weight:700;opacity:0.9;">${fmtPrice(s.price, s.market || t.market, s.symbol)}</span>
             <span style="font-size:15.5px;font-weight:900;">${fmtPct(s.chg_1d)}</span>
           </div>
-        </div>`;
+        </a>`;
       }).join("");
       html += `
         <div class="theme-card" style="padding:12px 14px;margin-bottom:12px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px;">
             <div style="font-size:18px;font-weight:900;">${t.emoji} ${t.name}</div>
-            <span class="badge ${cls(avg)}" style="font-size:13px;font-weight:800;padding:3px 8px;">평균 ${fmtPct(avg)}</span>
+            <div style="display:flex;align-items:center;gap:6px;">
+              <button type="button" onclick="moveTheme('${t.id}', -1)" title="위로 이동" style="border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:6px;padding:2px 6px;font-size:11px;cursor:pointer;">▲</button>
+              <button type="button" onclick="moveTheme('${t.id}', 1)" title="아래로 이동" style="border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:6px;padding:2px 6px;font-size:11px;cursor:pointer;">▼</button>
+              <span class="badge ${cls(avg)}" style="font-size:13px;font-weight:800;padding:3px 8px;">평균 ${fmtPct(avg)}</span>
+            </div>
           </div>
           <div style="height:5px;background:#dbeafe;border-radius:999px;overflow:hidden;margin-bottom:9px;">
             <div style="width:${upPct}%;height:100%;background:#dc2626;"></div>
