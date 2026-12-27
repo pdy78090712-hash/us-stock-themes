@@ -41,6 +41,36 @@
       "dd_52w": -16.1
     },
     {
+      "symbol": "ES=F",
+      "name": "🇺🇸 S&P500 미니선물",
+      "market": "US",
+      "price": 7490.25,
+      "chg_1d": 0.66,
+      "chg_5d": 1.02,
+      "high_52w": 7897.5,
+      "dd_52w": -5.2
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "🇺🇸 나스닥100 미니선물",
+      "market": "US",
+      "price": 28246.5,
+      "chg_1d": 0.37,
+      "chg_5d": 0.24,
+      "high_52w": 31616.5,
+      "dd_52w": -10.7
+    },
+    {
+      "symbol": "YM=F",
+      "name": "🇺🇸 다우 미니선물",
+      "market": "US",
+      "price": 50857.0,
+      "chg_1d": 0.74,
+      "chg_5d": 1.29,
+      "high_52w": 54884.0,
+      "dd_52w": -7.3
+    },
+    {
       "symbol": "^KS11",
       "name": "코스피",
       "market": "KR",
@@ -59,6 +89,24 @@
       "chg_5d": -0.84,
       "high_52w": 1229.42,
       "dd_52w": -40.0
+    },
+    {
+      "symbol": "KOSPI_NIGHT",
+      "name": "🌙 코스피200 야간선물",
+      "market": "KR",
+      "price": 795.0,
+      "chg_1d": -0.22,
+      "chg_5d": -0.22,
+      "dd_52w": null
+    },
+    {
+      "symbol": "KOSPI_DAY",
+      "name": "☀️ 코스피200 주간선물",
+      "market": "KR",
+      "price": 796.75,
+      "chg_1d": 0.83,
+      "chg_5d": 0.83,
+      "dd_52w": null
     }
   ],
   "themes": [
@@ -864,5 +912,5 @@
       "ts": 1797926400.0
     }
   ],
-  "updated": "12/27 20:42"
+  "updated": "12/27 20:49"
 }

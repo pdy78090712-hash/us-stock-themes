@@ -18,8 +18,13 @@ INDICES = [
     {"symbol": "^IXIC", "name": "나스닥", "market": "US"},
     {"symbol": "^SOX", "name": "필라델피아 반도체", "market": "US"},
     {"symbol": "KRW=X", "name": "원/달러", "market": "US"},
+    {"symbol": "ES=F", "name": "🇺🇸 S&P500 미니선물", "market": "US"},
+    {"symbol": "NQ=F", "name": "🇺🇸 나스닥100 미니선물", "market": "US"},
+    {"symbol": "YM=F", "name": "🇺🇸 다우 미니선물", "market": "US"},
     {"symbol": "^KS11", "name": "코스피", "market": "KR"},
     {"symbol": "^KQ11", "name": "코스닥", "market": "KR"},
+    {"symbol": "KOSPI_NIGHT", "name": "🌙 코스피200 야간선물", "market": "KR"},
+    {"symbol": "KOSPI_DAY", "name": "☀️ 코스피200 주간선물", "market": "KR"},
 ]
 
 THEMES = [
@@ -169,8 +174,30 @@ def fetch_news():
     return out[:16]
 
 
+def fetch_krx_futures():
+    import re
+    out = {}
+    try:
+        req = urllib.request.Request("https://krxviz.com/futures", headers={"User-Agent": "Mozilla/5.0"})
+        html = urllib.request.urlopen(req, timeout=6).read().decode("utf-8", errors="ignore")
+        for key, px_id, chg_id in [("KOSPI_NIGHT", "n-px", "n-chg"), ("KOSPI_DAY", "d-px", "d-chg")]:
+            m_px = re.search(rf'id="{px_id}"[^>]*>([\d.,]+)<', html)
+            m_chg = re.search(rf'id="{chg_id}"[^>]*>([^<]+)<', html)
+            if m_px:
+                price = float(m_px.group(1).replace(",", ""))
+                pct = 0.0
+                if m_chg:
+                    m_pct = re.search(r'\(([+-]?[\d.]+)%\)', m_chg.group(1))
+                    if m_pct:
+                        pct = float(m_pct.group(1))
+                out[key] = {"symbol": key, "price": price, "chg_1d": pct, "chg_5d": pct, "dd_52w": None}
+    except Exception:
+        pass
+    return out
+
+
 def main():
-    all_symbols = [x["symbol"] for x in INDICES]
+    all_symbols = [x["symbol"] for x in INDICES if not x["symbol"].startswith("KOSPI_")]
     for t in THEMES:
         all_symbols.extend(s["symbol"] for s in t["stocks"])
         all_symbols.extend(t["etfs"])
@@ -185,6 +212,7 @@ def main():
                 quotes[sym] = fut.result()
             except Exception:
                 quotes[sym] = {"symbol": sym, "price": None, "chg_1d": 0.0, "chg_5d": 0.0, "dd_52w": None}
+    quotes.update(fetch_krx_futures())
 
     payload = {
         "indices": [{**i, **quotes.get(i["symbol"], {})} for i in INDICES],
