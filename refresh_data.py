@@ -184,6 +184,22 @@ def fetch_news():
                 out.append({"market": market, "title": title.strip(), "source": source.strip(), "link": link, "time": time_str, "ts": ts})
         except Exception:
             pass
+    us_items = [x for x in out if x["market"] == "US"]
+    if us_items:
+        def _tr(text):
+            try:
+                url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ko&dt=t&q={urllib.parse.quote(text)}"
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=4) as r:
+                    res = json.loads(r.read().decode("utf-8"))
+                return "".join(seg[0] for seg in res[0] if seg and seg[0]).strip() or text
+            except Exception:
+                return text
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+            translated = list(ex.map(lambda x: _tr(x["title"]), us_items))
+        for item, ko in zip(us_items, translated):
+            item["title_en"] = item["title"]
+            item["title"] = ko
     out.sort(key=lambda x: x["ts"], reverse=True)
     return out[:16]
 
