@@ -2366,11 +2366,36 @@
   "news": [
     {
       "market": "US",
+      "title": "중국, 대미 무역장벽 조사 마무리…결과 발표는 보류",
+      "source": "세이브티커·SAVE PICK",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 22:55",
+      "ts": 1798379700.0
+    },
+    {
+      "market": "US",
+      "title": "월가, 2027년 미 증시 주도주로 ‘AI 하이퍼스케일러’ 주목",
+      "source": "세이브티커·SAVE PICK",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 22:52",
+      "ts": 1798379520.0
+    },
+    {
+      "market": "US",
       "title": "[2보] 이스라엘 중앙은행 총재 아미르 야론, 사임 발표",
       "source": "세이브티커·로이터",
       "link": "https://www.saveticker.com/news",
       "time": "12/27 22:42",
       "ts": 1798378920.0
+    },
+    {
+      "market": "US",
+      "title": "이번 주 미국 주식 시장: 월스트리트는 2주 연속 녹색 마감 - 산타 랠리가 한 주 더 연장될까?",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
+      "time": "12/27 22:40",
+      "ts": 1798378850.0,
+      "title_en": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?"
     },
     {
       "market": "US",
@@ -2579,30 +2604,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtSnpOcDJweTJOR3FzdFBmdktwY2lBdUh5RGtpaUFiYVJWV0FtTTR4TlVKWFVZOXpUb09Yclo3bW84TW5kY3BvMVFPeWIxVDQ1aGliV1lOclptOUnSAWBBVV95cUxQRHh1ZDhQVjFDV2dlcVVlRFp3aFQ5OTJ3eGIwNGtCeUFsTXNzc1g4c3h6MkZZTFI5bjVsUWhtNGJlSmVCejQyRl9EeEtTQTVncEJzWGwxT2xhUUJIc1lpcDU?oc=5",
       "time": "12/27 14:33",
       "ts": 1798349623.0
-    },
-    {
-      "market": "KR",
-      "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초",
-      "source": "JTBC",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5",
-      "time": "12/27 11:58",
-      "ts": 1798340280.0
-    },
-    {
-      "market": "KR",
-      "title": "“삼전닉스? 안 가요”…연·고대 반도체학과 60% 수시 등록 포기 [이런뉴스]",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd01QRlJNaEhUb2VHc0FPSElDSmxuX3pYejBKQUlvRHN1cE1jWDk4OGJ2dmpXbG9WWU1BSGlGNEVHUDMwWmZrTFhTSXhVdVRTWndMSDA0MlR4UHc?oc=5",
-      "time": "12/27 11:53",
-      "ts": 1798339980.0
-    },
-    {
-      "market": "KR",
-      "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시",
-      "source": "SK hynix",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mcDhVd2ZEcGhKeGxjZVo1SlhNSEtjMkFIWUVscVRBS0JQd2VkYzlaV1E5RWN2RjZuOWdwcGM5TlV6cl9HTjhWcDFOUFBSREhVWkhKcTBsU1VtODJtMVE?oc=5",
-      "time": "12/27 08:30",
-      "ts": 1798327810.0
     }
   ],
   "charts": {
@@ -4141,5 +4142,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/27 23:00"
+  "updated": "12/27 23:24"
 }
