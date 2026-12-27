@@ -551,19 +551,16 @@ function render() {
     document.getElementById("indices").style.display = "none";
     renderChart();
     document.getElementById("chips").innerHTML = [
-      { id: "all", label: "전체 뉴스" },
+      { id: "all", label: "국내 · 미국 분리" },
       { id: "KR", label: "🇰🇷 국내 증시" },
       { id: "US", label: "🇺🇸 미국 증시" },
     ].map(c => `<button class="chip ${activeFilter === c.id ? "active" : ""}" onclick="setFilter('${c.id}')">${c.label}</button>`).join("");
 
     let newsList = state.news || [];
-    if (activeFilter === "KR" || activeFilter === "US") {
-      newsList = newsList.filter(n => n.market === activeFilter);
-    }
     if (q) {
       newsList = newsList.filter(n => (n.title || "").toLowerCase().includes(q) || (n.source || "").toLowerCase().includes(q));
     }
-    themesEl.innerHTML = newsList.length ? newsList.map(n => `
+    const cardHtml = n => `
       <a class="news-card" href="${n.link}" target="_blank" rel="noopener">
         <div class="news-meta">
           <span class="mkt-tag">${n.market === "KR" ? "🇰🇷 국내" : "🇺🇸 미국"}</span>
@@ -571,8 +568,22 @@ function render() {
           ${n.time ? `<span>· ${n.time}</span>` : ""}
         </div>
         <div class="news-title">${n.title}</div>
-      </a>
-    `).join("") : `<div class="empty">표시할 뉴스가 없어요.</div>`;
+      </a>`;
+    if (activeFilter === "KR" || activeFilter === "US") {
+      const sub = newsList.filter(n => n.market === activeFilter);
+      themesEl.innerHTML = sub.length ? sub.map(cardHtml).join("") : `<div class="empty">표시할 뉴스가 없어요.</div>`;
+    } else {
+      const krList = newsList.filter(n => n.market === "KR");
+      const usList = newsList.filter(n => n.market === "US");
+      let outHtml = "";
+      if (krList.length) {
+        outHtml += `<div style="font-size:17px;font-weight:800;margin:6px 2px 10px;">🇰🇷 국내 증시 주요 뉴스 (${krList.length})</div>` + krList.map(cardHtml).join("");
+      }
+      if (usList.length) {
+        outHtml += `<div style="font-size:17px;font-weight:800;margin:16px 2px 10px;">🇺🇸 미국 증시 주요 뉴스 (${usList.length})</div>` + usList.map(cardHtml).join("");
+      }
+      themesEl.innerHTML = outHtml || `<div class="empty">표시할 뉴스가 없어요.</div>`;
+    }
     return;
   }
 
