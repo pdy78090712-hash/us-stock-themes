@@ -448,24 +448,33 @@ function renderChart() {
     return;
   }
 
-  const vals = pts.map(p => p.v);
-  const minV = Math.min(...vals);
-  const maxV = Math.max(...vals);
+  const highs = pts.map(p => p.h ?? p.v);
+  const lows = pts.map(p => p.l ?? p.v);
+  const minV = Math.min(...lows);
+  const maxV = Math.max(...highs);
   const span = (maxV - minV) || 1;
-  const W = 320, H = 110, padX = 4, padY = 10;
-  const coords = pts.map((p, i) => {
-    const x = padX + (i / (pts.length - 1)) * (W - padX * 2);
-    const y = padY + (1 - (p.v - minV) / span) * (H - padY * 2);
-    return [x.toFixed(1), y.toFixed(1)];
-  });
-  const lineD = coords.map((c, i) => (i === 0 ? `M${c[0]},${c[1]}` : `L${c[0]},${c[1]}`)).join(" ");
-  const areaD = `${lineD} L${coords[coords.length - 1][0]},${H} L${coords[0][0]},${H} Z`;
-  const lastVal = idxObj.price ?? vals[vals.length - 1];
-  const chg = idxObj.chg_1d ?? (((vals[vals.length - 1] - vals[0]) / vals[0]) * 100);
-  const stroke = chg >= 0 ? "#dc2626" : "#2563eb";
-  const fill = chg >= 0 ? "rgba(220,38,38,0.10)" : "rgba(37,99,235,0.10)";
+  const W = 320, H = 128, padX = 4, padY = 10;
+  const step = (W - padX * 2) / pts.length;
+  const cw = Math.max(2.5, step * 0.62);
+  const yOf = v => padY + (1 - (v - minV) / span) * (H - padY * 2);
+
+  const candlesHtml = pts.map((p, i) => {
+    const o = p.o ?? p.v, h = p.h ?? p.v, l = p.l ?? p.v, c = p.c ?? p.v;
+    const isUp = c >= o;
+    const col = isUp ? "#dc2626" : "#2563eb";
+    const cx = padX + i * step + step / 2;
+    const yh = yOf(h), yl = yOf(l), yo = yOf(o), yc = yOf(c);
+    const top = Math.min(yo, yc);
+    const bh = Math.max(1.5, Math.abs(yc - yo));
+    return `<line x1="${cx.toFixed(1)}" y1="${yh.toFixed(1)}" x2="${cx.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="${col}" stroke-width="1.2" /><rect x="${(cx - cw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${cw.toFixed(1)}" height="${bh.toFixed(1)}" fill="${col}" rx="0.8" />`;
+  }).join("");
+
+  const lastClose = pts[pts.length - 1].c ?? pts[pts.length - 1].v;
+  const firstOpen = pts[0].o ?? pts[0].v;
+  const lastVal = idxObj.price ?? lastClose;
+  const chg = idxObj.chg_1d ?? (((lastClose - firstOpen) / firstOpen) * 100);
   const subInfo = def.key === "KOSPI_FUT"
-    ? `야간선물 ${Number(lastVal).toFixed(2)} · 30일 범위 ${minV.toFixed(1)}~${maxV.toFixed(1)}`
+    ? `야간선물 ${Number(lastVal).toFixed(2)} · 36일 고 ${maxV.toFixed(1)} · 저 ${minV.toFixed(1)}`
     : `고 ${maxV.toLocaleString("en-US", { maximumFractionDigits: 2 })} · 저 ${minV.toLocaleString("en-US", { maximumFractionDigits: 2 })} (${pts[0].t}~${pts[pts.length - 1].t})`;
 
   box.innerHTML = `
@@ -477,9 +486,10 @@ function renderChart() {
       </div>
       <div class="chart-range">${subInfo}</div>
     </div>
-    <svg class="chart-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
-      <path d="${areaD}" fill="${fill}" />
-      <path d="${lineD}" fill="none" stroke="${stroke}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <svg class="chart-svg" style="height:128px;" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
+      <line x1="0" y1="${yOf(maxV).toFixed(1)}" x2="${W}" y2="${yOf(maxV).toFixed(1)}" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1" />
+      <line x1="0" y1="${yOf(minV).toFixed(1)}" x2="${W}" y2="${yOf(minV).toFixed(1)}" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1" />
+      ${candlesHtml}
     </svg>`;
 }
 

@@ -209,28 +209,29 @@ def fetch_charts():
             with urllib.request.urlopen(req, timeout=6) as r:
                 res = json.loads(r.read().decode("utf-8"))["chart"]["result"][0]
             ts_list = res.get("timestamp", [])
-            closes = res.get("indicators", {}).get("quote", [{}])[0].get("close", [])
+            q = res.get("indicators", {}).get("quote", [{}])[0]
+            opens, highs, lows, closes = q.get("open", []), q.get("high", []), q.get("low", []), q.get("close", [])
             pts = []
-            for t, c in zip(ts_list, closes):
-                if c is not None:
+            for t, o, h, l, c in zip(ts_list, opens, highs, lows, closes):
+                if None not in (o, h, l, c):
                     from datetime import datetime
                     dt = datetime.fromtimestamp(t, tz=KST)
                     lbl = dt.strftime("%m/%d %H:%M") if itv == "1h" else dt.strftime("%m/%d")
-                    pts.append({"t": lbl, "v": round(float(c), 2)})
-            charts[key] = pts[-60:]
+                    pts.append({"t": lbl, "o": round(float(o), 2), "h": round(float(h), 2), "l": round(float(l), 2), "c": round(float(c), 2)})
+            charts[key] = pts[-36:]
         except Exception:
             charts[key] = []
     try:
         req = urllib.request.Request("https://krxviz.com/api/futures/k200/hist", headers={"User-Agent": "Mozilla/5.0"})
         d = json.loads(urllib.request.urlopen(req, timeout=6).read().decode("utf-8"))
-        days = d.get("days", [])[-30:]
+        days = d.get("days", [])[-36:]
         pts = []
         for row in days:
-            dt_s = str(row.get("d") or row.get("date") or "")
-            val = row.get("c") or row.get("close")
-            if val is not None:
-                lbl = dt_s[5:10].replace("-", "/") if len(dt_s) >= 10 else dt_s
-                pts.append({"t": lbl, "v": round(float(val), 2)})
+            dt_s = str(row.get("d") or "")
+            o, h, l, c = row.get("o"), row.get("h"), row.get("l"), row.get("c")
+            if None not in (o, h, l, c):
+                lbl = f"{dt_s[4:6]}/{dt_s[6:8]}" if len(dt_s) == 8 else dt_s
+                pts.append({"t": lbl, "o": round(float(o), 2), "h": round(float(h), 2), "l": round(float(l), 2), "c": round(float(c), 2)})
         charts["KOSPI_FUT"] = pts
     except Exception:
         charts["KOSPI_FUT"] = []
