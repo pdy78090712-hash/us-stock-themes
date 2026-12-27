@@ -1,197 +1,207 @@
 #!/usr/bin/env python3
-"""미국 주식 테마별 시세판용 data.json 생성 스크립트.
-
-Yahoo Finance 차트 API에서 지수·ETF·종목 시세를 받아 이 폴더의 data.json을 갱신한다.
-사용법:  python3 refresh_data.py
-"""
+"""한·미 주식 테마별 시세판 및 주요 뉴스 data.json 생성 스크립트."""
 import concurrent.futures
 import json
 import os
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+import xml.etree.ElementTree as ET
+from datetime import timedelta, timezone
+from email.utils import parsedate_to_datetime
 
 OUT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json")
 KST = timezone(timedelta(hours=9))
 
 INDICES = [
-    {"symbol": "^GSPC", "name": "S&P 500"},
-    {"symbol": "^IXIC", "name": "나스닥"},
-    {"symbol": "^SOX", "name": "필라델피아 반도체"},
-    {"symbol": "KRW=X", "name": "원/달러"},
+    {"symbol": "^GSPC", "name": "S&P 500", "market": "US"},
+    {"symbol": "^IXIC", "name": "나스닥", "market": "US"},
+    {"symbol": "^SOX", "name": "필라델피아 반도체", "market": "US"},
+    {"symbol": "KRW=X", "name": "원/달러", "market": "US"},
+    {"symbol": "^KS11", "name": "코스피", "market": "KR"},
+    {"symbol": "^KQ11", "name": "코스닥", "market": "KR"},
 ]
 
 THEMES = [
     {
-        "id": "semi",
-        "emoji": "💾",
-        "name": "AI 반도체 · HBM",
-        "desc": "수출통제 변수 속 대형주·메모리·장비 차별화",
-        "etfs": ["SOXX", "SMH"],
+        "id": "semi", "market": "US", "emoji": "💾", "name": "AI 반도체 · HBM",
+        "desc": "수출통제 변수 속 대형주·메모리·장비 차별화", "etfs": ["SOXX", "SMH"],
         "stocks": [
-            {"symbol": "NVDA", "name": "엔비디아"},
-            {"symbol": "MU", "name": "마이크론"},
-            {"symbol": "AVGO", "name": "브로드컴"},
-            {"symbol": "AMD", "name": "AMD"},
-            {"symbol": "TSM", "name": "TSMC"},
+            {"symbol": "NVDA", "name": "엔비디아"}, {"symbol": "MU", "name": "마이크론"},
+            {"symbol": "AVGO", "name": "브로드컴"}, {"symbol": "AMD", "name": "AMD"}, {"symbol": "TSM", "name": "TSMC"},
         ],
     },
     {
-        "id": "aisw",
-        "emoji": "🧠",
-        "name": "AI SW · 클라우드",
-        "desc": "인프라에서 실제 AI 수익화·어댑터로 이동",
-        "etfs": ["IGV", "ARTY"],
+        "id": "aisw", "market": "US", "emoji": "🧠", "name": "AI SW · 클라우드",
+        "desc": "인프라에서 실제 AI 수익화·어댑터로 이동", "etfs": ["IGV", "ARTY"],
         "stocks": [
-            {"symbol": "MSFT", "name": "마이크로소프트"},
-            {"symbol": "GOOGL", "name": "알파벳"},
-            {"symbol": "PLTR", "name": "팔란티어"},
-            {"symbol": "ORCL", "name": "오라클"},
+            {"symbol": "MSFT", "name": "마이크로소프트"}, {"symbol": "GOOGL", "name": "알파벳"},
+            {"symbol": "PLTR", "name": "팔란티어"}, {"symbol": "ORCL", "name": "오라클"},
         ],
     },
     {
-        "id": "cyber",
-        "emoji": "🛡️",
-        "name": "사이버보안 · 양자암호",
-        "desc": "NSA 차세대 암호 권고 · 자금 유입 1순위 테마",
-        "etfs": ["CIBR", "BUG"],
+        "id": "cyber", "market": "US", "emoji": "🛡️", "name": "사이버보안 · 양자암호",
+        "desc": "NSA 차세대 암호 권고 · 자금 유입 1순위 테마", "etfs": ["CIBR", "BUG"],
         "stocks": [
-            {"symbol": "PANW", "name": "팔로알토 네트웍스"},
-            {"symbol": "CRWD", "name": "크라우드스트라이크"},
-            {"symbol": "FTNT", "name": "포티넷"},
+            {"symbol": "PANW", "name": "팔로알토 네트웍스"}, {"symbol": "CRWD", "name": "크라우드스트라이크"}, {"symbol": "FTNT", "name": "포티넷"},
         ],
     },
     {
-        "id": "power",
-        "emoji": "⚡",
-        "name": "전력 인프라 · 원전(SMR)",
-        "desc": "데이터센터 전력 병목 해소 · 인허가 완화 수혜",
-        "etfs": ["GRID", "NLR"],
+        "id": "power", "market": "US", "emoji": "⚡", "name": "전력 인프라 · 원전(SMR)",
+        "desc": "데이터센터 전력 병목 해소 · 인허가 완화 수혜", "etfs": ["GRID", "NLR"],
         "stocks": [
-            {"symbol": "VST", "name": "비스트라"},
-            {"symbol": "CEG", "name": "컨스텔레이션 에너지"},
-            {"symbol": "OKLO", "name": "오클로"},
-            {"symbol": "VRT", "name": "버티브"},
+            {"symbol": "VST", "name": "비스트라"}, {"symbol": "CEG", "name": "컨스텔레이션 에너지"},
+            {"symbol": "OKLO", "name": "오클로"}, {"symbol": "VRT", "name": "버티브"},
         ],
     },
     {
-        "id": "robot",
-        "emoji": "🤖",
-        "name": "피지컬 AI · 로보틱스",
-        "desc": "자율주행·휴머노이드·물리 세계 확장",
-        "etfs": ["BOTZ", "TCAI"],
+        "id": "robot", "market": "US", "emoji": "🤖", "name": "피지컬 AI · 로보틱스",
+        "desc": "자율주행·휴머노이드·물리 세계 확장", "etfs": ["BOTZ", "TCAI"],
         "stocks": [
-            {"symbol": "TSLA", "name": "테슬라"},
-            {"symbol": "ISRG", "name": "인튜이티브 서지컬"},
-            {"symbol": "SYM", "name": "심보틱"},
+            {"symbol": "TSLA", "name": "테슬라"}, {"symbol": "ISRG", "name": "인튜이티브 서지컬"}, {"symbol": "SYM", "name": "심보틱"},
         ],
     },
     {
-        "id": "qubio",
-        "emoji": "⚛️",
-        "name": "양자컴퓨팅 · 바이오",
-        "desc": "고변동성 양자 테마 vs 비만치료제·AI 신약",
-        "etfs": ["QTUM", "XBI"],
+        "id": "qubio", "market": "US", "emoji": "⚛️", "name": "양자컴퓨팅 · 바이오",
+        "desc": "고변동성 양자 테마 vs 비만치료제·AI 신약", "etfs": ["QTUM", "XBI"],
         "stocks": [
-            {"symbol": "IONQ", "name": "아이온큐"},
-            {"symbol": "RGTI", "name": "리제티 컴퓨팅"},
-            {"symbol": "LLY", "name": "일라이 릴리"},
-            {"symbol": "TEM", "name": "템퍼스 AI"},
+            {"symbol": "IONQ", "name": "아이온큐"}, {"symbol": "RGTI", "name": "리제티 컴퓨팅"},
+            {"symbol": "LLY", "name": "일라이 릴리"}, {"symbol": "TEM", "name": "템퍼스 AI"},
+        ],
+    },
+    {
+        "id": "kr_semi", "market": "KR", "emoji": "💾", "name": "국내 반도체 · HBM · 기판",
+        "desc": "SK하이닉스·삼성전자 중심 AI 메모리·소부장·MLCC", "etfs": ["091160.KS"],
+        "stocks": [
+            {"symbol": "000660.KS", "name": "SK하이닉스"}, {"symbol": "005930.KS", "name": "삼성전자"},
+            {"symbol": "009150.KS", "name": "삼성전기"}, {"symbol": "042700.KS", "name": "한미반도체"},
+        ],
+    },
+    {
+        "id": "kr_power", "market": "KR", "emoji": "⚡", "name": "국내 전력기기 · 원전",
+        "desc": "북미 변압기 증설·SMR 원전 주기기 수혜", "etfs": [],
+        "stocks": [
+            {"symbol": "267260.KS", "name": "HD현대일렉트릭"}, {"symbol": "034020.KS", "name": "두산에너빌리티"},
+            {"symbol": "298040.KS", "name": "효성중공업"}, {"symbol": "010120.KS", "name": "LS ELECTRIC"},
+        ],
+    },
+    {
+        "id": "kr_cyber", "market": "KR", "emoji": "🛡️", "name": "국내 보안 · 양자암호",
+        "desc": "금융권 해킹 대응·양자내성암호(PQC) 전환 수혜", "etfs": [],
+        "stocks": [
+            {"symbol": "053800.KQ", "name": "안랩"}, {"symbol": "356680.KQ", "name": "엑스게이트"},
+            {"symbol": "263860.KQ", "name": "지니언스"}, {"symbol": "042510.KQ", "name": "라온시큐어"},
+        ],
+    },
+    {
+        "id": "kr_robot", "market": "KR", "emoji": "🤖", "name": "국내 로보틱스 · 자율주행",
+        "desc": "휴머노이드·협동로봇·모빌리티 피지컬 AI", "etfs": [],
+        "stocks": [
+            {"symbol": "277810.KQ", "name": "레인보우로보틱스"}, {"symbol": "454910.KS", "name": "두산로보틱스"}, {"symbol": "005380.KS", "name": "현대차"},
+        ],
+    },
+    {
+        "id": "kr_defense", "market": "KR", "emoji": "🚀", "name": "국내 방산 · 우주항공",
+        "desc": "글로벌 수주 잔고·지정학 리스크 방어주", "etfs": [],
+        "stocks": [
+            {"symbol": "012450.KS", "name": "한화에어로스페이스"}, {"symbol": "079550.KS", "name": "LIG넥스원"}, {"symbol": "047810.KS", "name": "한국항공우주"},
+        ],
+    },
+    {
+        "id": "kr_bio", "market": "KR", "emoji": "💊", "name": "국내 바이오 · 헬스케어",
+        "desc": "CDMO 수주·기술수출·JP모건 헬스케어 모멘텀", "etfs": [],
+        "stocks": [
+            {"symbol": "207940.KS", "name": "삼성바이오로직스"}, {"symbol": "068270.KS", "name": "셀트리온"}, {"symbol": "196170.KQ", "name": "알테오젠"},
         ],
     },
 ]
 
 
 def fetch_yahoo(symbol):
-    url = (
-        "https://query1.finance.yahoo.com/v8/finance/chart/"
-        f"{urllib.parse.quote(symbol)}?interval=1d&range=5d"
-    )
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?interval=1d&range=5d"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=8) as resp:
+    with urllib.request.urlopen(req, timeout=6) as resp:
         payload = json.loads(resp.read().decode("utf-8"))
     res = payload["chart"]["result"][0]
     meta = res["meta"]
-    closes = [
-        c
-        for c in res.get("indicators", {}).get("quote", [{}])[0].get("close", [])
-        if c is not None
-    ]
+    closes = [c for c in res.get("indicators", {}).get("quote", [{}])[0].get("close", []) if c is not None]
     price = meta.get("regularMarketPrice") or (closes[-1] if closes else None)
     prev_1d = closes[-2] if len(closes) >= 2 else meta.get("chartPreviousClose")
     prev_5d = meta.get("chartPreviousClose") or (closes[0] if closes else price)
     high_52w = meta.get("fiftyTwoWeekHigh")
-
-    chg_1d = ((price - prev_1d) / prev_1d * 100) if (price and prev_1d) else 0.0
-    chg_5d = ((price - prev_5d) / prev_5d * 100) if (price and prev_5d) else 0.0
-    dd_52w = ((price - high_52w) / high_52w * 100) if (price and high_52w) else None
-
     return {
         "symbol": symbol,
         "price": round(float(price), 2) if price is not None else None,
-        "chg_1d": round(float(chg_1d), 2),
-        "chg_5d": round(float(chg_5d), 2),
+        "chg_1d": round(float(((price - prev_1d) / prev_1d * 100) if (price and prev_1d) else 0.0), 2),
+        "chg_5d": round(float(((price - prev_5d) / prev_5d * 100) if (price and prev_5d) else 0.0), 2),
         "high_52w": round(float(high_52w), 2) if high_52w else None,
-        "dd_52w": round(float(dd_52w), 1) if dd_52w is not None else None,
+        "dd_52w": round(float(((price - high_52w) / high_52w * 100)), 1) if (price and high_52w) else None,
     }
 
 
-def build_payload():
-    all_symbols = [x["symbol"] for x in INDICES]
-    for t in THEMES:
-        for s in t["stocks"]:
-            all_symbols.append(s["symbol"])
-        for e in t["etfs"]:
-            all_symbols.append(e)
-    all_symbols = list(dict.fromkeys(all_symbols))
-
-    quotes = {}
-    empty = lambda sym: {"symbol": sym, "price": None, "chg_1d": 0.0, "chg_5d": 0.0, "dd_52w": None}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
-        future_map = {ex.submit(fetch_yahoo, sym): sym for sym in all_symbols}
-        for fut in concurrent.futures.as_completed(future_map):
-            sym = future_map[fut]
-            try:
-                quotes[sym] = fut.result()
-            except Exception:
-                quotes[sym] = empty(sym)
-
-    idx_out = [{**i, **quotes.get(i["symbol"], {})} for i in INDICES]
-
-    themes_out = []
-    for t in THEMES:
-        stocks_out = [
-            {**s, **quotes.get(s["symbol"], {}), "pinned": False} for s in t["stocks"]
-        ]
-        etfs_out = [{"symbol": e, **quotes.get(e, {})} for e in t["etfs"]]
-        themes_out.append(
-            {
-                "id": t["id"],
-                "emoji": t["emoji"],
-                "name": t["name"],
-                "desc": t["desc"],
-                "etfs": etfs_out,
-                "stocks": stocks_out,
-            }
-        )
-
-    updated = datetime.now(KST).strftime("%m/%d %H:%M")
-    return {"indices": idx_out, "themes": themes_out, "pins": [], "updated": updated}
+def fetch_news():
+    feeds = [
+        ("KR", "https://news.google.com/rss/search?q=%EC%BD%94%EC%8A%A4%ED%94%BC+OR+SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4+OR+%EB%B0%98%EB%8F%84%EC%B2%B4&hl=ko&gl=KR&ceid=KR:ko"),
+        ("US", "https://news.google.com/rss/search?q=US+stock+market+OR+semiconductor+OR+Fed&hl=en-US&gl=US&ceid=US:en"),
+    ]
+    out = []
+    for market, url in feeds:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=6) as r:
+                root = ET.fromstring(r.read())
+            for it in root.findall(".//item")[:8]:
+                raw_title = (it.findtext("title") or "").strip()
+                link = (it.findtext("link") or "").strip()
+                pub = (it.findtext("pubDate") or "").strip()
+                title, source = raw_title.rsplit(" - ", 1) if " - " in raw_title else (raw_title, "")
+                ts, time_str = 0.0, ""
+                if pub:
+                    try:
+                        dt = parsedate_to_datetime(pub).astimezone(KST)
+                        ts, time_str = dt.timestamp(), dt.strftime("%m/%d %H:%M")
+                    except Exception:
+                        pass
+                out.append({"market": market, "title": title.strip(), "source": source.strip(), "link": link, "time": time_str, "ts": ts})
+        except Exception:
+            pass
+    out.sort(key=lambda x: x["ts"], reverse=True)
+    return out[:16]
 
 
 def main():
-    payload = build_payload()
+    all_symbols = [x["symbol"] for x in INDICES]
+    for t in THEMES:
+        all_symbols.extend(s["symbol"] for s in t["stocks"])
+        all_symbols.extend(t["etfs"])
+    all_symbols = list(dict.fromkeys(all_symbols))
+
+    quotes = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+        futs = {ex.submit(fetch_yahoo, sym): sym for sym in all_symbols}
+        for fut in concurrent.futures.as_completed(futs):
+            sym = futs[fut]
+            try:
+                quotes[sym] = fut.result()
+            except Exception:
+                quotes[sym] = {"symbol": sym, "price": None, "chg_1d": 0.0, "chg_5d": 0.0, "dd_52w": None}
+
+    payload = {
+        "indices": [{**i, **quotes.get(i["symbol"], {})} for i in INDICES],
+        "themes": [
+            {
+                "id": t["id"], "market": t["market"], "emoji": t["emoji"], "name": t["name"], "desc": t["desc"],
+                "etfs": [{"symbol": e, **quotes.get(e, {})} for e in t["etfs"]],
+                "stocks": [{**s, **quotes.get(s["symbol"], {}), "market": t["market"]} for s in t["stocks"]],
+            }
+            for t in THEMES
+        ],
+        "news": fetch_news(),
+        "updated": time.strftime("%m/%d %H:%M", time.localtime()),
+    }
     with open(OUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=1)
-        f.write("\n")
-    missing = [
-        s["symbol"]
-        for t in payload["themes"]
-        for s in t["stocks"]
-        if s.get("price") is None
-    ]
-    print(f"wrote {OUT_PATH} updated={payload['updated']} themes={len(payload['themes'])} missing={missing}")
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    print("Updated", OUT_PATH, "at", payload["updated"])
 
 
 if __name__ == "__main__":

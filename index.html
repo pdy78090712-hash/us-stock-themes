@@ -2,9 +2,8 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="미국 주식 테마별 시세판 — AI 반도체, AI SW, 사이버보안, 전력 인프라, 로보틱스, 양자·바이오 테마의 대표 종목과 ETF 시세">
-<title>미국 주식 테마별 시세판</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>한·미 주식 테마별 시세판</title>
 <style>
   :root {
     --bg: #f6f7f9;
@@ -21,26 +20,26 @@
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body {
-    margin: 0 auto;
-    max-width: 760px;
+    margin: 0;
     padding: 16px 14px 36px;
     background: var(--bg);
     color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
     font-size: 15px;
     line-height: 1.45;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
   }
   .header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 8px;
     margin-bottom: 12px;
   }
   .header h1 {
     margin: 0;
-    font-size: 20px;
+    font-size: 19px;
     font-weight: 700;
     letter-spacing: -0.3px;
   }
@@ -58,27 +57,38 @@
     background: var(--card);
     color: var(--text);
     border-radius: 10px;
-    padding: 8px 12px;
-    min-height: 36px;
+    padding: 6px 11px;
     font-size: 13px;
     font-weight: 600;
     cursor: pointer;
   }
-  .btn-refresh:hover { background: var(--bg); }
-  .btn-refresh:active { transform: translateY(1px); }
-  .btn-refresh:disabled { opacity: 0.5; cursor: default; }
+  .btn-refresh:disabled { opacity: 0.5; }
 
-  .notice {
-    display: none;
-    background: #fff7ed;
-    border: 1px solid #fed7aa;
-    color: #9a3412;
+  .market-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+    background: var(--chip-bg);
+    padding: 4px;
     border-radius: 12px;
-    padding: 10px 12px;
-    font-size: 13px;
     margin-bottom: 12px;
   }
-  .notice.show { display: block; }
+  .m-tab {
+    border: none;
+    background: transparent;
+    color: var(--sub);
+    padding: 8px 4px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .m-tab.active {
+    background: var(--card);
+    color: var(--text);
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+  }
 
   .indices {
     display: grid;
@@ -104,17 +114,13 @@
     display: flex;
     align-items: baseline;
     justify-content: space-between;
-    gap: 6px;
-    flex-wrap: wrap;
   }
   .idx-chg { font-size: 12px; font-weight: 600; }
   .up { color: var(--up); }
   .down { color: var(--down); }
   .flat { color: var(--sub); }
 
-  .search-wrap {
-    margin-bottom: 10px;
-  }
+  .search-wrap { margin-bottom: 10px; }
   .search-input {
     width: 100%;
     padding: 10px 12px;
@@ -122,10 +128,8 @@
     border-radius: 12px;
     background: var(--card);
     font-size: 14px;
-    color: var(--text);
     outline: none;
   }
-  .search-input:focus { border-color: #9ca3af; }
 
   .chips {
     display: flex;
@@ -141,7 +145,7 @@
     border: none;
     background: var(--chip-bg);
     color: var(--text);
-    padding: 8px 13px;
+    padding: 7px 12px;
     border-radius: 999px;
     font-size: 13px;
     font-weight: 600;
@@ -170,6 +174,15 @@
     font-size: 17px;
     font-weight: 700;
     margin: 0;
+  }
+  .mkt-tag {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--chip-bg);
+    color: var(--sub);
+    flex-shrink: 0;
   }
   .theme-desc {
     font-size: 13px;
@@ -208,16 +221,13 @@
   .pin-btn {
     border: none;
     background: none;
-    padding: 6px;
-    margin: -4px 0;
-    font-size: 18px;
+    padding: 2px;
+    font-size: 16px;
     cursor: pointer;
     line-height: 1;
-    color: #9ca3af;
-    border-radius: 8px;
+    color: #d1d5db;
   }
-  .pin-btn:hover { background: var(--bg); }
-  .pin-btn.pinned { color: #d97706; }
+  .pin-btn.pinned { color: #f59e0b; }
   .stock-name {
     font-weight: 600;
     font-size: 15px;
@@ -248,74 +258,81 @@
     font-weight: 600;
     padding: 2px 6px;
     border-radius: 6px;
-    white-space: nowrap;
   }
   .badge.up { background: var(--up-bg); color: var(--up); }
   .badge.down { background: var(--down-bg); color: var(--down); }
   .badge.flat { background: var(--bg); color: var(--sub); }
 
+  .news-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 13px 14px;
+    margin-bottom: 10px;
+  }
+  .news-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--sub);
+    margin-bottom: 5px;
+  }
+  .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--text);
+  }
   .empty {
     text-align: center;
     padding: 32px 12px;
     color: var(--sub);
     font-size: 14px;
   }
-  .footer {
-    margin-top: 18px;
-    text-align: center;
-    font-size: 11px;
-    color: var(--sub);
-  }
-  @media (max-width: 380px) {
-    .indices { grid-template-columns: 1fr; }
-  }
 </style>
 </head>
 <body>
   <div class="header">
-    <h1>🇺🇸 미국 테마 시세판</h1>
+    <h1>📊 한·미 테마 시세판</h1>
     <div class="header-right">
       <span id="updated" class="updated"></span>
-      <button id="refreshBtn" class="btn-refresh" type="button" onclick="refreshData()">새로고침</button>
+      <button id="refreshBtn" class="btn-refresh" onclick="loadData(true)">새로고침</button>
     </div>
   </div>
 
-  <div id="notice" class="notice" role="status"></div>
+  <div class="market-tabs">
+    <button class="m-tab active" data-m="ALL" onclick="setMarket('ALL')">🌐 전체</button>
+    <button class="m-tab" data-m="US" onclick="setMarket('US')">🇺🇸 미국</button>
+    <button class="m-tab" data-m="KR" onclick="setMarket('KR')">🇰🇷 국내</button>
+    <button class="m-tab" data-m="NEWS" onclick="setMarket('NEWS')">📰 주요 뉴스</button>
+  </div>
+
   <div id="indices" class="indices"></div>
 
   <div class="search-wrap">
-    <input id="searchInput" class="search-input" type="text" placeholder="종목명 · 티커 · 테마 검색 (예: NVDA, 팔란티어, 원전)" oninput="render()">
+    <input id="searchInput" class="search-input" type="text" placeholder="종목명 · 티커 · 테마 · 뉴스 검색 (예: SK하이닉스, NVDA, 안랩)" oninput="render()">
   </div>
 
   <div id="chips" class="chips"></div>
-  <div id="themes"><div class="empty">시세 데이터를 불러오는 중…</div></div>
-
-  <div class="footer">시세 출처: Yahoo Finance · 종가 기준 · 별표(관심 종목)는 이 브라우저에만 저장됩니다</div>
+  <div id="themes"></div>
 
 <script>
 const PIN_KEY = "usThemesPins_v1";
-let state = { indices: [], themes: [], updated: "" };
-let pins = readPins();
+let state = { indices: [], themes: [], news: [], updated: "" };
+let pins = [];
+try {
+  const saved = JSON.parse(localStorage.getItem(PIN_KEY) || "[]");
+  if (Array.isArray(saved)) pins = saved;
+} catch (e) {}
+
+let activeMarket = "ALL";
 let activeFilter = "all";
 let loadedAt = null;
 
-function readPins() {
-  try {
-    const raw = localStorage.getItem(PIN_KEY);
-    const arr = raw ? JSON.parse(raw) : [];
-    return Array.isArray(arr) ? arr.filter(x => typeof x === "string") : [];
-  } catch (e) {
-    return [];
-  }
-}
-function writePins() {
-  try { localStorage.setItem(PIN_KEY, JSON.stringify(pins)); } catch (e) { /* 저장 불가 환경 */ }
-}
-function esc(s) {
-  return String(s == null ? "" : s)
-    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
-}
 function cls(v) {
   if (v > 0) return "up";
   if (v < 0) return "down";
@@ -323,20 +340,41 @@ function cls(v) {
 }
 function fmtPct(v) {
   if (v === null || v === undefined) return "-";
-  return (v > 0 ? "+" : "") + Number(v).toFixed(2) + "%";
+  return (v > 0 ? "+" : "") + v.toFixed(2) + "%";
 }
-function fmtPrice(v) {
+function fmtPrice(v, market, symbol) {
   if (v === null || v === undefined) return "-";
+  if (symbol === "KRW=X" || market === "KR" || (symbol && (symbol.endsWith(".KS") || symbol.endsWith(".KQ")))) {
+    return Math.round(v).toLocaleString("ko-KR") + "원";
+  }
   return "$" + Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 function fmtClock(d) {
-  const p = n => String(n).padStart(2, "0");
-  return p(d.getHours()) + ":" + p(d.getMinutes()) + ":" + p(d.getSeconds());
+  const hh = String(d.getHours()).padStart(2, "0");
+  const mm = String(d.getMinutes()).padStart(2, "0");
+  const ss = String(d.getSeconds()).padStart(2, "0");
+  return `${hh}:${mm}:${ss}`;
 }
-function showNotice(msg) {
-  const el = document.getElementById("notice");
-  el.textContent = msg || "";
-  el.classList.toggle("show", !!msg);
+
+function setMarket(m) {
+  activeMarket = m;
+  activeFilter = "all";
+  document.querySelectorAll(".m-tab").forEach(el => {
+    el.classList.toggle("active", el.dataset.m === m);
+  });
+  render();
+}
+
+function setFilter(id) {
+  activeFilter = id;
+  render();
+}
+
+function togglePin(symbol) {
+  if (pins.includes(symbol)) pins = pins.filter(x => x !== symbol);
+  else pins.push(symbol);
+  try { localStorage.setItem(PIN_KEY, JSON.stringify(pins)); } catch (e) {}
+  render();
 }
 
 function render() {
@@ -347,15 +385,47 @@ function render() {
     updatedEl.textContent = "";
   }
 
-  const idxEl = document.getElementById("indices");
-  idxEl.innerHTML = (state.indices || []).map(i => {
+  const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+  const themesEl = document.getElementById("themes");
+
+  if (activeMarket === "NEWS") {
+    document.getElementById("indices").style.display = "none";
+    document.getElementById("chips").innerHTML = [
+      { id: "all", label: "전체 뉴스" },
+      { id: "KR", label: "🇰🇷 국내 증시" },
+      { id: "US", label: "🇺🇸 미국 증시" },
+    ].map(c => `<button class="chip ${activeFilter === c.id ? "active" : ""}" onclick="setFilter('${c.id}')">${c.label}</button>`).join("");
+
+    let newsList = state.news || [];
+    if (activeFilter === "KR" || activeFilter === "US") {
+      newsList = newsList.filter(n => n.market === activeFilter);
+    }
+    if (q) {
+      newsList = newsList.filter(n => (n.title || "").toLowerCase().includes(q) || (n.source || "").toLowerCase().includes(q));
+    }
+    themesEl.innerHTML = newsList.length ? newsList.map(n => `
+      <a class="news-card" href="${n.link}" target="_blank" rel="noopener">
+        <div class="news-meta">
+          <span class="mkt-tag">${n.market === "KR" ? "🇰🇷 국내" : "🇺🇸 미국"}</span>
+          <span>${n.source || "뉴스"}</span>
+          ${n.time ? `<span>· ${n.time}</span>` : ""}
+        </div>
+        <div class="news-title">${n.title}</div>
+      </a>
+    `).join("") : `<div class="empty">표시할 뉴스가 없어요.</div>`;
+    return;
+  }
+
+  document.getElementById("indices").style.display = "grid";
+  const idxList = (state.indices || []).filter(i => activeMarket === "ALL" || !i.market || i.market === activeMarket);
+  document.getElementById("indices").innerHTML = idxList.map(i => {
     const isKrw = i.symbol === "KRW=X";
     const valStr = isKrw
       ? (i.price ? Math.round(i.price).toLocaleString("ko-KR") + "원" : "-")
       : (i.price ? Number(i.price).toLocaleString("en-US", { maximumFractionDigits: 2 }) : "-");
     return `
       <div class="idx-card">
-        <div class="idx-name">${esc(i.name)}</div>
+        <div class="idx-name">${i.name}</div>
         <div class="idx-val">
           <span>${valStr}</span>
           <span class="idx-chg ${cls(i.chg_1d)}">${fmtPct(i.chg_1d)}</span>
@@ -363,48 +433,47 @@ function render() {
       </div>`;
   }).join("");
 
+  const visibleThemes = (state.themes || []).filter(t => activeMarket === "ALL" || t.market === activeMarket);
   const chipItems = [{ id: "all", label: "전체" }, { id: "pinned", label: `⭐ 관심 (${pins.length})` }];
-  (state.themes || []).forEach(t => chipItems.push({ id: t.id, label: `${t.emoji} ${t.name.split(" · ")[0]}` }));
+  visibleThemes.forEach(t => chipItems.push({ id: t.id, label: `${t.emoji} ${t.name.replace("국내 ", "").split(" · ")[0]}` }));
   document.getElementById("chips").innerHTML = chipItems.map(c => `
-    <button class="chip ${activeFilter === c.id ? "active" : ""}" type="button" onclick="setFilter('${c.id}')">${esc(c.label)}</button>
+    <button class="chip ${activeFilter === c.id ? "active" : ""}" onclick="setFilter('${c.id}')">${c.label}</button>
   `).join("");
 
-  const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
-  const themesEl = document.getElementById("themes");
   let html = "";
-
-  (state.themes || []).forEach(t => {
+  visibleThemes.forEach(t => {
     if (activeFilter !== "all" && activeFilter !== "pinned" && activeFilter !== t.id) return;
-    let stocks = (t.stocks || []).slice();
+    let stocks = t.stocks || [];
     if (activeFilter === "pinned") {
       stocks = stocks.filter(s => pins.includes(s.symbol));
     }
     if (q) {
-      const themeMatch = (t.name || "").toLowerCase().includes(q) || (t.desc || "").toLowerCase().includes(q);
+      const themeMatch = t.name.toLowerCase().includes(q) || t.desc.toLowerCase().includes(q);
       if (!themeMatch) {
-        stocks = stocks.filter(s => s.symbol.toLowerCase().includes(q) || (s.name || "").toLowerCase().includes(q));
+        stocks = stocks.filter(s => s.symbol.toLowerCase().includes(q) || s.name.toLowerCase().includes(q));
       }
     }
     if (!stocks.length) return;
 
-    const etfsHtml = (t.etfs || []).map(e => `
-      <span class="etf-pill">${esc(e.symbol)} <span class="${cls(e.chg_1d)}">${fmtPct(e.chg_1d)}</span></span>
-    `).join("");
+    const etfsHtml = (t.etfs || []).length ? `<div class="etf-row">` + t.etfs.map(e => `
+      <span class="etf-pill">${e.symbol.replace(".KS","")} <span class="${cls(e.chg_1d)}">${fmtPct(e.chg_1d)}</span></span>
+    `).join("") + `</div>` : "";
 
     const rowsHtml = stocks.map(s => {
       const isPinned = pins.includes(s.symbol);
       const ddStr = (s.dd_52w !== null && s.dd_52w !== undefined) ? `고점대비 ${s.dd_52w}%` : "";
+      const symLabel = s.symbol.replace(".KS", "").replace(".KQ", "");
       return `
         <div class="stock-row">
           <div class="stock-left">
-            <button class="pin-btn ${isPinned ? "pinned" : ""}" type="button" title="${isPinned ? "관심 종목 해제" : "관심 종목 추가"}" aria-label="${esc(s.name)} 관심 종목 ${isPinned ? "해제" : "추가"}" aria-pressed="${isPinned}" onclick="togglePin('${esc(s.symbol)}')">${isPinned ? "★" : "☆"}</button>
+            <button class="pin-btn ${isPinned ? "pinned" : ""}" onclick="togglePin('${s.symbol}')">${isPinned ? "★" : "☆"}</button>
             <div>
-              <div class="stock-name">${esc(s.name)}</div>
-              <div class="stock-meta">${esc(s.symbol)}${ddStr ? " · " + ddStr : ""}</div>
+              <div class="stock-name">${s.name}</div>
+              <div class="stock-meta">${symLabel}${ddStr ? " · " + ddStr : ""}</div>
             </div>
           </div>
           <div class="stock-right">
-            <div class="stock-price">${fmtPrice(s.price)}</div>
+            <div class="stock-price">${fmtPrice(s.price, s.market || t.market, s.symbol)}</div>
             <div class="badges">
               <span class="badge ${cls(s.chg_1d)}">1일 ${fmtPct(s.chg_1d)}</span>
               <span class="badge ${cls(s.chg_5d)}">5일 ${fmtPct(s.chg_5d)}</span>
@@ -413,75 +482,46 @@ function render() {
         </div>`;
     }).join("");
 
+    const mktBadge = t.market === "KR" ? "🇰🇷 국내" : "🇺🇸 미국";
     html += `
       <div class="theme-card">
         <div class="theme-head">
           <div>
-            <h2 class="theme-title">${esc(t.emoji)} ${esc(t.name)}</h2>
-            <p class="theme-desc">${esc(t.desc)}</p>
+            <h2 class="theme-title">${t.emoji} ${t.name}</h2>
+            <p class="theme-desc">${t.desc}</p>
           </div>
+          <span class="mkt-tag">${mktBadge}</span>
         </div>
-        <div class="etf-row">${etfsHtml}</div>
+        ${etfsHtml}
         ${rowsHtml}
       </div>`;
   });
 
-  const loading = !loadedAt && !(state.themes || []).length;
-  themesEl.innerHTML = html || `<div class="empty">${loading ? "시세 데이터를 불러오는 중…" : ((state.themes || []).length ? "조건에 맞는 종목이 없어요." : "표시할 시세가 없어요.")}</div>`;
+  themesEl.innerHTML = html || `<div class="empty">조건에 맞는 종목이 없어요.</div>`;
 }
 
-function setFilter(id) {
-  activeFilter = id;
-  render();
-}
-
-// data.json을 다시 불러온다 (GitHub Pages는 정적 호스팅이라 파일만 갱신/로드한다)
-async function loadData() {
-  const res = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
-  if (!res.ok) throw new Error("HTTP " + res.status);
-  const data = await res.json();
-  if (!data || !Array.isArray(data.themes)) throw new Error("잘못된 데이터");
-  state = {
-    indices: Array.isArray(data.indices) ? data.indices : [],
-    themes: data.themes,
-    updated: data.updated || ""
-  };
-  loadedAt = new Date();
-}
-
-async function refreshData() {
+async function loadData(isManual) {
   const btn = document.getElementById("refreshBtn");
-  btn.disabled = true;
-  btn.textContent = "불러오는 중...";
+  if (isManual) {
+    btn.disabled = true;
+    btn.textContent = "조회 중...";
+  }
   try {
-    await loadData();
-    showNotice("");
-  } catch (e) {
-    showNotice("시세 데이터를 불러오지 못했어요. 잠시 후 새로고침을 다시 눌러 주세요.");
+    const res = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
+    if (res.ok) {
+      state = await res.json();
+      loadedAt = new Date();
+    }
   } finally {
-    btn.disabled = false;
-    btn.textContent = "새로고침";
+    if (isManual) {
+      btn.disabled = false;
+      btn.textContent = "새로고침";
+    }
     render();
   }
 }
 
-function togglePin(symbol) {
-  if (pins.includes(symbol)) {
-    pins = pins.filter(x => x !== symbol);
-  } else {
-    pins = pins.concat([symbol]);
-  }
-  writePins();
-  render();
-}
-
-render();
-loadData()
-  .then(() => { showNotice(""); render(); })
-  .catch(() => {
-    showNotice("시세 데이터를 불러오지 못했어요. 잠시 후 새로고침을 다시 눌러 주세요.");
-    render();
-  });
+loadData(false);
 </script>
 </body>
 </html>
