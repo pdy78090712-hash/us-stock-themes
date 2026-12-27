@@ -2365,6 +2365,30 @@
   ],
   "news": [
     {
+      "market": "KR",
+      "title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
+      "source": "네이버·연합뉴스",
+      "link": "https://n.news.naver.com/mnews/article/001/0016522293",
+      "time": "12/28 06:45",
+      "ts": 1798407900.0
+    },
+    {
+      "market": "KR",
+      "title": "모닝 브리핑. 연휴 중 나온 호재, 악재 총정리. 반도체 통제법, 주요 특징주, 한국 지표들. 오늘부터 3일간 수급 급변 예정. 압도적 랠리 진행 중인 종목들. …",
+      "source": "텔레그램·시황맨",
+      "link": "https://t.me/shmstory/9370",
+      "time": "12/28 06:35",
+      "ts": 1798407331.0
+    },
+    {
+      "market": "KR",
+      "title": "\"큰 기대 없었는데 더 사둘까\"…가전 명가 변신에 개미 '술렁' [투자톡]",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005370257",
+      "time": "12/28 06:31",
+      "ts": 1798407078.0
+    },
+    {
       "market": "US",
       "title": "트럼프 대통령: 불필요하므로 2026년 수출 통제 현대화법에 서명하지 않을 것",
       "source": "세이브티커·속보",
@@ -2395,6 +2419,14 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005783360",
       "time": "12/28 06:14",
       "ts": 1798406049.0
+    },
+    {
+      "market": "KR",
+      "title": "“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TQXIzaVZWTlMtS3dMZEduN3JBYzRJOVg2eTNDalp2aTY3dzF4Ylh2bEh0VHpHbjUyMmpDSHNjQmtMRlU5alpGNUx2RVlpcGxXUmc?oc=5",
+      "time": "12/28 06:13",
+      "ts": 1798406013.0
     },
     {
       "market": "KR",
@@ -2430,23 +2462,15 @@
     },
     {
       "market": "KR",
-      "title": "윈도드레싱하고 북클로징…연말 증시의 비밀 [손엄지의 주식살롱]",
-      "source": "네이버·뉴스1",
-      "link": "https://n.news.naver.com/mnews/article/421/0009366884",
-      "time": "12/28 06:00",
-      "ts": 1798405200.0
-    },
-    {
-      "market": "KR",
-      "title": "현대차 로봇·자율주행 기대에 ETF '들썩'…주간 수익률 15%↑",
-      "source": "네이버·뉴스1",
-      "link": "https://n.news.naver.com/mnews/article/421/0009366882",
-      "time": "12/28 06:00",
-      "ts": 1798405200.0
+      "title": "내년 경제, 반도체 훈풍에도 양극화…민생회복 과제",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55R1ROTWE4dGZremJUXzhVMzdCZnlUMHgyRmd3N05hMHZmVkthYk8tb1VwSDllamExZDhDdHZkTjdjQWotX2tFVW9MaTRTUndWRU1GQXkwQ2tCMV9XMmtjTjEtbzZSS00?oc=5",
+      "time": "12/28 05:45",
+      "ts": 1798404300.0
     },
     {
       "market": "US",
-      "title": "The Stock Market Is Doing Something for the First Time in Decades. Here's What History Says Comes Next.",
+      "title": "주식시장이 수십년 만에 처음으로 뭔가를 하고 있다. 역사가 말하는 내용은 다음과 같습니다.",
       "source": "The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnNBcHJmTV9mU1pfTksxZmo2eUo2Tk4wRng4RDV3NjNTNUxXeDMwbW5QWWVwZ1REX2hWWnhEbFNFR25CMTA3NzNDVFp1aWl5dUp2aUxpLWZiVk1TNnJxemRmanhDb1ZzQlV5emQyYldsUlJRWGgzRjdINTk1cHA4dW03QkdVanRhMFVuMjNaajJUWTZwQmZMRU1JU0VJNjMzeUhobWVQRm9pekF2TC1xcWJNcjdnTWRNUXQ0SUxxbFVIMWlHS3BQYU51MkE3Vm9meDNKM2Z0cVRLN1U?oc=5",
       "time": "12/28 05:00",
@@ -2471,7 +2495,7 @@
     },
     {
       "market": "US",
-      "title": "Key US Stock Market Risks in 2027: AI Bubble, Bond Vigilantes, Cybersecurity",
+      "title": "2027년 미국 주식 시장의 주요 위험: AI 버블, 채권 자경단, 사이버 보안",
       "source": "Benzinga",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekYyYi10M3B4TmRtd2paTnVkWFlJYkVuNUFDMlNLWVdyc2lUVFZQaHo0SUNUVHJrYzBJYTJJRDVONDBseE03clRBOTN1VjVNeFN5VlBsWGoyMmhEZ1ZERHhvOWluMllWUVpqaDBONUhDMk5WVm1MSjZYak9wVVhlb25CWDR0U3dUWHBVaHAzeEpINThUWXZIRTdXeWRTWUpUeTVhaWt2VnZYVVg4dkdoS0RLYnMteGhCYWZXanhqNzk1M1NleFNxUjV3?oc=5",
       "time": "12/28 04:20",
@@ -2488,7 +2512,7 @@
     },
     {
       "market": "US",
-      "title": "Will the Stock Market Crash in 2027? What History Says.",
+      "title": "2027년 주식시장은 붕괴될 것인가? 역사가 말하는 것.",
       "source": "Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHJEN1FUNGdBR3pUNk84LUVnSVFVNERlZ1A3eUFDM3MwRWpmYTNJS3A5MHE5ZzJTOGJmQlNLLWlGdGZLcWtydmh0cW41SXBVUVdWWUFIM1hreGc5OGZwTFNFQjJkaHUybWlxajNLSXF3WHRmSXFhWkVuUWYzdXlBZmRYYm4?oc=5",
       "time": "12/28 02:05",
@@ -2513,7 +2537,7 @@
     },
     {
       "market": "US",
-      "title": "U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec",
+      "title": "미국 주식 시장: S&P 500, Nasdaq, Dow Jones는 2026년 마지막 월요일의 주요 요인에 의해 주도될 예정입니다.",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQnp4cXIwVml5dkJFa3JONi1kUTctcWwxVVZINlpGd3pvczBlaTg4VXVZX0t1TnUzTkNQR2hxcHRLUTNtMl9DYmhYc0Jjd2ZETVRsM0ltVmp0Y3hQSmlMbmRYdGhxZFN2Y0lBZ1FhTElfZ0h0QnBGWmRrdS03S2lUd1Rsd1RJbUROV0ttOGYxbXFKSzl5WERBSklNSlpNaXJnOHRMNDhIWk5kMXJmUDFpMkFVRlpKR2ZHdTJXeWYteGNaYnlGSV8xMlhsbWpsWk9LVXRIaWJ2RE9EYU9uTEl0NVFVOXpEbFk5WTVXRHVRQVR1OU02OHNsc01MWkxwdjdwUlBudlBBOEhjNDZ6WnE2ODRXaXYyQ1N6ZkhaSUF2ZXVMVWd5aHA5MEdrd212Yk9P0gG2AkFVX3lxTFBEVG8ySE1TREZyeENXZ3NuX0FWb05DYzR4Wmxrb1VoSUh6T3gzYU41M3BmNHQ3WEp2RmZFaTZDWWlZbW1zaHptMEtYbWVxbXJKRUtrRjVTNlhkZlRqQWVEX3pGTDFrNVZjU3dqeFZMMEJCM0pzVnVFOGp4RFNLZ2RFTEpxWDJnU2lYM3NfaU05d25qS2wyNXhvR0RIUmVJYlFQR0FwWVJUWEVwcWROX2wwb2EzLW1hdzdMdjBHeW5MSmxWWmRkd0JjSl9CWTE2Yy0yNmtkYXdGZGo2UmRIMEJmSk9JYUkySXo5TC1hUDBicktBSzVUZTQyUnMtSVBhNjdDaHYwS2dySW9UVVQ0bnU0NTVfNTJfV2NhNXlrT3ZDakJXWGQwV2RCenNXbVpKcEdSWmgxZWc?oc=5",
       "time": "12/28 01:27",
@@ -2546,7 +2570,7 @@
     },
     {
       "market": "US",
-      "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
+      "title": "이번 주 미국 주식 시장: 월스트리트는 2주 연속 녹색 마감 - 산타 랠리가 한 주 더 연장될까?",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
       "time": "12/27 22:40",
@@ -2584,30 +2608,6 @@
       "link": "https://www.saveticker.com/news",
       "time": "12/27 21:50",
       "ts": 1798375800.0
-    },
-    {
-      "market": "US",
-      "title": "이스라엘, 헤즈볼라 최고 군사지휘관 사살…아이젠코트 정부 반대 시위 격화",
-      "source": "세이브티커·SAVE PICK",
-      "link": "https://www.saveticker.com/news",
-      "time": "12/27 21:45",
-      "ts": 1798375500.0
-    },
-    {
-      "market": "US",
-      "title": "이란, 헤즈볼라 사령관 사망한 이스라엘 공습 규탄…유엔에 대응 촉구",
-      "source": "세이브티커·SAVE PICK",
-      "link": "https://www.saveticker.com/news",
-      "time": "12/27 21:33",
-      "ts": 1798374780.0
-    },
-    {
-      "market": "KR",
-      "title": "✅ '과잠' 이어 '교복' 행진, 다음 주도 대학 총회 줄이어",
-      "source": "텔레그램·주식 급등일보",
-      "link": "https://t.me/FastStockNews/129974",
-      "time": "12/27 20:38",
-      "ts": 1798371498.0
     }
   ],
   "cafe_digest": {
@@ -4241,5 +4241,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 06:34"
+  "updated": "12/28 07:03"
 }
