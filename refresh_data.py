@@ -284,8 +284,15 @@ def fetch_news():
         for item, ko in zip(us_items, translated):
             item["title_en"] = item["title"]
             item["title"] = ko
+    try:
+        st_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "saveticker-news.json")
+        if os.path.isfile(st_path):
+            with open(st_path, encoding="utf-8") as sf:
+                out.extend(json.load(sf))
+    except Exception:
+        pass
     out.sort(key=lambda x: x["ts"], reverse=True)
-    return out[:24]
+    return out[:30]
 
 
 def fetch_krx_futures():

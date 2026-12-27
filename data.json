@@ -2365,6 +2365,63 @@
   ],
   "news": [
     {
+      "market": "US",
+      "title": "[2보] 이스라엘 중앙은행 총재 아미르 야론, 사임 발표",
+      "source": "세이브티커·로이터",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 22:42",
+      "ts": 1798378920.0
+    },
+    {
+      "market": "US",
+      "title": "이번 주 미국 주식 시장: 월스트리트는 2주 연속 녹색 마감 - 산타 랠리가 한 주 더 연장될까?",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
+      "time": "12/27 22:40",
+      "ts": 1798378850.0,
+      "title_en": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?"
+    },
+    {
+      "market": "US",
+      "title": "사우디 주도 연합군: 예멘 후티 반군, 제다 발전소 변압기 공격",
+      "source": "세이브티커·속보",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 22:33",
+      "ts": 1798378380.0
+    },
+    {
+      "market": "US",
+      "title": "미국 가치주, 2000년 이후 최대 격차로 성장주 앞질러",
+      "source": "세이브티커·SAVE PICK",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 22:10",
+      "ts": 1798377000.0
+    },
+    {
+      "market": "US",
+      "title": "미 군함, 크리스마스이브 쿠바 인근서 포착…",
+      "source": "세이브티커·SAVE PICK",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 21:56",
+      "ts": 1798376160.0
+    },
+    {
+      "market": "US",
+      "title": "젤렌스키, 우크라이나가 브랸스크 지역의 러시아 미사일 부품 공장을 타격했다고 밝혀",
+      "source": "세이브티커·속보",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 21:50",
+      "ts": 1798375800.0
+    },
+    {
+      "market": "US",
+      "title": "이스라엘, 헤즈볼라 최고 군사지휘관 사살…아이젠코트 정부 반대 시위 격화",
+      "source": "세이브티커·SAVE PICK",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 21:45",
+      "ts": 1798375500.0
+    },
+    {
       "market": "KR",
       "title": "하다하다 코인까지 SK하이닉스 주가 괴롭혀…무기한 선물, 현물의 80% 육박 [투자360]",
       "source": "네이버·헤럴드경제",
@@ -2486,19 +2543,19 @@
     },
     {
       "market": "KR",
-      "title": "SK하이닉스에 엔비디아까지…반도체 허브된 멕시코",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83cGwyeDFxaTBqenFMeGFWUjQ2RlpuVUZQWlRCRGhUcmdPMjRCLWJVNjJzY2ZqWncxaXdmdDlXWTctMm9qSkxrTk5CcUctYnNkRmlCN3c4OFV0UQ?oc=5",
-      "time": "12/27 14:00",
-      "ts": 1798347602.0
-    },
-    {
-      "market": "KR",
       "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초",
       "source": "JTBC",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5",
       "time": "12/27 11:58",
       "ts": 1798340280.0
+    },
+    {
+      "market": "KR",
+      "title": "“삼전닉스? 안 가요”…연·고대 반도체학과 60% 수시 등록 포기 [이런뉴스]",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd01QRlJNaEhUb2VHc0FPSElDSmxuX3pYejBKQUlvRHN1cE1jWDk4OGJ2dmpXbG9WWU1BSGlGNEVHUDMwWmZrTFhTSXhVdVRTWndMSDA0MlR4UHc?oc=5",
+      "time": "12/27 11:53",
+      "ts": 1798339980.0
     },
     {
       "market": "KR",
@@ -2510,11 +2567,27 @@
     },
     {
       "market": "KR",
+      "title": "SK하이닉스, AI·반도체 펀드에 13조 4,000억 원 출자 결정",
+      "source": "세이브티커·주요뉴스",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 07:40",
+      "ts": 1798324800.0
+    },
+    {
+      "market": "KR",
       "title": "증시 전망대. 이번주 증시 전망, 시장 위협하는 변수와 반전 호재. 마지막 이틀이 내년 승부처인 이유. 현재 종목 장세 주도하는 5대장 공개. 연말 큰 손들이 집…",
       "source": "텔레그램·시황맨",
       "link": "https://t.me/shmstory/9368",
       "time": "12/27 06:40",
       "ts": 1798321217.0
+    },
+    {
+      "market": "KR",
+      "title": "트럼프, 반도체 수출 규제 강화 법안 서명 예고",
+      "source": "세이브티커·주요뉴스",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 02:41",
+      "ts": 1798306860.0
     },
     {
       "market": "US",
@@ -2532,31 +2605,6 @@
       "link": "https://t.me/YeouidoStory2/121601",
       "time": "12/26 20:54",
       "ts": 1798286044.0
-    },
-    {
-      "market": "KR",
-      "title": "플레어유 공연 장충체육관...외국인도 있음. Fnc엔터 ..될려나",
-      "source": "텔레그램·여의도스토리",
-      "link": "https://t.me/YeouidoStory2/121600",
-      "time": "12/26 18:44",
-      "ts": 1798278256.0
-    },
-    {
-      "market": "US",
-      "title": "투자자 중심: 2027년 미국 연준, 금, 유럽 AI 주식의 다음 단계는 무엇입니까?",
-      "source": "Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUl1cG11eHE4ckJLV2l0TnBycnl0Zk1tcFl4LUZiTlFDSGpmU3hiYmFReEhwcGw3TmdGbTFiazl3MGdoX1htT0YzaTVEUzJLdTdNbXNic2NkUGVFZnpfU3pzZDVYRFMtZ3NlNEZTeHpuNmpCVlIwdlFhQVJsWjUzNFBQQko3emJaRkhOM2I0djhLWTliTnhTamxRTFJYZlNZdm1uRy1xbDY?oc=5",
-      "time": "12/26 17:05",
-      "ts": 1798272348.0,
-      "title_en": "Investor Focus: What’s Next For the US Fed, Gold, and Europe’s AI Stocks In 2027"
-    },
-    {
-      "market": "KR",
-      "title": "📰 인기뉴스 TOP 10 (2026.12.26) ━━━━━━━━━━━━━━━━━━ 1️⃣ D램 이어 HBM도 역전…내년 메모리 시장 '삼성 천하' [서울경제 10…",
-      "source": "텔레그램·번개맞은뉴스",
-      "link": "https://t.me/stock_messenger/35777",
-      "time": "12/26 17:02",
-      "ts": 1798272148.0
     }
   ],
   "charts": {
@@ -3544,5 +3592,5 @@
       "filename": "morning-briefing-2026-12-24.mp3"
     }
   ],
-  "updated": "12/27 22:42"
+  "updated": "12/27 22:46"
 }
