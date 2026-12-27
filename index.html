@@ -349,6 +349,7 @@
     <button class="m-tab" data-m="US" onclick="setMarket('US')">🇺🇸 미국</button>
     <button class="m-tab" data-m="KR" onclick="setMarket('KR')">🇰🇷 국내</button>
     <button class="m-tab" data-m="NEWS" onclick="setMarket('NEWS')">📰 주요 뉴스</button>
+    <button class="m-tab" data-m="CAL" onclick="setMarket('CAL')">📅 일정</button>
     <button class="m-tab" data-m="BRIEF" onclick="setMarket('BRIEF')">🎙️ 브리핑</button>
   </div>
 
@@ -425,10 +426,30 @@ function setChart(key) {
   renderChart();
 }
 
+const MARKET_EVENTS = [
+  { date: "12/28 (월)", market: "KR", title: "연말 배당 마지막 매수 · 대주주 50억 회피 마지막 매도", desc: "12/31 배당기준일 종목(삼성전자·삼성전기 등) 배당 권리 확보 마감일. 대주주 양도세 회피 매도 마감." },
+  { date: "12/29 (화)", market: "KR", title: "연말 배당락일 · SK하이닉스 3분기 배당 지급", desc: "12/31 기준일 종목 배당락 반영(SK하이닉스·현대차 등 이연 종목 제외). SK하이닉스 3분기 배당금 14.1조 원 지급." },
+  { date: "12/30 (수)", market: "KR", title: "2026년 국내 증시 폐장일 (최종 거래일)", desc: "올해 마지막 정규장 거래일. 대주주 50억 평가 종가 기준일. 18시 파생 야간거래 정상 운영." },
+  { date: "12/31 (목) 04:00", market: "US", title: "미국 12월 FOMC 의사록 공개", desc: "12/8~9 FOMC(25bp 인상) 회의록 공개. 2027년 추가 인상 경로 및 물가 전망 단서 확인." },
+  { date: "12/31 (목)", market: "KR", title: "국내 증시 연말 휴장 · 08:00 한국 12월 CPI", desc: "KRX·NXT 매매 및 결제 휴장(18시 야간선물 휴장). 삼성·SK 중국공장 미국 장비 반입 연 1회 승인 만료일." },
+  { date: "01/01 (금)", market: "KR", title: "신정 휴장 · 09:00 한국 12월 수출입 동향", desc: "국내 증시 휴장. 12월 반도체 수출액 및 무역수지 발표." },
+  { date: "01/01 (금)", market: "US", title: "뉴욕·나스닥 신정 휴장 (New Year's Day)", desc: "미국 주식·채권 시장 전면 휴장. 12/31 미국 정규장은 06:00 KST 정상 마감." },
+  { date: "01/04 (월)", market: "KR", title: "2027년 국내 증시 첫 개장 (10:00~15:30)", desc: "증시 개장식으로 정규장 1시간 순연(10:00 개장, 15:30 마감). NXT 프리마켓 미운영." },
+  { date: "01/05 (화)", market: "US", title: "미국 첫 개장 · CES 2027 기조연설 · ISM 제조업 PMI", desc: "CES 2027 개막(엔비디아·AMD 기조연설, AI·로봇 모멘텀). 미국 12월 ISM 제조업 PMI(01/06 00:00 KST)." },
+  { date: "01/08 (금) 전후", market: "KR", title: "삼성전자 2026년 4분기 잠정실적 발표 (예상)", desc: "국내 반도체·코스피 실적 시즌 신호탄. 메모리 업황 및 HBM 수익성 가늠자." },
+  { date: "01/08 (금) 22:30", market: "US", title: "미국 12월 고용보고서 (비농업고용·실업률)", desc: "연준 1월 금리 결정의 핵심 고용 지표. 실업률·시간당 평균임금 주목." },
+  { date: "01/13 (수) 22:30", market: "US", title: "미국 12월 소비자물가지수 (CPI)", desc: "근원 CPI 추이 확인. 국채 10년물 금리 및 기술주 밸류에이션 변수." },
+  { date: "01/14 (목) 22:30", market: "US", title: "미국 12월 PPI · JP모건 4분기 실적 발표", desc: "생산자물가(PPI) 발표 및 대형 은행주 시작으로 미국 4분기 어닝 시즌 개막." },
+  { date: "01/18 (월)", market: "US", title: "마틴 루터 킹 데이 (뉴욕·나스닥 휴장)", desc: "미국 주식·채권 시장 휴장. 국내 증시는 정상 운영." },
+  { date: "01/28 (목) 04:00", market: "US", title: "2027년 첫 FOMC 금리 결정 · Q4 GDP & PCE", desc: "04:00 KST FOMC 성명·기자회견, 22:30 KST 미국 4분기 GDP 속보치 및 12월 PCE 물가." }
+];
+let calFilter = "ALL";
+function setCalFilter(f) { calFilter = f; render(); }
+
 function renderChart() {
   const box = document.getElementById("chartBox");
   if (!box) return;
-  if (activeMarket === "NEWS" || activeMarket === "BRIEF") {
+  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL") {
     box.style.display = "none";
     return;
   }
@@ -531,6 +552,34 @@ function render() {
         <div class="news-title">${n.title}</div>
       </a>
     `).join("") : `<div class="empty">표시할 뉴스가 없어요.</div>`;
+    return;
+  }
+
+  if (activeMarket === "CAL") {
+    document.getElementById("indices").style.display = "none";
+    renderChart();
+    const calChips = [
+      { id: "ALL", label: "전체 일정" },
+      { id: "KR", label: "🇰🇷 국내 일정" },
+      { id: "US", label: "🇺🇸 해외 일정" }
+    ];
+    document.getElementById("chips").innerHTML = calChips.map(c => `
+      <button class="chip ${calFilter === c.id ? "active" : ""}" onclick="setCalFilter('${c.id}')">${c.label}</button>
+    `).join("");
+    const evs = MARKET_EVENTS.filter(ev =>
+      (calFilter === "ALL" || ev.market === calFilter) &&
+      (!q || ev.title.toLowerCase().includes(q) || ev.desc.toLowerCase().includes(q) || ev.date.toLowerCase().includes(q))
+    );
+    themesEl.innerHTML = evs.length ? evs.map(ev => `
+      <div class="theme-card" style="padding:12px 14px;margin-bottom:10px;">
+        <div class="news-meta" style="margin-bottom:5px;">
+          <span class="mkt-tag">${ev.market === "KR" ? "🇰🇷 국내" : "🇺🇸 해외"}</span>
+          <span style="font-weight:700;color:var(--accent);">${ev.date}</span>
+        </div>
+        <div class="news-title" style="margin-bottom:4px;">${ev.title}</div>
+        <div style="font-size:12px;color:var(--sub);line-height:1.45;">${ev.desc}</div>
+      </div>
+    `).join("") : `<div class="empty">조건에 맞는 일정이 없어요.</div>`;
     return;
   }
 
