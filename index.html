@@ -354,6 +354,7 @@
     <button class="m-tab" data-m="SENT" onclick="setMarket('SENT')">🧭 심리·ADR</button>
     <button class="m-tab" data-m="CAL" onclick="setMarket('CAL')">📅 일정</button>
     <button class="m-tab" data-m="BRIEF" onclick="setMarket('BRIEF')">🎙️ 브리핑</button>
+    <button class="m-tab" data-m="NAJUDA" onclick="setMarket('NAJUDA')">☕ 나주다</button>
   </div>
 
   <div id="indices" class="indices"></div>
@@ -520,7 +521,7 @@ function selectCalDay(ymd) { calSelected = ymd; render(); }
 function renderChart() {
   const box = document.getElementById("chartBox");
   if (!box) return;
-  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT") {
+  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA") {
     box.style.display = "none";
     return;
   }
@@ -622,7 +623,7 @@ function renderSentBar() {
   const el = document.getElementById("sentBar");
   if (!el) return;
   const s = state.sentiment || {};
-  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF") {
+  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA") {
     el.innerHTML = "";
     return;
   }
@@ -737,6 +738,33 @@ function render() {
     return;
   }
 
+  if (activeMarket === "NAJUDA") {
+    document.getElementById("indices").style.display = "none";
+    renderChart();
+    document.getElementById("chips").innerHTML = "";
+    const items = (state.cafe_digest && Array.isArray(state.cafe_digest.items)) ? state.cafe_digest.items : [];
+    const filtered = items.filter(it => !q || (it.title || "").toLowerCase().includes(q) || (it.summary || "").toLowerCase().includes(q) || (it.author || "").toLowerCase().includes(q));
+    themesEl.innerHTML = `
+      <div class="theme-card" style="padding:12px 14px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;">
+          <div>
+            <div style="font-size:17px;font-weight:900;">☕ 나는주식트레이더다</div>
+            <div class="sub">지니어스G 모닝브리핑 · 디선/레드니케 특징주 (${(state.cafe_digest && state.cafe_digest.updated) || ""})</div>
+          </div>
+          <a href="https://cafe.naver.com/stocktraining" target="_blank" rel="noopener" class="btn-refresh" style="text-decoration:none;">카페 열기</a>
+        </div>
+        <div style="display:grid;gap:8px;">
+          ${filtered.length ? filtered.map(it => `
+            <a class="news-card" href="${it.url}" target="_blank" rel="noopener" style="margin:0;padding:10px 12px;">
+              <div class="news-meta"><span class="mkt-tag">${it.author}</span><span>· ${it.date}</span></div>
+              <div class="news-title" style="font-size:15px;margin-top:4px;">${it.title}</div>
+              <div class="sub" style="margin-top:4px;line-height:1.45;">${it.summary}</div>
+            </a>`).join("") : `<div class="empty">표시할 글이 없어요.</div>`}
+        </div>
+      </div>`;
+    return;
+  }
+
   if (activeMarket === "NEWS") {
     document.getElementById("indices").style.display = "none";
     renderChart();
@@ -759,24 +787,7 @@ function render() {
         </div>
         <div class="news-title">${n.title}</div>
       </a>`;
-    let cafeHtml = "";
-    if (curNews === "KR" && !q && state.cafe_digest && Array.isArray(state.cafe_digest.items) && state.cafe_digest.items.length) {
-      cafeHtml = `<div class="theme-card" style="padding:10px 12px;margin-bottom:10px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-          <div style="font-size:15px;font-weight:800;">☕ 나는주식트레이더다 · 모닝브리핑 & 특징주</div>
-          <span class="sub">${state.cafe_digest.updated || ""}</span>
-        </div>
-        <div style="display:grid;gap:6px;">
-          ${state.cafe_digest.items.map(it => `
-            <a class="news-card" href="${it.url}" target="_blank" rel="noopener" style="margin:0;padding:8px 10px;">
-              <div class="news-meta"><span class="mkt-tag">${it.author}</span><span>· ${it.date}</span></div>
-              <div class="news-title" style="font-size:14.5px;margin-top:2px;">${it.title}</div>
-              <div class="sub" style="margin-top:3px;line-height:1.35;">${it.summary}</div>
-            </a>`).join("")}
-        </div>
-      </div>`;
-    }
-    themesEl.innerHTML = cafeHtml + (newsList.length ? newsList.map(cardHtml).join("") : `<div class="empty">표시할 뉴스가 없어요.</div>`);
+    themesEl.innerHTML = newsList.length ? newsList.map(cardHtml).join("") : `<div class="empty">표시할 뉴스가 없어요.</div>`;
     return;
   }
 
