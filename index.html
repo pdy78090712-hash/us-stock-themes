@@ -287,6 +287,46 @@
     line-height: 1.45;
     color: var(--text);
   }
+  .chart-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+  }
+  .chart-tabs {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    margin-bottom: 10px;
+    scrollbar-width: none;
+  }
+  .chart-tabs::-webkit-scrollbar { display: none; }
+  .c-tab {
+    flex: 0 0 auto;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--sub);
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .c-tab.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .chart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 6px;
+  }
+  .chart-val { font-size: 18px; font-weight: 700; }
+  .chart-range { font-size: 11px; color: var(--sub); }
+  .chart-svg { width: 100%; height: 120px; display: block; }
   .empty {
     text-align: center;
     padding: 32px 12px;
@@ -312,6 +352,7 @@
   </div>
 
   <div id="indices" class="indices"></div>
+  <div id="chartBox" class="chart-card"></div>
 
   <div class="search-wrap">
     <input id="searchInput" class="search-input" type="text" placeholder="종목명 · 티커 · 테마 · 뉴스 검색 (예: SK하이닉스, NVDA, 안랩)" oninput="render()">
@@ -331,6 +372,7 @@ try {
 
 let activeMarket = "ALL";
 let activeFilter = "all";
+let activeChart = "NQ=F";
 let loadedAt = null;
 
 function cls(v) {
@@ -377,6 +419,70 @@ function togglePin(symbol) {
   render();
 }
 
+function setChart(key) {
+  activeChart = key;
+  renderChart();
+}
+
+function renderChart() {
+  const box = document.getElementById("chartBox");
+  if (!box) return;
+  if (activeMarket === "NEWS") {
+    box.style.display = "none";
+    return;
+  }
+  box.style.display = "block";
+  const chartDefs = [
+    { key: "NQ=F", label: "🇺🇸 나스닥 미니선물", sym: "NQ=F" },
+    { key: "ES=F", label: "🇺🇸 S&P500 미니선물", sym: "ES=F" },
+    { key: "KOSPI_FUT", label: "🌙 코스피200 선물·야선", sym: "KOSPI_NIGHT" },
+    { key: "^KS11", label: "🇰🇷 코스피", sym: "^KS11" },
+  ];
+  const def = chartDefs.find(c => c.key === activeChart) || chartDefs[0];
+  const pts = (state.charts && state.charts[def.key]) || [];
+  const idxObj = (state.indices || []).find(i => i.symbol === def.sym) || {};
+  const tabsHtml = chartDefs.map(c => `<button class="c-tab ${activeChart === c.key ? "active" : ""}" onclick="setChart('${c.key}')">${c.label}</button>`).join("");
+
+  if (pts.length < 2) {
+    box.innerHTML = `<div class="chart-tabs">${tabsHtml}</div><div class="empty" style="padding:18px 0;">차트 데이터를 불러오는 중이에요.</div>`;
+    return;
+  }
+
+  const vals = pts.map(p => p.v);
+  const minV = Math.min(...vals);
+  const maxV = Math.max(...vals);
+  const span = (maxV - minV) || 1;
+  const W = 320, H = 110, padX = 4, padY = 10;
+  const coords = pts.map((p, i) => {
+    const x = padX + (i / (pts.length - 1)) * (W - padX * 2);
+    const y = padY + (1 - (p.v - minV) / span) * (H - padY * 2);
+    return [x.toFixed(1), y.toFixed(1)];
+  });
+  const lineD = coords.map((c, i) => (i === 0 ? `M${c[0]},${c[1]}` : `L${c[0]},${c[1]}`)).join(" ");
+  const areaD = `${lineD} L${coords[coords.length - 1][0]},${H} L${coords[0][0]},${H} Z`;
+  const lastVal = idxObj.price ?? vals[vals.length - 1];
+  const chg = idxObj.chg_1d ?? (((vals[vals.length - 1] - vals[0]) / vals[0]) * 100);
+  const stroke = chg >= 0 ? "#dc2626" : "#2563eb";
+  const fill = chg >= 0 ? "rgba(220,38,38,0.10)" : "rgba(37,99,235,0.10)";
+  const subInfo = def.key === "KOSPI_FUT"
+    ? `야간선물 ${Number(lastVal).toFixed(2)} · 30일 범위 ${minV.toFixed(1)}~${maxV.toFixed(1)}`
+    : `고 ${maxV.toLocaleString("en-US", { maximumFractionDigits: 2 })} · 저 ${minV.toLocaleString("en-US", { maximumFractionDigits: 2 })} (${pts[0].t}~${pts[pts.length - 1].t})`;
+
+  box.innerHTML = `
+    <div class="chart-tabs">${tabsHtml}</div>
+    <div class="chart-head">
+      <div>
+        <span class="chart-val">${Number(lastVal).toLocaleString("en-US", { maximumFractionDigits: 2 })}</span>
+        <span class="idx-chg ${cls(chg)}" style="margin-left:6px;">${fmtPct(chg)}</span>
+      </div>
+      <div class="chart-range">${subInfo}</div>
+    </div>
+    <svg class="chart-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
+      <path d="${areaD}" fill="${fill}" />
+      <path d="${lineD}" fill="none" stroke="${stroke}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>`;
+}
+
 function render() {
   const updatedEl = document.getElementById("updated");
   if (state.updated) {
@@ -390,6 +496,7 @@ function render() {
 
   if (activeMarket === "NEWS") {
     document.getElementById("indices").style.display = "none";
+    renderChart();
     document.getElementById("chips").innerHTML = [
       { id: "all", label: "전체 뉴스" },
       { id: "KR", label: "🇰🇷 국내 증시" },
@@ -417,6 +524,7 @@ function render() {
   }
 
   document.getElementById("indices").style.display = "grid";
+  renderChart();
   const idxList = (state.indices || []).filter(i => activeMarket === "ALL" || !i.market || i.market === activeMarket);
   document.getElementById("indices").innerHTML = idxList.map(i => {
     const isKrw = i.symbol === "KRW=X";

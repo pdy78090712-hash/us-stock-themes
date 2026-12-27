@@ -196,6 +196,47 @@ def fetch_krx_futures():
     return out
 
 
+def fetch_charts():
+    charts = {}
+    for key, sym, rng, itv in [
+        ("NQ=F", "NQ=F", "5d", "1h"),
+        ("ES=F", "ES=F", "5d", "1h"),
+        ("^KS11", "^KS11", "1mo", "1d"),
+    ]:
+        try:
+            url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?interval={itv}&range={rng}"
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=6) as r:
+                res = json.loads(r.read().decode("utf-8"))["chart"]["result"][0]
+            ts_list = res.get("timestamp", [])
+            closes = res.get("indicators", {}).get("quote", [{}])[0].get("close", [])
+            pts = []
+            for t, c in zip(ts_list, closes):
+                if c is not None:
+                    from datetime import datetime
+                    dt = datetime.fromtimestamp(t, tz=KST)
+                    lbl = dt.strftime("%m/%d %H:%M") if itv == "1h" else dt.strftime("%m/%d")
+                    pts.append({"t": lbl, "v": round(float(c), 2)})
+            charts[key] = pts[-60:]
+        except Exception:
+            charts[key] = []
+    try:
+        req = urllib.request.Request("https://krxviz.com/api/futures/k200/hist", headers={"User-Agent": "Mozilla/5.0"})
+        d = json.loads(urllib.request.urlopen(req, timeout=6).read().decode("utf-8"))
+        days = d.get("days", [])[-30:]
+        pts = []
+        for row in days:
+            dt_s = str(row.get("d") or row.get("date") or "")
+            val = row.get("c") or row.get("close")
+            if val is not None:
+                lbl = dt_s[5:10].replace("-", "/") if len(dt_s) >= 10 else dt_s
+                pts.append({"t": lbl, "v": round(float(val), 2)})
+        charts["KOSPI_FUT"] = pts
+    except Exception:
+        charts["KOSPI_FUT"] = []
+    return charts
+
+
 def main():
     all_symbols = [x["symbol"] for x in INDICES if not x["symbol"].startswith("KOSPI_")]
     for t in THEMES:
@@ -225,6 +266,7 @@ def main():
             for t in THEMES
         ],
         "news": fetch_news(),
+        "charts": fetch_charts(),
         "updated": time.strftime("%m/%d %H:%M", time.localtime()),
     }
     with open(OUT_PATH, "w", encoding="utf-8") as f:
