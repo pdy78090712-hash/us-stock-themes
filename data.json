@@ -2567,11 +2567,11 @@
     },
     {
       "market": "KR",
-      "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
-      "source": "디일렉",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xdmxWR2ZyNmJqUDRZSXZCMGV2N2lBekRsZlROUGk0Vk1meGo5Z2pSV1dFcHh5c1hJU3Q3NUUtN2xqX2lnNExtZ3JXaDQ0U0dnRk52VFhxa1BENVZIRzhiZ3NVOHJEZw?oc=5",
-      "time": "12/27 12:44",
-      "ts": 1798343060.0
+      "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초",
+      "source": "JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5",
+      "time": "12/27 11:58",
+      "ts": 1798340280.0
     },
     {
       "market": "KR",
@@ -4142,5 +4142,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/27 23:28"
+  "updated": "12/27 23:33"
 }
