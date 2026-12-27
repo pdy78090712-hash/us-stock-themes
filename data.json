@@ -2559,19 +2559,19 @@
     },
     {
       "market": "KR",
+      "title": "SK하이닉스에 엔비디아까지…반도체 허브된 멕시코",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83cGwyeDFxaTBqenFMeGFWUjQ2RlpuVUZQWlRCRGhUcmdPMjRCLWJVNjJzY2ZqWncxaXdmdDlXWTctMm9qSkxrTk5CcUctYnNkRmlCN3c4OFV0UQ?oc=5",
+      "time": "12/27 14:00",
+      "ts": 1798347602.0
+    },
+    {
+      "market": "KR",
       "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초",
       "source": "JTBC",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5",
       "time": "12/27 11:58",
       "ts": 1798340280.0
-    },
-    {
-      "market": "KR",
-      "title": "“삼전닉스? 안 가요”…연·고대 반도체학과 60% 수시 등록 포기 [이런뉴스]",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd01QRlJNaEhUb2VHc0FPSElDSmxuX3pYejBKQUlvRHN1cE1jWDk4OGJ2dmpXbG9WWU1BSGlGNEVHUDMwWmZrTFhTSXhVdVRTWndMSDA0MlR4UHc?oc=5",
-      "time": "12/27 11:53",
-      "ts": 1798339980.0
     },
     {
       "market": "KR",
@@ -4171,5 +4171,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/27 23:35"
+  "updated": "12/27 23:38"
 }

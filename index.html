@@ -453,7 +453,7 @@ function fmtClock(d) {
 
 function setMarket(m) {
   activeMarket = m;
-  activeFilter = (m === "NEWS") ? "KR" : "all";
+  activeFilter = (m === "NEWS") ? "KR" : (m === "BRIEF" ? "morning" : "all");
   viewMode = "board";
   document.querySelectorAll(".m-tab").forEach(el => {
     el.classList.toggle("active", el.dataset.m === m);
@@ -878,8 +878,12 @@ function render() {
   if (activeMarket === "BRIEF") {
     document.getElementById("indices").style.display = "none";
     renderChart();
-    document.getElementById("chips").innerHTML = "";
-    const list = (state.briefings || []).filter(b => !q || (b.title || "").toLowerCase().includes(q) || (b.highlights || []).some(h => h.toLowerCase().includes(q)));
+    const curBrief = (activeFilter === "closing") ? "closing" : "morning";
+    document.getElementById("chips").innerHTML = [
+      { id: "morning", label: "☀️ 장전 브리핑" },
+      { id: "closing", label: "🌆 장 마감 브리핑" },
+    ].map(c => `<button class="chip ${curBrief === c.id ? "active" : ""}" onclick="setFilter('${c.id}')">${c.label}</button>`).join("");
+    const list = (state.briefings || []).filter(b => b.kind === curBrief && (!q || (b.title || "").toLowerCase().includes(q) || (b.highlights || []).some(h => h.toLowerCase().includes(q))));
     themesEl.innerHTML = list.length ? list.map(b => {
       const hl = (b.highlights || []).map(h => `<li style="margin:4px 0;font-size:13px;line-height:1.45;color:var(--text);">${h}</li>`).join("");
       return `
