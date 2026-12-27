@@ -2366,11 +2366,75 @@
   "news": [
     {
       "market": "KR",
+      "title": "하다하다 코인까지 SK하이닉스 주가 괴롭혀…무기한 선물, 현물의 80% 육박 [투자360]",
+      "source": "네이버·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002742012",
+      "time": "12/27 20:41",
+      "ts": 1798371669.0
+    },
+    {
+      "market": "KR",
+      "title": "\"내 정보는 이미 공공재?\"…연세대부터 오리온까지 줄줄이 해킹",
+      "source": "네이버·MBN",
+      "link": "https://n.news.naver.com/mnews/article/057/0001984418",
+      "time": "12/27 20:13",
+      "ts": 1798369987.0
+    },
+    {
+      "market": "KR",
+      "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431325",
+      "time": "12/27 19:36",
+      "ts": 1798367779.0
+    },
+    {
+      "market": "KR",
       "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현",
       "source": "인공지능신문",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydlVXa2VPV0xjb1AteDRHWnVnbHBtRVJzV1hrNVhTeFB3cnROOVZ1aTR6emNPYzFxcDRIWWdaQm9zdmxHcThXQk1oZ1p0QldQU2NRZ1hnRkQ3bEhrLTJlcU12aDNWaGM?oc=5",
       "time": "12/27 19:00",
       "ts": 1798365614.0
+    },
+    {
+      "market": "KR",
+      "title": "\"중국 쫓겨난 미국 시장, 싹쓸이?\" K배터리, 내년이 진짜 분기점 [주末머니]",
+      "source": "네이버·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861242",
+      "time": "12/27 18:43",
+      "ts": 1798364580.0
+    },
+    {
+      "market": "KR",
+      "title": "삼성·SK 메모리 덜 산다는 中테크…왜?[주末머니]",
+      "source": "네이버·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861241",
+      "time": "12/27 18:35",
+      "ts": 1798364100.0
+    },
+    {
+      "market": "KR",
+      "title": "\"리튬 우려 선반영됐다\"…가격 '이때' 오른다는데[주末머니]",
+      "source": "네이버·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861236",
+      "time": "12/27 18:15",
+      "ts": 1798362900.0
+    },
+    {
+      "market": "KR",
+      "title": "AIDC 투자 붐 꺼지자 반토막… 동남아 개미 계좌도 '파란불'",
+      "source": "네이버·파이낸셜뉴스",
+      "link": "https://n.news.naver.com/mnews/article/014/0005625005",
+      "time": "12/27 18:09",
+      "ts": 1798362552.0
+    },
+    {
+      "market": "KR",
+      "title": "기업분석 리포트 양극화… 중소형주도 '덩치 큰 종목' 쏠림",
+      "source": "네이버·파이낸셜뉴스",
+      "link": "https://n.news.naver.com/mnews/article/014/0005624998",
+      "time": "12/27 18:06",
+      "ts": 1798362376.0
     },
     {
       "market": "KR",
@@ -2463,74 +2527,6 @@
       "time": "12/25 02:40",
       "ts": 1798134000.0,
       "title_en": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension"
-    },
-    {
-      "market": "US",
-      "title": "12월 24일 정오: 미중 무역 휴전 연장에 대한 시장 반등",
-      "source": "The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdHVRakZuTzcyS2lSSVVjREVGNWd5VHlaV3VZOWVxZFJnRUNhdjE5Nl96YnByYWZiVV8wNlR3UGRSWVlsRkpIbm5DV09USHNrX0dwZlFkU290bG5EU3RXbXhNT0tRX2VIODFjR05JdDhLc3pzU05uTDZkNmFDVDlIa01GX0xUSmtUczRVXzZlYWtETk81RlJRdWlabXQ1Yk1kejNicERPb1pqUTZVZUpUT2hFUGM2dkRzd2U0aXFremZlTjRuT0R2aXNEYXYwNF9kbUE?oc=5",
-      "time": "12/25 02:20",
-      "ts": 1798132805.0,
-      "title_en": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension"
-    },
-    {
-      "market": "US",
-      "title": "크리스마스 이브와 크리스마스에도 주식시장이 열리나요?",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk5SVmtEb2tfVTNvNUVwc2pKdF9RWC0yVENrcDlxTTRpdXdaZGNaLWN4b2F1WjdTemU0WENwbVJYZjA4cXJMR2t6TlNRZkYwQjcza0Q4YjJvcUR4ZUNYVmhjNWxwX3dQc0tmcUZuemp0dFlFY3g3cUloUjFsOTZabUhjMkFwcUxqbTRtVExFd2QtVU1JTDA5dGlBcGFKNl9PYlBKMThSS0RkZkpNY1Q0NEFZbGZGX2hHeUtkdDNCZkpfSncxbEF5VWRhWQ?oc=5",
-      "time": "12/24 23:58",
-      "ts": 1798124328.0,
-      "title_en": "Is the stock market open on Christmas Eve and Christmas?"
-    },
-    {
-      "market": "US",
-      "title": "월스트리트 주간 투자자들은 변동성이 큰 미국 주식 연도를 마무리하기 위해 연준 회의록을 주시하고 있습니다.",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
-      "time": "12/24 19:03",
-      "ts": 1798106580.0,
-      "title_en": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year"
-    },
-    {
-      "market": "US",
-      "title": "주식시장은 언제 열리고 닫히나요? 영업시간, 공휴일 및 23/5 거래",
-      "source": "Chase Bank",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0xmQXpoMlNGOUpxcVVVYTJjZGRFRU9CTGdCcUpZUGhkMmZHTlc4UXI0ZC01S3FkMFpTOERFSDZuNTRPVnNaRWdvTC1WeGY2a2VKSEFhQ0NYN0xfRmFlS0FieGJwTlJIVjEzTjVFTm9iZ3BNTU85Wl9EN1lsMTAwdV9XZnFpVWdMemk5UFhub09GMkpuYUdkMzAwZFFZNFdnMUxDekZEam1RUUdWN1hiZTNqVlFPcjNV?oc=5",
-      "time": "12/22 17:00",
-      "ts": 1797926400.0,
-      "title_en": "What time does the stock market open and close? Hours, holidays and 23/5 trading"
-    },
-    {
-      "market": "KR",
-      "title": "하다하다 코인까지 SK하이닉스 주가 괴롭혀…무기한 선물, 현물의 80% 육박 [투자360]",
-      "source": "네이버·헤럴드경제",
-      "link": "https://n.news.naver.com/mnews/article/016/0002742012",
-      "time": "",
-      "ts": 0.0
-    },
-    {
-      "market": "KR",
-      "title": "\"내 정보는 이미 공공재?\"…연세대부터 오리온까지 줄줄이 해킹",
-      "source": "네이버·MBN",
-      "link": "https://n.news.naver.com/mnews/article/057/0001984418",
-      "time": "",
-      "ts": 0.0
-    },
-    {
-      "market": "KR",
-      "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
-      "source": "네이버·이데일리",
-      "link": "https://n.news.naver.com/mnews/article/018/0006431325",
-      "time": "",
-      "ts": 0.0
-    },
-    {
-      "market": "KR",
-      "title": "\"중국 쫓겨난 미국 시장, 싹쓸이?\" K배터리, 내년이 진짜 분기점 [주末머니]",
-      "source": "네이버·아시아경제",
-      "link": "https://n.news.naver.com/mnews/article/277/0005861242",
-      "time": "",
-      "ts": 0.0
     }
   ],
   "charts": {
@@ -3518,5 +3514,5 @@
       "filename": "morning-briefing-2026-12-24.mp3"
     }
   ],
-  "updated": "12/27 22:34"
+  "updated": "12/27 22:40"
 }
