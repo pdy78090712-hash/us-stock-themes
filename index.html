@@ -346,8 +346,8 @@
 
   <div class="market-tabs">
     <button class="m-tab active" data-m="ALL" onclick="setMarket('ALL')">🌐 전체</button>
-    <button class="m-tab" data-m="US" onclick="setMarket('US')">🇺🇸 미국</button>
     <button class="m-tab" data-m="KR" onclick="setMarket('KR')">🇰🇷 국내</button>
+    <button class="m-tab" data-m="US" onclick="setMarket('US')">🇺🇸 미국</button>
     <button class="m-tab" data-m="NEWS" onclick="setMarket('NEWS')">📰 주요 뉴스</button>
     <button class="m-tab" data-m="SENT" onclick="setMarket('SENT')">🧭 심리·ADR</button>
     <button class="m-tab" data-m="CAL" onclick="setMarket('CAL')">📅 일정</button>
@@ -376,7 +376,7 @@ try {
 
 let activeMarket = "ALL";
 let activeFilter = "all";
-let activeChart = "NQ=F";
+let activeChart = "KOSPI_FUT";
 let loadedAt = null;
 
 function cls(v) {
@@ -478,10 +478,10 @@ function renderChart() {
   }
   box.style.display = "block";
   const chartDefs = [
-    { key: "NQ=F", label: "🇺🇸 나스닥 미니선물", sym: "NQ=F" },
-    { key: "ES=F", label: "🇺🇸 S&P500 미니선물", sym: "ES=F" },
     { key: "KOSPI_FUT", label: "🌙 코스피200 선물·야선", sym: "KOSPI_NIGHT" },
     { key: "^KS11", label: "🇰🇷 코스피", sym: "^KS11" },
+    { key: "NQ=F", label: "🇺🇸 나스닥 미니선물", sym: "NQ=F" },
+    { key: "ES=F", label: "🇺🇸 S&P500 미니선물", sym: "ES=F" },
   ];
   const def = chartDefs.find(c => c.key === activeChart) || chartDefs[0];
   const pts = (state.charts && state.charts[def.key]) || [];

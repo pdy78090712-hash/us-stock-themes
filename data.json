@@ -1,6 +1,44 @@
 {
   "indices": [
     {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "market": "KR",
+      "price": 5246.43,
+      "chg_1d": 0.44,
+      "chg_5d": 1.8,
+      "high_52w": 9385.59,
+      "dd_52w": -44.1
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "market": "KR",
+      "price": 737.23,
+      "chg_1d": -0.45,
+      "chg_5d": -0.84,
+      "high_52w": 1229.42,
+      "dd_52w": -40.0
+    },
+    {
+      "symbol": "KOSPI_NIGHT",
+      "name": "🌙 코스피200 야간선물",
+      "market": "KR",
+      "price": 795.0,
+      "chg_1d": -0.22,
+      "chg_5d": -0.22,
+      "dd_52w": null
+    },
+    {
+      "symbol": "KOSPI_DAY",
+      "name": "☀️ 코스피200 주간선물",
+      "market": "KR",
+      "price": 796.75,
+      "chg_1d": 0.83,
+      "chg_5d": 0.83,
+      "dd_52w": null
+    },
+    {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "market": "US",
@@ -69,439 +107,9 @@
       "chg_5d": 1.29,
       "high_52w": 54884.0,
       "dd_52w": -7.3
-    },
-    {
-      "symbol": "^KS11",
-      "name": "코스피",
-      "market": "KR",
-      "price": 5246.43,
-      "chg_1d": 0.44,
-      "chg_5d": 1.8,
-      "high_52w": 9385.59,
-      "dd_52w": -44.1
-    },
-    {
-      "symbol": "^KQ11",
-      "name": "코스닥",
-      "market": "KR",
-      "price": 737.23,
-      "chg_1d": -0.45,
-      "chg_5d": -0.84,
-      "high_52w": 1229.42,
-      "dd_52w": -40.0
-    },
-    {
-      "symbol": "KOSPI_NIGHT",
-      "name": "🌙 코스피200 야간선물",
-      "market": "KR",
-      "price": 795.0,
-      "chg_1d": -0.22,
-      "chg_5d": -0.22,
-      "dd_52w": null
-    },
-    {
-      "symbol": "KOSPI_DAY",
-      "name": "☀️ 코스피200 주간선물",
-      "market": "KR",
-      "price": 796.75,
-      "chg_1d": 0.83,
-      "chg_5d": 0.83,
-      "dd_52w": null
     }
   ],
   "themes": [
-    {
-      "id": "semi",
-      "market": "US",
-      "emoji": "💾",
-      "name": "AI 반도체 · HBM",
-      "desc": "수출통제 변수 속 대형주·메모리·장비 차별화",
-      "etfs": [
-        {
-          "symbol": "SOXX",
-          "price": 141.76,
-          "chg_1d": -0.96,
-          "chg_5d": -4.72,
-          "high_52w": 218.65,
-          "dd_52w": -35.2
-        },
-        {
-          "symbol": "SMH",
-          "price": 448.65,
-          "chg_1d": -0.67,
-          "chg_5d": -4.19,
-          "high_52w": 671.83,
-          "dd_52w": -33.2
-        }
-      ],
-      "stocks": [
-        {
-          "symbol": "NVDA",
-          "name": "엔비디아",
-          "price": 141.83,
-          "chg_1d": 0.72,
-          "chg_5d": 2.95,
-          "high_52w": 243.37,
-          "dd_52w": -41.7,
-          "market": "US"
-        },
-        {
-          "symbol": "MU",
-          "name": "마이크론",
-          "price": 760.19,
-          "chg_1d": -1.41,
-          "chg_5d": -11.59,
-          "high_52w": 1255.0,
-          "dd_52w": -39.4,
-          "market": "US"
-        },
-        {
-          "symbol": "AVGO",
-          "name": "브로드컴",
-          "price": 398.38,
-          "chg_1d": -0.32,
-          "chg_5d": 2.4,
-          "high_52w": 495.0,
-          "dd_52w": -19.5,
-          "market": "US"
-        },
-        {
-          "symbol": "AMD",
-          "name": "AMD",
-          "price": 481.1,
-          "chg_1d": -1.34,
-          "chg_5d": -5.14,
-          "high_52w": 658.52,
-          "dd_52w": -26.9,
-          "market": "US"
-        },
-        {
-          "symbol": "TSM",
-          "name": "TSMC",
-          "price": 348.11,
-          "chg_1d": -0.5,
-          "chg_5d": -2.51,
-          "high_52w": 487.47,
-          "dd_52w": -28.6,
-          "market": "US"
-        }
-      ]
-    },
-    {
-      "id": "aisw",
-      "market": "US",
-      "emoji": "🧠",
-      "name": "AI SW · 클라우드",
-      "desc": "인프라에서 실제 AI 수익화·어댑터로 이동",
-      "etfs": [
-        {
-          "symbol": "IGV",
-          "price": 104.87,
-          "chg_1d": 1.25,
-          "chg_5d": 3.63,
-          "high_52w": 113.7,
-          "dd_52w": -7.8
-        },
-        {
-          "symbol": "ARTY",
-          "price": 56.17,
-          "chg_1d": 0.41,
-          "chg_5d": -1.37,
-          "high_52w": 81.97,
-          "dd_52w": -31.5
-        }
-      ],
-      "stocks": [
-        {
-          "symbol": "MSFT",
-          "name": "마이크로소프트",
-          "price": 466.63,
-          "chg_1d": 1.4,
-          "chg_5d": 6.25,
-          "high_52w": 559.15,
-          "dd_52w": -16.5,
-          "market": "US"
-        },
-        {
-          "symbol": "GOOGL",
-          "name": "알파벳",
-          "price": 292.91,
-          "chg_1d": 1.21,
-          "chg_5d": 4.64,
-          "high_52w": 408.61,
-          "dd_52w": -28.3,
-          "market": "US"
-        },
-        {
-          "symbol": "PLTR",
-          "name": "팔란티어",
-          "price": 208.16,
-          "chg_1d": 0.16,
-          "chg_5d": 6.86,
-          "high_52w": 212.94,
-          "dd_52w": -2.2,
-          "market": "US"
-        },
-        {
-          "symbol": "ORCL",
-          "name": "오라클",
-          "price": 120.04,
-          "chg_1d": 1.88,
-          "chg_5d": 0.02,
-          "high_52w": 250.25,
-          "dd_52w": -52.0,
-          "market": "US"
-        }
-      ]
-    },
-    {
-      "id": "cyber",
-      "market": "US",
-      "emoji": "🛡️",
-      "name": "사이버보안 · 양자암호",
-      "desc": "NSA 차세대 암호 권고 · 자금 유입 1순위 테마",
-      "etfs": [
-        {
-          "symbol": "CIBR",
-          "price": 119.2,
-          "chg_1d": 0.84,
-          "chg_5d": 6.81,
-          "high_52w": 119.93,
-          "dd_52w": -0.6
-        },
-        {
-          "symbol": "BUG",
-          "price": 61.36,
-          "chg_1d": 1.19,
-          "chg_5d": 8.33,
-          "high_52w": 61.86,
-          "dd_52w": -0.8
-        }
-      ],
-      "stocks": [
-        {
-          "symbol": "PANW",
-          "name": "팔로알토 네트웍스",
-          "price": 500.95,
-          "chg_1d": 0.88,
-          "chg_5d": 7.5,
-          "high_52w": 506.91,
-          "dd_52w": -1.2,
-          "market": "US"
-        },
-        {
-          "symbol": "CRWD",
-          "name": "크라우드스트라이크",
-          "price": 259.64,
-          "chg_1d": 1.0,
-          "chg_5d": 7.69,
-          "high_52w": 286.99,
-          "dd_52w": -9.5,
-          "market": "US"
-        },
-        {
-          "symbol": "FTNT",
-          "name": "포티넷",
-          "price": 202.14,
-          "chg_1d": 1.37,
-          "chg_5d": 12.63,
-          "high_52w": 204.5,
-          "dd_52w": -1.2,
-          "market": "US"
-        }
-      ]
-    },
-    {
-      "id": "power",
-      "market": "US",
-      "emoji": "⚡",
-      "name": "전력 인프라 · 원전(SMR)",
-      "desc": "데이터센터 전력 병목 해소 · 인허가 완화 수혜",
-      "etfs": [
-        {
-          "symbol": "GRID",
-          "price": 161.47,
-          "chg_1d": 0.62,
-          "chg_5d": 2.25,
-          "high_52w": 199.99,
-          "dd_52w": -19.3
-        },
-        {
-          "symbol": "NLR",
-          "price": 85.4,
-          "chg_1d": 1.11,
-          "chg_5d": 3.57,
-          "high_52w": 165.21,
-          "dd_52w": -48.3
-        }
-      ],
-      "stocks": [
-        {
-          "symbol": "VST",
-          "name": "비스트라",
-          "price": 148.74,
-          "chg_1d": 0.55,
-          "chg_5d": 9.77,
-          "high_52w": 182.56,
-          "dd_52w": -18.5,
-          "market": "US"
-        },
-        {
-          "symbol": "CEG",
-          "name": "컨스텔레이션 에너지",
-          "price": 280.65,
-          "chg_1d": -0.36,
-          "chg_5d": 4.71,
-          "high_52w": 378.5,
-          "dd_52w": -25.9,
-          "market": "US"
-        },
-        {
-          "symbol": "OKLO",
-          "name": "오클로",
-          "price": 20.72,
-          "chg_1d": 1.17,
-          "chg_5d": 2.47,
-          "high_52w": 115.72,
-          "dd_52w": -82.1,
-          "market": "US"
-        },
-        {
-          "symbol": "VRT",
-          "name": "버티브",
-          "price": 185.55,
-          "chg_1d": -0.76,
-          "chg_5d": -2.51,
-          "high_52w": 379.94,
-          "dd_52w": -51.2,
-          "market": "US"
-        }
-      ]
-    },
-    {
-      "id": "robot",
-      "market": "US",
-      "emoji": "🤖",
-      "name": "피지컬 AI · 로보틱스",
-      "desc": "자율주행·휴머노이드·물리 세계 확장",
-      "etfs": [
-        {
-          "symbol": "BOTZ",
-          "price": 31.89,
-          "chg_1d": 1.82,
-          "chg_5d": 3.0,
-          "high_52w": 41.71,
-          "dd_52w": -23.5
-        },
-        {
-          "symbol": "TCAI",
-          "price": 36.8,
-          "chg_1d": 0.22,
-          "chg_5d": -1.53,
-          "high_52w": 58.63,
-          "dd_52w": -37.2
-        }
-      ],
-      "stocks": [
-        {
-          "symbol": "TSLA",
-          "name": "테슬라",
-          "price": 393.52,
-          "chg_1d": -0.13,
-          "chg_5d": 4.65,
-          "high_52w": 469.4,
-          "dd_52w": -16.2,
-          "market": "US"
-        },
-        {
-          "symbol": "ISRG",
-          "name": "인튜이티브 서지컬",
-          "price": 438.28,
-          "chg_1d": 0.52,
-          "chg_5d": 6.84,
-          "high_52w": 603.88,
-          "dd_52w": -27.4,
-          "market": "US"
-        },
-        {
-          "symbol": "SYM",
-          "name": "심보틱",
-          "price": 34.07,
-          "chg_1d": 1.34,
-          "chg_5d": 4.13,
-          "high_52w": 73.97,
-          "dd_52w": -53.9,
-          "market": "US"
-        }
-      ]
-    },
-    {
-      "id": "qubio",
-      "market": "US",
-      "emoji": "⚛️",
-      "name": "양자컴퓨팅 · 바이오",
-      "desc": "고변동성 양자 테마 vs 비만치료제·AI 신약",
-      "etfs": [
-        {
-          "symbol": "QTUM",
-          "price": 128.68,
-          "chg_1d": 0.59,
-          "chg_5d": -2.1,
-          "high_52w": 170.0,
-          "dd_52w": -24.3
-        },
-        {
-          "symbol": "XBI",
-          "price": 157.14,
-          "chg_1d": 0.0,
-          "chg_5d": -2.11,
-          "high_52w": 169.89,
-          "dd_52w": -7.5
-        }
-      ],
-      "stocks": [
-        {
-          "symbol": "IONQ",
-          "name": "아이온큐",
-          "price": 31.02,
-          "chg_1d": -0.61,
-          "chg_5d": -6.14,
-          "high_52w": 73.65,
-          "dd_52w": -57.9,
-          "market": "US"
-        },
-        {
-          "symbol": "RGTI",
-          "name": "리제티 컴퓨팅",
-          "price": 10.78,
-          "chg_1d": 1.13,
-          "chg_5d": -4.18,
-          "high_52w": 28.06,
-          "dd_52w": -61.6,
-          "market": "US"
-        },
-        {
-          "symbol": "LLY",
-          "name": "일라이 릴리",
-          "price": 1349.81,
-          "chg_1d": 1.55,
-          "chg_5d": 1.87,
-          "high_52w": 1475.25,
-          "dd_52w": -8.5,
-          "market": "US"
-        },
-        {
-          "symbol": "TEM",
-          "name": "템퍼스 AI",
-          "price": 66.57,
-          "chg_1d": -0.91,
-          "chg_5d": 1.19,
-          "high_52w": 89.09,
-          "dd_52w": -25.3,
-          "market": "US"
-        }
-      ]
-    },
     {
       "id": "kr_1",
       "market": "KR",
@@ -2361,6 +1969,398 @@
           "market": "KR"
         }
       ]
+    },
+    {
+      "id": "semi",
+      "market": "US",
+      "emoji": "💾",
+      "name": "AI 반도체 · HBM",
+      "desc": "수출통제 변수 속 대형주·메모리·장비 차별화",
+      "etfs": [
+        {
+          "symbol": "SOXX",
+          "price": 141.76,
+          "chg_1d": -0.96,
+          "chg_5d": -4.72,
+          "high_52w": 218.65,
+          "dd_52w": -35.2
+        },
+        {
+          "symbol": "SMH",
+          "price": 448.65,
+          "chg_1d": -0.67,
+          "chg_5d": -4.19,
+          "high_52w": 671.83,
+          "dd_52w": -33.2
+        }
+      ],
+      "stocks": [
+        {
+          "symbol": "NVDA",
+          "name": "엔비디아",
+          "price": 141.83,
+          "chg_1d": 0.72,
+          "chg_5d": 2.95,
+          "high_52w": 243.37,
+          "dd_52w": -41.7,
+          "market": "US"
+        },
+        {
+          "symbol": "MU",
+          "name": "마이크론",
+          "price": 760.19,
+          "chg_1d": -1.41,
+          "chg_5d": -11.59,
+          "high_52w": 1255.0,
+          "dd_52w": -39.4,
+          "market": "US"
+        },
+        {
+          "symbol": "AVGO",
+          "name": "브로드컴",
+          "price": 398.38,
+          "chg_1d": -0.32,
+          "chg_5d": 2.4,
+          "high_52w": 495.0,
+          "dd_52w": -19.5,
+          "market": "US"
+        },
+        {
+          "symbol": "AMD",
+          "name": "AMD",
+          "price": 481.1,
+          "chg_1d": -1.34,
+          "chg_5d": -5.14,
+          "high_52w": 658.52,
+          "dd_52w": -26.9,
+          "market": "US"
+        },
+        {
+          "symbol": "TSM",
+          "name": "TSMC",
+          "price": 348.11,
+          "chg_1d": -0.5,
+          "chg_5d": -2.51,
+          "high_52w": 487.47,
+          "dd_52w": -28.6,
+          "market": "US"
+        }
+      ]
+    },
+    {
+      "id": "aisw",
+      "market": "US",
+      "emoji": "🧠",
+      "name": "AI SW · 클라우드",
+      "desc": "인프라에서 실제 AI 수익화·어댑터로 이동",
+      "etfs": [
+        {
+          "symbol": "IGV",
+          "price": 104.87,
+          "chg_1d": 1.25,
+          "chg_5d": 3.63,
+          "high_52w": 113.7,
+          "dd_52w": -7.8
+        },
+        {
+          "symbol": "ARTY",
+          "price": 56.17,
+          "chg_1d": 0.41,
+          "chg_5d": -1.37,
+          "high_52w": 81.97,
+          "dd_52w": -31.5
+        }
+      ],
+      "stocks": [
+        {
+          "symbol": "MSFT",
+          "name": "마이크로소프트",
+          "price": 466.63,
+          "chg_1d": 1.4,
+          "chg_5d": 6.25,
+          "high_52w": 559.15,
+          "dd_52w": -16.5,
+          "market": "US"
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "알파벳",
+          "price": 292.91,
+          "chg_1d": 1.21,
+          "chg_5d": 4.64,
+          "high_52w": 408.61,
+          "dd_52w": -28.3,
+          "market": "US"
+        },
+        {
+          "symbol": "PLTR",
+          "name": "팔란티어",
+          "price": 208.16,
+          "chg_1d": 0.16,
+          "chg_5d": 6.86,
+          "high_52w": 212.94,
+          "dd_52w": -2.2,
+          "market": "US"
+        },
+        {
+          "symbol": "ORCL",
+          "name": "오라클",
+          "price": 120.04,
+          "chg_1d": 1.88,
+          "chg_5d": 0.02,
+          "high_52w": 250.25,
+          "dd_52w": -52.0,
+          "market": "US"
+        }
+      ]
+    },
+    {
+      "id": "cyber",
+      "market": "US",
+      "emoji": "🛡️",
+      "name": "사이버보안 · 양자암호",
+      "desc": "NSA 차세대 암호 권고 · 자금 유입 1순위 테마",
+      "etfs": [
+        {
+          "symbol": "CIBR",
+          "price": 119.2,
+          "chg_1d": 0.84,
+          "chg_5d": 6.81,
+          "high_52w": 119.93,
+          "dd_52w": -0.6
+        },
+        {
+          "symbol": "BUG",
+          "price": 61.36,
+          "chg_1d": 1.19,
+          "chg_5d": 8.33,
+          "high_52w": 61.86,
+          "dd_52w": -0.8
+        }
+      ],
+      "stocks": [
+        {
+          "symbol": "PANW",
+          "name": "팔로알토 네트웍스",
+          "price": 500.95,
+          "chg_1d": 0.88,
+          "chg_5d": 7.5,
+          "high_52w": 506.91,
+          "dd_52w": -1.2,
+          "market": "US"
+        },
+        {
+          "symbol": "CRWD",
+          "name": "크라우드스트라이크",
+          "price": 259.64,
+          "chg_1d": 1.0,
+          "chg_5d": 7.69,
+          "high_52w": 286.99,
+          "dd_52w": -9.5,
+          "market": "US"
+        },
+        {
+          "symbol": "FTNT",
+          "name": "포티넷",
+          "price": 202.14,
+          "chg_1d": 1.37,
+          "chg_5d": 12.63,
+          "high_52w": 204.5,
+          "dd_52w": -1.2,
+          "market": "US"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "market": "US",
+      "emoji": "⚡",
+      "name": "전력 인프라 · 원전(SMR)",
+      "desc": "데이터센터 전력 병목 해소 · 인허가 완화 수혜",
+      "etfs": [
+        {
+          "symbol": "GRID",
+          "price": 161.47,
+          "chg_1d": 0.62,
+          "chg_5d": 2.25,
+          "high_52w": 199.99,
+          "dd_52w": -19.3
+        },
+        {
+          "symbol": "NLR",
+          "price": 85.4,
+          "chg_1d": 1.11,
+          "chg_5d": 3.57,
+          "high_52w": 165.21,
+          "dd_52w": -48.3
+        }
+      ],
+      "stocks": [
+        {
+          "symbol": "VST",
+          "name": "비스트라",
+          "price": 148.74,
+          "chg_1d": 0.55,
+          "chg_5d": 9.77,
+          "high_52w": 182.56,
+          "dd_52w": -18.5,
+          "market": "US"
+        },
+        {
+          "symbol": "CEG",
+          "name": "컨스텔레이션 에너지",
+          "price": 280.65,
+          "chg_1d": -0.36,
+          "chg_5d": 4.71,
+          "high_52w": 378.5,
+          "dd_52w": -25.9,
+          "market": "US"
+        },
+        {
+          "symbol": "OKLO",
+          "name": "오클로",
+          "price": 20.72,
+          "chg_1d": 1.17,
+          "chg_5d": 2.47,
+          "high_52w": 115.72,
+          "dd_52w": -82.1,
+          "market": "US"
+        },
+        {
+          "symbol": "VRT",
+          "name": "버티브",
+          "price": 185.55,
+          "chg_1d": -0.76,
+          "chg_5d": -2.51,
+          "high_52w": 379.94,
+          "dd_52w": -51.2,
+          "market": "US"
+        }
+      ]
+    },
+    {
+      "id": "robot",
+      "market": "US",
+      "emoji": "🤖",
+      "name": "피지컬 AI · 로보틱스",
+      "desc": "자율주행·휴머노이드·물리 세계 확장",
+      "etfs": [
+        {
+          "symbol": "BOTZ",
+          "price": 31.89,
+          "chg_1d": 1.82,
+          "chg_5d": 3.0,
+          "high_52w": 41.71,
+          "dd_52w": -23.5
+        },
+        {
+          "symbol": "TCAI",
+          "price": 36.8,
+          "chg_1d": 0.22,
+          "chg_5d": -1.53,
+          "high_52w": 58.63,
+          "dd_52w": -37.2
+        }
+      ],
+      "stocks": [
+        {
+          "symbol": "TSLA",
+          "name": "테슬라",
+          "price": 393.52,
+          "chg_1d": -0.13,
+          "chg_5d": 4.65,
+          "high_52w": 469.4,
+          "dd_52w": -16.2,
+          "market": "US"
+        },
+        {
+          "symbol": "ISRG",
+          "name": "인튜이티브 서지컬",
+          "price": 438.28,
+          "chg_1d": 0.52,
+          "chg_5d": 6.84,
+          "high_52w": 603.88,
+          "dd_52w": -27.4,
+          "market": "US"
+        },
+        {
+          "symbol": "SYM",
+          "name": "심보틱",
+          "price": 34.07,
+          "chg_1d": 1.34,
+          "chg_5d": 4.13,
+          "high_52w": 73.97,
+          "dd_52w": -53.9,
+          "market": "US"
+        }
+      ]
+    },
+    {
+      "id": "qubio",
+      "market": "US",
+      "emoji": "⚛️",
+      "name": "양자컴퓨팅 · 바이오",
+      "desc": "고변동성 양자 테마 vs 비만치료제·AI 신약",
+      "etfs": [
+        {
+          "symbol": "QTUM",
+          "price": 128.68,
+          "chg_1d": 0.59,
+          "chg_5d": -2.1,
+          "high_52w": 170.0,
+          "dd_52w": -24.3
+        },
+        {
+          "symbol": "XBI",
+          "price": 157.14,
+          "chg_1d": 0.0,
+          "chg_5d": -2.11,
+          "high_52w": 169.89,
+          "dd_52w": -7.5
+        }
+      ],
+      "stocks": [
+        {
+          "symbol": "IONQ",
+          "name": "아이온큐",
+          "price": 31.02,
+          "chg_1d": -0.61,
+          "chg_5d": -6.14,
+          "high_52w": 73.65,
+          "dd_52w": -57.9,
+          "market": "US"
+        },
+        {
+          "symbol": "RGTI",
+          "name": "리제티 컴퓨팅",
+          "price": 10.78,
+          "chg_1d": 1.13,
+          "chg_5d": -4.18,
+          "high_52w": 28.06,
+          "dd_52w": -61.6,
+          "market": "US"
+        },
+        {
+          "symbol": "LLY",
+          "name": "일라이 릴리",
+          "price": 1349.81,
+          "chg_1d": 1.55,
+          "chg_5d": 1.87,
+          "high_52w": 1475.25,
+          "dd_52w": -8.5,
+          "market": "US"
+        },
+        {
+          "symbol": "TEM",
+          "name": "템퍼스 AI",
+          "price": 66.57,
+          "chg_1d": -0.91,
+          "chg_5d": 1.19,
+          "high_52w": 89.09,
+          "dd_52w": -25.3,
+          "market": "US"
+        }
+      ]
     }
   ],
   "news": [
@@ -2371,15 +2371,6 @@
       "link": "https://www.saveticker.com/news",
       "time": "12/27 22:42",
       "ts": 1798378920.0
-    },
-    {
-      "market": "US",
-      "title": "이번 주 미국 주식 시장: 월스트리트는 2주 연속 녹색 마감 - 산타 랠리가 한 주 더 연장될까?",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGs?oc=5",
-      "time": "12/27 22:40",
-      "ts": 1798378850.0,
-      "title_en": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?"
     },
     {
       "market": "US",
@@ -2604,6 +2595,14 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd01QRlJNaEhUb2VHc0FPSElDSmxuX3pYejBKQUlvRHN1cE1jWDk4OGJ2dmpXbG9WWU1BSGlGNEVHUDMwWmZrTFhTSXhVdVRTWndMSDA0MlR4UHc?oc=5",
       "time": "12/27 11:53",
       "ts": 1798339980.0
+    },
+    {
+      "market": "KR",
+      "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시",
+      "source": "SK hynix",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mcDhVd2ZEcGhKeGxjZVo1SlhNSEtjMkFIWUVscVRBS0JQd2VkYzlaV1E5RWN2RjZuOWdwcGM5TlV6cl9HTjhWcDFOUFBSREhVWkhKcTBsU1VtODJtMVE?oc=5",
+      "time": "12/27 08:30",
+      "ts": 1798327810.0
     }
   ],
   "charts": {
@@ -4142,5 +4141,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/27 22:55"
+  "updated": "12/27 23:00"
 }

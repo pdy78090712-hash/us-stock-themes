@@ -16,6 +16,10 @@ OUT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json")
 KST = timezone(timedelta(hours=9))
 
 INDICES = [
+    {"symbol": "^KS11", "name": "코스피", "market": "KR"},
+    {"symbol": "^KQ11", "name": "코스닥", "market": "KR"},
+    {"symbol": "KOSPI_NIGHT", "name": "🌙 코스피200 야간선물", "market": "KR"},
+    {"symbol": "KOSPI_DAY", "name": "☀️ 코스피200 주간선물", "market": "KR"},
     {"symbol": "^GSPC", "name": "S&P 500", "market": "US"},
     {"symbol": "^IXIC", "name": "나스닥", "market": "US"},
     {"symbol": "^SOX", "name": "필라델피아 반도체", "market": "US"},
@@ -23,10 +27,6 @@ INDICES = [
     {"symbol": "ES=F", "name": "🇺🇸 S&P500 미니선물", "market": "US"},
     {"symbol": "NQ=F", "name": "🇺🇸 나스닥100 미니선물", "market": "US"},
     {"symbol": "YM=F", "name": "🇺🇸 다우 미니선물", "market": "US"},
-    {"symbol": "^KS11", "name": "코스피", "market": "KR"},
-    {"symbol": "^KQ11", "name": "코스닥", "market": "KR"},
-    {"symbol": "KOSPI_NIGHT", "name": "🌙 코스피200 야간선물", "market": "KR"},
-    {"symbol": "KOSPI_DAY", "name": "☀️ 코스피200 주간선물", "market": "KR"},
 ]
 
 US_THEMES = [
@@ -500,14 +500,14 @@ def main():
     sentiment, najuda_cal = fetch_najuda()
     payload = {
         "indices": [{**i, **quotes.get(i["symbol"], {})} for i in INDICES],
-        "themes": [
+        "themes": sorted([
             {
                 "id": t["id"], "market": t["market"], "emoji": t["emoji"], "name": t["name"], "desc": t["desc"],
                 "etfs": [{"symbol": e, **quotes.get(e, {})} for e in t["etfs"]],
                 "stocks": [{**s, **quotes.get(s["symbol"], {}), "market": t["market"]} for s in t["stocks"]],
             }
             for t in THEMES
-        ],
+        ], key=lambda x: 0 if x["market"] == "KR" else 1),
         "news": fetch_news(),
         "charts": fetch_charts(),
         "briefings": load_briefings(),
