@@ -349,11 +349,13 @@
     <button class="m-tab" data-m="US" onclick="setMarket('US')">🇺🇸 미국</button>
     <button class="m-tab" data-m="KR" onclick="setMarket('KR')">🇰🇷 국내</button>
     <button class="m-tab" data-m="NEWS" onclick="setMarket('NEWS')">📰 주요 뉴스</button>
+    <button class="m-tab" data-m="SENT" onclick="setMarket('SENT')">🧭 심리·ADR</button>
     <button class="m-tab" data-m="CAL" onclick="setMarket('CAL')">📅 일정</button>
     <button class="m-tab" data-m="BRIEF" onclick="setMarket('BRIEF')">🎙️ 브리핑</button>
   </div>
 
   <div id="indices" class="indices"></div>
+  <div id="sentBar" style="margin-bottom:12px;"></div>
   <div id="chartBox" class="chart-card"></div>
 
   <div class="search-wrap">
@@ -470,7 +472,7 @@ function selectCalDay(ymd) { calSelected = ymd; render(); }
 function renderChart() {
   const box = document.getElementById("chartBox");
   if (!box) return;
-  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL") {
+  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT") {
     box.style.display = "none";
     return;
   }
@@ -536,6 +538,65 @@ function renderChart() {
     </svg>`;
 }
 
+function fgZone(v) {
+  if (v < 25) return { label: "극단적 공포", color: "#c0283f", bg: "#fde2e6" };
+  if (v < 45) return { label: "공포", color: "#d9622b", bg: "#fde9dc" };
+  if (v < 55) return { label: "중립", color: "#6b7280", bg: "#eef0f4" };
+  if (v < 75) return { label: "탐욕", color: "#2f8f4e", bg: "#e2f3e8" };
+  return { label: "극단적 탐욕", color: "#17703a", bg: "#cdeedb" };
+}
+function adrZone(v) {
+  if (v >= 120) return { label: "과열권", color: "#dc2626", bg: "#fee2e2" };
+  if (v <= 75) return { label: "침체(바닥)권", color: "#2563eb", bg: "#dbeafe" };
+  return { label: "중립", color: "#6b7280", bg: "#f1f5f9" };
+}
+function fgGaugeSvg(score) {
+  const v = Math.max(0, Math.min(100, Number(score) || 0));
+  const ang = Math.PI * (1 - v / 100);
+  const cx = 140, cy = 132, R = 110, r = 68;
+  const pt = (t, rr) => [cx + rr * Math.cos(Math.PI * (1 - t / 100)), cy - rr * Math.sin(Math.PI * (1 - t / 100))];
+  const zones = [[0,25,"#c0283f"],[25,45,"#d9622b"],[45,55,"#9ca3af"],[55,75,"#2f8f4e"],[75,100,"#17703a"]];
+  const paths = zones.map(([a,b,col]) => {
+    const [x1,y1] = pt(a+0.8, R), [x2,y2] = pt(b-0.8, R), [x3,y3] = pt(b-0.8, r), [x4,y4] = pt(a+0.8, r);
+    const active = v >= a && (v < b || (b === 100 && v <= 100));
+    return `<path d="M${x1.toFixed(1)},${y1.toFixed(1)} A${R},${R} 0 0 1 ${x2.toFixed(1)},${y2.toFixed(1)} L${x3.toFixed(1)},${y3.toFixed(1)} A${r},${r} 0 0 0 ${x4.toFixed(1)},${y4.toFixed(1)} Z" fill="${active ? col : col + "33"}" />`;
+  }).join("");
+  const [nx, ny] = pt(v, R - 10);
+  const z = fgZone(v);
+  return `<svg viewBox="0 0 280 155" style="width:100%;max-width:270px;display:block;margin:0 auto;">
+    ${paths}
+    <line x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="#111827" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="${cx}" cy="${cy}" r="6" fill="#111827"/>
+    <text x="${cx}" y="${cy - 22}" text-anchor="middle" font-size="30" font-weight="900" fill="${z.color}">${v}</text>
+  </svg>`;
+}
+function renderSentBar() {
+  const el = document.getElementById("sentBar");
+  if (!el) return;
+  const s = state.sentiment || {};
+  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF") {
+    el.innerHTML = "";
+    return;
+  }
+  const items = [];
+  if (s.kr_fg) {
+    const z = fgZone(s.kr_fg.score);
+    items.push(`<span style="background:${z.bg};color:${z.color};padding:5px 10px;border-radius:999px;font-weight:800;">🇰🇷 공탐 ${s.kr_fg.score} · ${z.label}</span>`);
+  }
+  if (s.us_fg) {
+    const z = fgZone(s.us_fg.score);
+    items.push(`<span style="background:${z.bg};color:${z.color};padding:5px 10px;border-radius:999px;font-weight:800;">🇺🇸 공탐 ${s.us_fg.score} · ${z.label}</span>`);
+  }
+  if (s.adr) {
+    const zk = adrZone(s.adr.kospi), zq = adrZone(s.adr.kosdaq);
+    items.push(`<span style="background:${zk.bg};color:${zk.color};padding:5px 10px;border-radius:999px;font-weight:800;">코스피 ADR ${s.adr.kospi}</span>`);
+    items.push(`<span style="background:${zq.bg};color:${zq.color};padding:5px 10px;border-radius:999px;font-weight:800;">코스닥 ADR ${s.adr.kosdaq}</span>`);
+  }
+  el.innerHTML = `<div onclick="setMarket('SENT')" style="cursor:pointer;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;">
+    <span style="font-weight:800;color:var(--muted);margin-right:2px;">🧭 나주다 심리</span>${items.join("")}
+  </div>`;
+}
+
 function render() {
   const updatedEl = document.getElementById("updated");
   if (state.updated) {
@@ -546,6 +607,87 @@ function render() {
 
   const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
   const themesEl = document.getElementById("themes");
+  renderSentBar();
+
+  if (activeMarket === "SENT") {
+    document.getElementById("indices").style.display = "none";
+    document.getElementById("chips").innerHTML = "";
+    renderChart();
+    const s = state.sentiment || {};
+    if (!s.kr_fg && !s.us_fg && !s.adr) {
+      themesEl.innerHTML = `<div class="empty">심리·ADR 데이터를 불러오는 중이에요.</div>`;
+      return;
+    }
+    let html = "";
+    if (s.kr_fg) {
+      const z = fgZone(s.kr_fg.score);
+      const comps = (s.kr_fg.components || []).map(c => {
+        const cz = fgZone(c.score);
+        return `<div style="margin-top:10px;">
+          <div style="display:flex;justify-content:space-between;font-size:15px;font-weight:700;margin-bottom:4px;">
+            <span>${c.name} <span style="font-weight:500;color:var(--muted);font-size:13px;">${c.desc || ""}</span></span>
+            <span style="color:${cz.color};">${c.score}</span>
+          </div>
+          <div style="height:8px;background:#eef0f4;border-radius:999px;overflow:hidden;">
+            <div style="width:${Math.min(100, Math.max(0, c.score))}%;height:100%;background:${cz.color};border-radius:999px;"></div>
+          </div>
+        </div>`;
+      }).join("");
+      html += `<div class="theme-card" style="padding:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <div style="font-size:20px;font-weight:900;">🇰🇷 한국 공포·탐욕 지수</div>
+          <span style="background:${z.bg};color:${z.color};padding:4px 10px;border-radius:999px;font-size:14px;font-weight:800;">${z.label} (${s.kr_fg.date})</span>
+        </div>
+        ${fgGaugeSvg(s.kr_fg.score)}
+        <div style="margin-top:8px;">${comps}</div>
+      </div>`;
+    }
+    if (s.us_fg) {
+      const z = fgZone(s.us_fg.score);
+      const hist = (s.us_fg.hist || []).map(([lbl, val]) => {
+        const hz = fgZone(val);
+        return `<div style="flex:1;background:var(--bg);border-radius:10px;padding:8px 6px;text-align:center;">
+          <div style="font-size:13px;color:var(--muted);">${lbl}</div>
+          <div style="font-size:18px;font-weight:900;color:${hz.color};margin-top:2px;">${val}</div>
+        </div>`;
+      }).join("");
+      html += `<div class="theme-card" style="padding:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <div style="font-size:20px;font-weight:900;">🇺🇸 미국 공포·탐욕 지수 (CNN)</div>
+          <span style="background:${z.bg};color:${z.color};padding:4px 10px;border-radius:999px;font-size:14px;font-weight:800;">${z.label}</span>
+        </div>
+        ${fgGaugeSvg(s.us_fg.score)}
+        <div style="font-size:13px;color:var(--muted);text-align:center;margin-bottom:10px;">${s.us_fg.updated || ""}</div>
+        <div style="display:flex;gap:8px;">${hist}</div>
+      </div>`;
+    }
+    if (s.adr) {
+      const rowAdr = (name, val, up, dn) => {
+        const az = adrZone(val);
+        const pct = Math.min(100, Math.max(0, ((val - 50) / 100) * 100));
+        return `<div style="margin-top:12px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <span style="font-size:18px;font-weight:800;">${name} ADR(20일)</span>
+            <span style="background:${az.bg};color:${az.color};padding:4px 10px;border-radius:999px;font-size:15px;font-weight:800;">${val} · ${az.label}</span>
+          </div>
+          <div style="height:10px;background:#eef0f4;border-radius:999px;overflow:hidden;">
+            <div style="width:${pct.toFixed(1)}%;height:100%;background:${az.color};border-radius:999px;"></div>
+          </div>
+          <div style="font-size:14px;color:var(--muted);margin-top:5px;">최근 기준일 상승 ${up}종목 / 하락 ${dn}종목 · 120↑ 과열 / 75↓ 침체</div>
+        </div>`;
+      };
+      html += `<div class="theme-card" style="padding:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div style="font-size:20px;font-weight:900;">📊 코스피 · 코스닥 ADR (등락비율)</div>
+          <span style="font-size:13px;color:var(--muted);">${s.adr.date} 기준</span>
+        </div>
+        ${rowAdr("코스피", s.adr.kospi, s.adr.ku, s.adr.kd)}
+        ${rowAdr("코스닥", s.adr.kosdaq, s.adr.qu, s.adr.qd)}
+      </div>`;
+    }
+    themesEl.innerHTML = html;
+    return;
+  }
 
   if (activeMarket === "NEWS") {
     document.getElementById("indices").style.display = "none";
@@ -579,14 +721,29 @@ function render() {
     const calChips = [
       { id: "ALL", label: "전체 일정" },
       { id: "KR", label: "🇰🇷 국내 일정" },
-      { id: "US", label: "🇺🇸 해외 일정" }
+      { id: "US", label: "🇺🇸 해외 일정" },
+      { id: "LOCK", label: "🔒 보호예수" }
     ];
     document.getElementById("chips").innerHTML = calChips.map(c => `
       <button class="chip ${calFilter === c.id ? "active" : ""}" onclick="setCalFilter('${c.id}')">${c.label}</button>
     `).join("");
-    const evs = MARKET_EVENTS.filter(ev =>
-      (calFilter === "ALL" || ev.market === calFilter) &&
-      (!q || ev.title.toLowerCase().includes(q) || ev.desc.toLowerCase().includes(q) || ev.date.toLowerCase().includes(q))
+    const extraCal = (state.najuda_cal || []).map(x => ({
+      ymd: x.date,
+      date: (x.date || "").slice(5).replace("-", "/"),
+      market: x.market || "KR",
+      title: x.title || "",
+      tag: x.tag || "나주다",
+      desc: ""
+    }));
+    const seenCal = new Set(MARKET_EVENTS.map(e => `${e.ymd}|${e.title.slice(0, 12)}`));
+    const mergedCal = [...MARKET_EVENTS];
+    extraCal.forEach(x => {
+      const k = `${x.ymd}|${x.title.slice(0, 12)}`;
+      if (!seenCal.has(k)) { seenCal.add(k); mergedCal.push(x); }
+    });
+    const evs = mergedCal.filter(ev =>
+      (calFilter === "ALL" || (calFilter === "LOCK" ? ev.tag === "보호예수" : ev.market === calFilter)) &&
+      (!q || ev.title.toLowerCase().includes(q) || (ev.desc || "").toLowerCase().includes(q) || ev.date.toLowerCase().includes(q))
     );
     const firstDow = new Date(calYear, calMonth - 1, 1).getDay();
     const lastDate = new Date(calYear, calMonth, 0).getDate();

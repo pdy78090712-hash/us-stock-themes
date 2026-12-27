@@ -291,6 +291,35 @@ def fetch_news():
                 out.extend(json.load(sf))
     except Exception:
         pass
+    try:
+        req = urllib.request.Request("https://najudastocknote.com/api/news", headers={"User-Agent": "Mozilla/5.0", "Referer": "https://najudastocknote.com/"})
+        with urllib.request.urlopen(req, timeout=5) as r:
+            nd = json.loads(r.read().decode("utf-8"))
+        kst_today = datetime.now(timezone(timedelta(hours=9))).date()
+        for item in (nd.get("n") or [])[:6]:
+            t_str = (item.get("t") or "").strip()
+            d_str = (item.get("d") or "").strip()
+            ts = 0.0
+            if ":" in d_str:
+                try:
+                    hh, mm = map(int, d_str.split(":"))
+                    dt = datetime(kst_today.year, kst_today.month, kst_today.day, hh, mm, tzinfo=timezone(timedelta(hours=9)))
+                    if dt > datetime.now(timezone(timedelta(hours=9))) + timedelta(minutes=10):
+                        dt = dt - timedelta(days=1)
+                    ts = dt.timestamp()
+                except Exception:
+                    pass
+            if t_str:
+                out.append({
+                    "market": "KR",
+                    "title": t_str,
+                    "source": f"나주다·{item.get('s') or '증시노트'}",
+                    "link": item.get("u") or "https://najudastocknote.com/",
+                    "time": d_str,
+                    "ts": ts,
+                })
+    except Exception:
+        pass
     out.sort(key=lambda x: x["ts"], reverse=True)
     return out[:30]
 
@@ -359,6 +388,97 @@ def fetch_charts():
     return charts
 
 
+def fetch_najuda():
+    import re
+    sentiment = {}
+    cal_extra = []
+    try:
+        req = urllib.request.Request("https://najudastocknote.com/", headers={"User-Agent": "Mozilla/5.0", "Referer": "https://najudastocknote.com/"})
+        html = urllib.request.urlopen(req, timeout=10).read().decode("utf-8", errors="ignore")
+        m = re.search(r"const DATA\s*=\s*(\{.*?\});", html)
+        if m:
+            d = json.loads(m.group(1))
+            fg = d.get("FG") or {}
+            fg_dates = fg.get("dates") or []
+            fg_scores = fg.get("score") or []
+            comps = []
+            for c in (fg.get("comp") or []):
+                vs = c.get("v") or []
+                if vs:
+                    comps.append({"name": c.get("name"), "desc": c.get("desc"), "score": round(float(vs[-1]), 1)})
+            if fg_scores:
+                dt_s = str(fg_dates[-1]) if fg_dates else ""
+                fmt_d = f"{dt_s[:4]}-{dt_s[4:6]}-{dt_s[6:8]}" if len(dt_s) == 8 else dt_s
+                sentiment["kr_fg"] = {"date": fmt_d, "score": round(float(fg_scores[-1]), 1), "components": comps}
+            cnn = d.get("CNN") or {}
+            if cnn.get("now") is not None:
+                sentiment["us_fg"] = {"score": cnn.get("now"), "updated": cnn.get("upd") or "", "hist": cnn.get("hist") or []}
+            adr = d.get("ADR") or {}
+            a_dates = adr.get("dates") or []
+            if adr.get("k") and adr.get("q"):
+                dt_s = str(a_dates[-1]) if a_dates else ""
+                fmt_d = f"{dt_s[:4]}-{dt_s[4:6]}-{dt_s[6:8]}" if len(dt_s) == 8 else dt_s
+                sentiment["adr"] = {
+                    "date": fmt_d,
+                    "kospi": round(float(adr["k"][-1]), 2),
+                    "kosdaq": round(float(adr["q"][-1]), 2),
+                    "ku": (adr.get("ku") or [0])[-1],
+                    "kd": (adr.get("kd") or [0])[-1],
+                    "qu": (adr.get("qu") or [0])[-1],
+                    "qd": (adr.get("qd") or [0])[-1],
+                }
+            # Months events (2026-12, 2027-01)
+            months = d.get("months") or {}
+            for ym in ["2026-12", "2027-01"]:
+                m_obj = months.get(ym) or {}
+                for day_lbl, items in (m_obj.get("D") or []):
+                    m_day = re.match(r"(\d+)", str(day_lbl))
+                    if not m_day:
+                        continue
+                    ymd = f"{ym}-{int(m_day.group(1)):02d}"
+                    if ymd < "2026-12-26":
+                        continue
+                    sorted_items = sorted(items, key=lambda x: (0 if (len(x) > 1 and x[1]) else 1))
+                    added = 0
+                    for it in sorted_items:
+                        title = (it[0] or "").strip()
+                        if not title:
+                            continue
+                        is_us = title.startswith(("美)", "日)", "유로존)", "中)", "대만)"))
+                        hi = bool(len(it) > 1 and it[1])
+                        if not hi and any(k in title for k in ("추가상장", "스팩", "조회공시", "거래정지", "변경상장")):
+                            continue
+                        cal_extra.append({
+                            "date": ymd,
+                            "market": "US" if is_us else "KR",
+                            "title": title[:70],
+                            "tag": "주요" if hi else "나주다",
+                        })
+                        added += 1
+                        if added >= 3:
+                            break
+            # Lockup release (보호예수 해제)
+            lock = d.get("LOCK") or {}
+            for ymd, rows in lock.items():
+                if ymd < "2026-12-26" or not str(ymd).startswith(("2026-12", "2027-01")):
+                    continue
+                for r in rows[:2]:
+                    name = r[0] if len(r) > 0 else ""
+                    term = r[1] if len(r) > 1 else ""
+                    qty = r[2] if len(r) > 2 else ""
+                    if name:
+                        cal_extra.append({
+                            "date": ymd,
+                            "market": "KR",
+                            "title": f"🔒 [보호예수] {name} ({term} · {qty}주)",
+                            "tag": "보호예수",
+                        })
+            cal_extra = cal_extra[:80]
+    except Exception:
+        pass
+    return sentiment, cal_extra
+
+
 def main():
     all_symbols = [x["symbol"] for x in INDICES if not x["symbol"].startswith("KOSPI_")]
     for t in THEMES:
@@ -377,6 +497,7 @@ def main():
                 quotes[sym] = {"symbol": sym, "price": None, "chg_1d": 0.0, "chg_5d": 0.0, "dd_52w": None}
     quotes.update(fetch_krx_futures())
 
+    sentiment, najuda_cal = fetch_najuda()
     payload = {
         "indices": [{**i, **quotes.get(i["symbol"], {})} for i in INDICES],
         "themes": [
@@ -390,6 +511,8 @@ def main():
         "news": fetch_news(),
         "charts": fetch_charts(),
         "briefings": load_briefings(),
+        "sentiment": sentiment,
+        "najuda_cal": najuda_cal,
         "updated": time.strftime("%m/%d %H:%M", time.localtime()),
     }
     with open(OUT_PATH, "w", encoding="utf-8") as f:

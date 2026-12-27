@@ -2376,7 +2376,7 @@
       "market": "US",
       "title": "이번 주 미국 주식 시장: 월스트리트는 2주 연속 녹색 마감 - 산타 랠리가 한 주 더 연장될까?",
       "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGs?oc=5",
       "time": "12/27 22:40",
       "ts": 1798378850.0,
       "title_en": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?"
@@ -2431,6 +2431,14 @@
     },
     {
       "market": "KR",
+      "title": "하다하다 코인까지 SK하이닉스 주가 괴롭혀…무기한 선물, 현물의 80% 육박 [투자360]",
+      "source": "나주다·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002742012",
+      "time": "20:41",
+      "ts": 1798371660.0
+    },
+    {
+      "market": "KR",
       "title": "✅ '과잠' 이어 '교복' 행진, 다음 주도 대학 총회 줄이어",
       "source": "텔레그램·주식 급등일보",
       "link": "https://t.me/FastStockNews/129974",
@@ -2447,11 +2455,27 @@
     },
     {
       "market": "KR",
+      "title": "\"내 정보는 이미 공공재?\"…연세대부터 오리온까지 줄줄이 해킹",
+      "source": "나주다·MBN",
+      "link": "https://n.news.naver.com/mnews/article/057/0001984418",
+      "time": "20:13",
+      "ts": 1798369980.0
+    },
+    {
+      "market": "KR",
       "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
       "source": "네이버·이데일리",
       "link": "https://n.news.naver.com/mnews/article/018/0006431325",
       "time": "12/27 19:36",
       "ts": 1798367779.0
+    },
+    {
+      "market": "KR",
+      "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
+      "source": "나주다·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431325",
+      "time": "19:36",
+      "ts": 1798367760.0
     },
     {
       "market": "KR",
@@ -2471,10 +2495,26 @@
     },
     {
       "market": "KR",
+      "title": "\"중국 쫓겨난 미국 시장, 싹쓸이?\" K배터리, 내년이 진짜 분기점 [주末머니]",
+      "source": "나주다·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861242",
+      "time": "18:43",
+      "ts": 1798364580.0
+    },
+    {
+      "market": "KR",
       "title": "삼성·SK 메모리 덜 산다는 中테크…왜?[주末머니]",
       "source": "네이버·아시아경제",
       "link": "https://n.news.naver.com/mnews/article/277/0005861241",
       "time": "12/27 18:35",
+      "ts": 1798364100.0
+    },
+    {
+      "market": "KR",
+      "title": "삼성·SK 메모리 덜 산다는 中테크…왜?[주末머니]",
+      "source": "나주다·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861241",
+      "time": "18:35",
       "ts": 1798364100.0
     },
     {
@@ -2484,6 +2524,14 @@
       "link": "https://t.me/FastStockNews/129973",
       "time": "12/27 18:22",
       "ts": 1798363358.0
+    },
+    {
+      "market": "KR",
+      "title": "“반도체주, 하락 전환 우려…지금 보유해야 하는 것은”",
+      "source": "나주다·문화일보",
+      "link": "https://n.news.naver.com/mnews/article/021/0002842771",
+      "time": "18:18",
+      "ts": 1798363080.0
     },
     {
       "market": "KR",
@@ -2556,55 +2604,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd01QRlJNaEhUb2VHc0FPSElDSmxuX3pYejBKQUlvRHN1cE1jWDk4OGJ2dmpXbG9WWU1BSGlGNEVHUDMwWmZrTFhTSXhVdVRTWndMSDA0MlR4UHc?oc=5",
       "time": "12/27 11:53",
       "ts": 1798339980.0
-    },
-    {
-      "market": "KR",
-      "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시",
-      "source": "SK hynix",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mcDhVd2ZEcGhKeGxjZVo1SlhNSEtjMkFIWUVscVRBS0JQd2VkYzlaV1E5RWN2RjZuOWdwcGM5TlV6cl9HTjhWcDFOUFBSREhVWkhKcTBsU1VtODJtMVE?oc=5",
-      "time": "12/27 08:30",
-      "ts": 1798327810.0
-    },
-    {
-      "market": "KR",
-      "title": "SK하이닉스, AI·반도체 펀드에 13조 4,000억 원 출자 결정",
-      "source": "세이브티커·주요뉴스",
-      "link": "https://www.saveticker.com/news",
-      "time": "12/27 07:40",
-      "ts": 1798324800.0
-    },
-    {
-      "market": "KR",
-      "title": "증시 전망대. 이번주 증시 전망, 시장 위협하는 변수와 반전 호재. 마지막 이틀이 내년 승부처인 이유. 현재 종목 장세 주도하는 5대장 공개. 연말 큰 손들이 집…",
-      "source": "텔레그램·시황맨",
-      "link": "https://t.me/shmstory/9368",
-      "time": "12/27 06:40",
-      "ts": 1798321217.0
-    },
-    {
-      "market": "KR",
-      "title": "트럼프, 반도체 수출 규제 강화 법안 서명 예고",
-      "source": "세이브티커·주요뉴스",
-      "link": "https://www.saveticker.com/news",
-      "time": "12/27 02:41",
-      "ts": 1798306860.0
-    },
-    {
-      "market": "US",
-      "title": "12월 26일 오늘 주식시장이 개장하나요? 아니요, 월요일에 다시 열립니다. 새해 영업 시간 설명",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV1V1UFBBUzc3UENFbU1nX1l1dXVlVy1MOC1tc25INmdicF9LN010azJOclgza1RJdkQxRlZZT3NkLUNJX1p0aExDRy1oeHNMSGlDZmgwV283UXpHU2ZER0FTNWgtMTFLVFhqMEs2YkNVVzlnT21nQzRNNWJXMU1DMzRpZzB4My1KaGk2Vm1GMl9VdUoyOEdTQzBFejU0cTVZdVVEc1R4UnNBREp1VHR3?oc=5",
-      "time": "12/27 01:25",
-      "ts": 1798302349.0,
-      "title_en": "Is the stock market open today, December 26? No, it reopens Monday; New Year's hours explained"
-    },
-    {
-      "market": "KR",
-      "title": "12월 24일 차트바닥에서 평소대비 거래랑 20,131% 터진 동일제강 기업분석 리포트 왜 터졌는지 나오는건 아니고..",
-      "source": "텔레그램·여의도스토리",
-      "link": "https://t.me/YeouidoStory2/121601",
-      "time": "12/26 20:54",
-      "ts": 1798286044.0
     }
   ],
   "charts": {
@@ -3592,5 +3591,556 @@
       "filename": "morning-briefing-2026-12-24.mp3"
     }
   ],
-  "updated": "12/27 22:46"
+  "sentiment": {
+    "kr_fg": {
+      "date": "2026-12-24",
+      "score": 42.0,
+      "components": [
+        {
+          "name": "변동성",
+          "desc": "VKOSPI(코스피200 변동성지수) 절대 수준 — 25 이하 탐욕, 75 이상 극단적 공포",
+          "score": 68.0
+        },
+        {
+          "name": "추세",
+          "desc": "코스피 20일 이동평균선 대비·최근 60일 고점 대비 중 더 약한 쪽",
+          "score": 23.8
+        },
+        {
+          "name": "시장 폭",
+          "desc": "코스피·코스닥 ADR 최근 5일 평균 — 상승 종목이 얼마나 넓게 퍼졌는지",
+          "score": 98.2
+        },
+        {
+          "name": "외국인 수급",
+          "desc": "코스피·코스닥 외국인 최근 10일 누적 순매수",
+          "score": 43.0
+        },
+        {
+          "name": "빚투 심리",
+          "desc": "신용융자 잔고의 최근 20일 증가율",
+          "score": 52.2
+        },
+        {
+          "name": "대기 자금",
+          "desc": "투자자예탁금의 최근 20일 증가율",
+          "score": 62.6
+        }
+      ]
+    },
+    "us_fg": {
+      "score": 49,
+      "updated": "2026.12.24 오후 4시 (한국시간)",
+      "hist": [
+        [
+          "전일",
+          44
+        ],
+        [
+          "1주 전",
+          37
+        ],
+        [
+          "1개월 전",
+          10
+        ],
+        [
+          "1년 전",
+          58
+        ]
+      ]
+    },
+    "adr": {
+      "date": "2026-12-24",
+      "kospi": 130.45,
+      "kosdaq": 122.54,
+      "ku": 368,
+      "kd": 490,
+      "qu": 728,
+      "qd": 919
+    }
+  },
+  "najuda_cal": [
+    {
+      "date": "2026-12-27",
+      "market": "KR",
+      "title": "씨피시스템 보호예수 해제",
+      "tag": "나주다"
+    },
+    {
+      "date": "2026-12-28",
+      "market": "KR",
+      "title": "12월 결산법인 배당 매수 마감일",
+      "tag": "주요"
+    },
+    {
+      "date": "2026-12-28",
+      "market": "KR",
+      "title": "영국 증시 휴장",
+      "tag": "나주다"
+    },
+    {
+      "date": "2026-12-28",
+      "market": "KR",
+      "title": "11월 관광통계",
+      "tag": "나주다"
+    },
+    {
+      "date": "2026-12-29",
+      "market": "KR",
+      "title": "12월 결산법인 배당락일",
+      "tag": "주요"
+    },
+    {
+      "date": "2026-12-29",
+      "market": "KR",
+      "title": "中, 로봇 핵심 부품·기술 수출통제",
+      "tag": "나주다"
+    },
+    {
+      "date": "2026-12-29",
+      "market": "KR",
+      "title": "12월 기업경기조사 결과 및 경제심리지수(ESI)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2026-12-30",
+      "market": "US",
+      "title": "美) FOMC 의사록 공개 (31일 04:00)",
+      "tag": "주요"
+    },
+    {
+      "date": "2026-12-30",
+      "market": "KR",
+      "title": "2026년 증시 폐장일 (올해 마지막 거래일)",
+      "tag": "주요"
+    },
+    {
+      "date": "2026-12-30",
+      "market": "KR",
+      "title": "롯데케미칼, 말레이 생산기지 매각 검토 보도에 대한 재공시 기한",
+      "tag": "나주다"
+    },
+    {
+      "date": "2026-12-31",
+      "market": "KR",
+      "title": "영국, 프랑스 증시 조기폐장",
+      "tag": "나주다"
+    },
+    {
+      "date": "2026-12-31",
+      "market": "KR",
+      "title": "홍콩 증시 조기폐장, 독일 증시 휴장",
+      "tag": "나주다"
+    },
+    {
+      "date": "2026-12-31",
+      "market": "KR",
+      "title": "국내, 일본 증시 휴장",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-01",
+      "market": "KR",
+      "title": "신정 휴장 (한국·미국)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-01",
+      "market": "KR",
+      "title": "美, 소파·주방수납장 등 가구 관세 인상",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-01",
+      "market": "KR",
+      "title": "中, '초국경 도박 방지·관리 조례' 시행",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-03",
+      "market": "KR",
+      "title": "제120대 미국 의회 개원",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-03",
+      "market": "KR",
+      "title": "마코 루비오 美 국무장관, 방한",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-04",
+      "market": "US",
+      "title": "美) 12월 ISM 제조업지수 (5일 00:00)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-04",
+      "market": "KR",
+      "title": "2027년 증시 개장일 (정규장 10:00 개시 · NXT 프리마켓 없음)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-04",
+      "market": "KR",
+      "title": "아시아나항공 상장폐지",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-05",
+      "market": "US",
+      "title": "美) 앤트로픽 2차 정기 락업 해제",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-05",
+      "market": "KR",
+      "title": "LG전자, 美자회사 베어로보틱스, 나스닥 상장 도전 보도 관련 재공시 기한",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-05",
+      "market": "US",
+      "title": "美) 11월 구인 및 이직(JOLTs) 보고서 (6일 00:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-06",
+      "market": "KR",
+      "title": "셀트릭스, 스팩합병 상장",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-06",
+      "market": "KR",
+      "title": "CES 2027(국제전자제품박람회) 개최",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-06",
+      "market": "US",
+      "title": "美) 12월 ISM 비제조업지수 (7일 00:00)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-07",
+      "market": "US",
+      "title": "美) 11월 무역수지 (7일 22:30)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-07",
+      "market": "KR",
+      "title": "럭스코, 스팩합병 상장",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-07",
+      "market": "US",
+      "title": "美) 주간 신규 실업수당 청구건수 (7일 22:30)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-08",
+      "market": "US",
+      "title": "대만) TSMC 12월 매출",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-08",
+      "market": "US",
+      "title": "美) 12월 고용동향보고서 (8일 22:30)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-08",
+      "market": "KR",
+      "title": "삼성전자 4분기 잠정실적 (8일 08:00경·예상)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-11",
+      "market": "KR",
+      "title": "JP모건 헬스케어 콘퍼런스",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-11",
+      "market": "US",
+      "title": "美) 3년 만기 국채 입찰 (12일 03:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-11",
+      "market": "KR",
+      "title": "일본 증시 휴장",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-12",
+      "market": "US",
+      "title": "美) 12월 기존주택판매 (13일 00:00)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-12",
+      "market": "KR",
+      "title": "이재용 삼성전자 회장 증여가액 평가 종료일",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-12",
+      "market": "US",
+      "title": "美) 12월 NFIB 소기업 낙관지수 (12일 20:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-13",
+      "market": "KR",
+      "title": "솔리스, 스팩합병 상장",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-13",
+      "market": "US",
+      "title": "美) 12월 소비자물가지수(CPI) (13일 22:30)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-13",
+      "market": "US",
+      "title": "美) 연준 베이지북 공개 (14일 04:00)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-14",
+      "market": "US",
+      "title": "美) 12월 생산자물가지수(PPI) (14일 22:30)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-14",
+      "market": "KR",
+      "title": "TSMC 4분기 실적발표 (14일 15:00·예상)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-14",
+      "market": "KR",
+      "title": "한국은행 기준금리 결정 (금통위)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-15",
+      "market": "US",
+      "title": "美) 12월 소매판매 (15일 22:30)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-15",
+      "market": "US",
+      "title": "美) 12월 산업생산 (15일 23:15)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-15",
+      "market": "KR",
+      "title": "한국항공우주, KF-21 첫 수출 확정… 인도네시아 16대 관련 보도에 대한 조회 공시 답변 재공시 기한",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-18",
+      "market": "US",
+      "title": "美) 마틴 루터 킹 데이 휴장",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-18",
+      "market": "KR",
+      "title": "美 지니어스법 시행",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-18",
+      "market": "KR",
+      "title": "대체거래소(ATS) 넥스트레이드, 프리마켓 시가 단일가매매 도입",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-19",
+      "market": "US",
+      "title": "美) 골드만삭스 실적발표 (19일 21:30)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-19",
+      "market": "US",
+      "title": "유로존) 12월 소비자물가지수(CPI) 확정치 (19일 19:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-19",
+      "market": "US",
+      "title": "유로존) 11월 경상수지 (19일 18:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-20",
+      "market": "KR",
+      "title": "12월 생산자물가지수(PPI·잠정)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-20",
+      "market": "US",
+      "title": "美) 주간 MBA 모기지 신청건수 (20일 21:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-20",
+      "market": "US",
+      "title": "美) 12월 주택착공, 건축허가 (20일 22:30)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-21",
+      "market": "KR",
+      "title": "현대로템, '이라크도 탐낸 현대로템 K2전차…폴란드 이어 수출 잭팟?' 보도에 대한 답변 관련 재공시 기한",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-21",
+      "market": "KR",
+      "title": "효성화학, 옵티컬필름 사업부 매각 보도에 대한 조회 공시 답변 재공시 기한",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-21",
+      "market": "KR",
+      "title": "SK증권, '잇단 자회사 매각 '리밸런싱' 속사정은' 보도 관련 재공시 기한",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-22",
+      "market": "US",
+      "title": "日) 일본은행(BOJ) 기준금리 결정 (22일 12:00경)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-22",
+      "market": "KR",
+      "title": "한화에어로스페이스, 스페인 뚫었다... 최대 방산회사와 K9 현지생산 MOU 관련 보도에 대한 조회 공시 답변 재공시 기한",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-22",
+      "market": "US",
+      "title": "유로존) 1월 합성 PMI 예비치 (22일 18:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-25",
+      "market": "US",
+      "title": "日) 11월 경기동향지수(수정치) (25일 14:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-26",
+      "market": "KR",
+      "title": "카카오게임즈, '오딘Q' 한국·대만·일본 동시 출시",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-26",
+      "market": "KR",
+      "title": "1월 소비자동향조사 결과",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-27",
+      "market": "US",
+      "title": "美) FOMC 금리결정 (28일 04:00)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-27",
+      "market": "KR",
+      "title": "ASML 4분기 실적발표 (27일 15:00·예상)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-27",
+      "market": "US",
+      "title": "美) 마이크로소프트 실적발표 (28일 06:05·예상)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-28",
+      "market": "US",
+      "title": "美) 4분기 GDP 속보치·12월 개인소비지출(PCE) 물가 (28일 22:30)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-28",
+      "market": "US",
+      "title": "美) 애플 실적발표 (29일 06:30·예상)",
+      "tag": "주요"
+    },
+    {
+      "date": "2027-01-28",
+      "market": "KR",
+      "title": "현대차, 50년 넘은 '포니의 요람' 대수술… 울산공장, 미래차 기지로 변신 관련 보도에 대한 조회 공시 답변 재공시 기한",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-29",
+      "market": "US",
+      "title": "美) 4분기 고용비용지수(ECI) (29일 22:30)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-29",
+      "market": "US",
+      "title": "유로존) 4분기 국내총생산(GDP) 예비치 (29일 19:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-29",
+      "market": "US",
+      "title": "유로존) 12월 총통화(M3) 공급 (29일 18:00)",
+      "tag": "나주다"
+    },
+    {
+      "date": "2027-01-29",
+      "market": "KR",
+      "title": "🔒 [보호예수] 티앤이코리아 (3개월 · 189,808주)",
+      "tag": "보호예수"
+    },
+    {
+      "date": "2027-01-25",
+      "market": "KR",
+      "title": "🔒 [보호예수] 디티에스 (3개월 · 132,106주)",
+      "tag": "보호예수"
+    },
+    {
+      "date": "2027-01-25",
+      "market": "KR",
+      "title": "🔒 [보호예수] 에이치엘지노믹스 (6개월 · 226,269주)",
+      "tag": "보호예수"
+    },
+    {
+      "date": "2027-01-22",
+      "market": "KR",
+      "title": "🔒 [보호예수] 엠에스바이오 (3개월 · 154,660주)",
+      "tag": "보호예수"
+    },
+    {
+      "date": "2027-01-20",
+      "market": "KR",
+      "title": "🔒 [보호예수] 엘리스그룹 (3개월 · 53,771주)",
+      "tag": "보호예수"
+    }
+  ],
+  "updated": "12/27 22:55"
 }
