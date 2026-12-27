@@ -1,11 +1,35 @@
 [
   {
     "market": "US",
+    "title": "트럼프 대통령: 불필요하므로 2026년 수출 통제 현대화법에 서명하지 않을 것",
+    "source": "세이브티커·속보",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/28 06:30",
+    "ts": 1798407000.0
+  },
+  {
+    "market": "US",
     "title": "(카더라) 백악관, 반도체 규제 법안에 공화당 긴급 회동 요청",
     "source": "세이브티커·SAVE PICK",
     "link": "https://www.saveticker.com/news",
     "time": "12/28 05:00",
     "ts": 1798401600.0
+  },
+  {
+    "market": "US",
+    "title": "미 반도체 규제에 딥시크 등 중국 AI 기업들 화웨이 칩 도입 확대",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/28 02:30",
+    "ts": 1798392600.0
+  },
+  {
+    "market": "US",
+    "title": "마이크로소프트 CEO, \"AI 에이전트 통제와 국제 협력 촉구\"",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/28 01:30",
+    "ts": 1798389000.0
   },
   {
     "market": "US",
@@ -72,6 +96,14 @@
     "ts": 1798375500.0
   },
   {
+    "market": "US",
+    "title": "이란, 헤즈볼라 사령관 사망한 이스라엘 공습 규탄…유엔에 대응 촉구",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 21:33",
+    "ts": 1798374780.0
+  },
+  {
     "market": "KR",
     "title": "📌2026년 12월 5주 차 주요 일정",
     "source": "세이브티커·SAVE PICK",
@@ -86,29 +118,5 @@
     "link": "https://www.saveticker.com/news",
     "time": "12/27 15:32",
     "ts": 1798353120.0
-  },
-  {
-    "market": "KR",
-    "title": "SK하이닉스, 차세대 HBM4E 개발 완료 및 양산 돌입",
-    "source": "세이브티커·SAVE PICK",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/27 08:56",
-    "ts": 1798329360.0
-  },
-  {
-    "market": "KR",
-    "title": "SK하이닉스, AI·반도체 펀드에 13조 4,000억 원 출자 결정",
-    "source": "세이브티커·주요뉴스",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/27 07:40",
-    "ts": 1798324800.0
-  },
-  {
-    "market": "KR",
-    "title": "트럼프, 반도체 수출 규제 강화 법안 서명 예고",
-    "source": "세이브티커·주요뉴스",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/27 02:41",
-    "ts": 1798306860.0
   }
 ]
