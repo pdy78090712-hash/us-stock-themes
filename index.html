@@ -853,12 +853,16 @@ function render() {
     const valStr = isKrw
       ? (i.price ? Math.round(i.price).toLocaleString("ko-KR") + "원" : "-")
       : (i.price ? Number(i.price).toLocaleString("en-US", { maximumFractionDigits: 2 }) : "-");
+    const tStyle = viewMode === "board" ? tileColors(Number(i.chg_1d || 0)) : "";
+    const chgCls = viewMode === "board" ? "" : cls(i.chg_1d);
+    const subStyle = viewMode === "board" ? "style='color:inherit;opacity:0.88;'" : "";
+    const valColor = viewMode === "board" ? "style='color:inherit;font-weight:900;'" : "";
     return `
-      <div class="idx-card">
-        <div class="idx-name">${i.name}</div>
-        <div class="idx-val">
+      <div class="idx-card" style="${tStyle}">
+        <div class="idx-name" ${subStyle}>${i.name}</div>
+        <div class="idx-val" ${valColor}>
           <span>${valStr}</span>
-          <span class="idx-chg ${cls(i.chg_1d)}">${fmtPct(i.chg_1d)}</span>
+          <span class="idx-chg ${chgCls}" ${valColor}>${fmtPct(i.chg_1d)}</span>
         </div>
       </div>`;
   }).join("");
