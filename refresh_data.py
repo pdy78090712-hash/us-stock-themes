@@ -75,48 +75,74 @@ THEMES = [
         ],
     },
     {
-        "id": "kr_semi", "market": "KR", "emoji": "💾", "name": "국내 반도체 · HBM · 기판",
-        "desc": "SK하이닉스·삼성전자 중심 AI 메모리·소부장·MLCC", "etfs": ["091160.KS"],
+        "id": "kr_semi", "market": "KR", "emoji": "💾", "name": "국내 반도체",
+        "desc": "SK하이닉스·삼성전자·SK스퀘어 대형 메모리 축", "etfs": ["091160.KS"],
         "stocks": [
-            {"symbol": "000660.KS", "name": "SK하이닉스"}, {"symbol": "005930.KS", "name": "삼성전자"},
-            {"symbol": "009150.KS", "name": "삼성전기"}, {"symbol": "042700.KS", "name": "한미반도체"},
+            {"symbol": "000660.KS", "name": "SK하이닉스"}, {"symbol": "005930.KS", "name": "삼성전자"}, {"symbol": "402340.KS", "name": "SK스퀘어"},
         ],
     },
     {
-        "id": "kr_power", "market": "KR", "emoji": "⚡", "name": "국내 전력기기 · 원전",
-        "desc": "북미 변압기 증설·SMR 원전 주기기 수혜", "etfs": [],
+        "id": "kr_sobujang", "market": "KR", "emoji": "🔧", "name": "국내 반도체 소부장",
+        "desc": "전공정·HBM 본더·기판·패키징 핵심 소부장", "etfs": [],
         "stocks": [
-            {"symbol": "267260.KS", "name": "HD현대일렉트릭"}, {"symbol": "034020.KS", "name": "두산에너빌리티"},
-            {"symbol": "298040.KS", "name": "효성중공업"}, {"symbol": "010120.KS", "name": "LS ELECTRIC"},
+            {"symbol": "036930.KQ", "name": "주성엔지니어링"}, {"symbol": "240810.KQ", "name": "원익IPS"},
+            {"symbol": "080220.KQ", "name": "제주반도체"}, {"symbol": "042700.KS", "name": "한미반도체"},
+            {"symbol": "007660.KS", "name": "이수페타시스"}, {"symbol": "353200.KS", "name": "대덕전자"},
+            {"symbol": "222800.KQ", "name": "심텍"}, {"symbol": "095610.KQ", "name": "테스"},
+            {"symbol": "323280.KQ", "name": "태성"}, {"symbol": "356860.KQ", "name": "티엘비"},
+        ],
+    },
+    {
+        "id": "kr_power", "market": "KR", "emoji": "⚡", "name": "국내 변압 & 전선",
+        "desc": "북미 전력망 증설·초고압 변압기·전선 수혜", "etfs": [],
+        "stocks": [
+            {"symbol": "267260.KS", "name": "HD현대일렉트릭"}, {"symbol": "298040.KS", "name": "효성중공업"},
+            {"symbol": "010120.KS", "name": "LS ELECTRIC"}, {"symbol": "062040.KS", "name": "산일전기"},
+            {"symbol": "000500.KS", "name": "가온전선"}, {"symbol": "006340.KS", "name": "대원전선"}, {"symbol": "024840.KQ", "name": "KBI메탈"},
+        ],
+    },
+    {
+        "id": "kr_mlcc", "market": "KR", "emoji": "🔋", "name": "국내 MLCC",
+        "desc": "AI 서버·전장용 적층세라믹콘덴서·기판", "etfs": [],
+        "stocks": [
+            {"symbol": "009150.KS", "name": "삼성전기"}, {"symbol": "001820.KS", "name": "삼화콘덴서"}, {"symbol": "011070.KS", "name": "LG이노텍"},
+        ],
+    },
+    {
+        "id": "kr_robot", "market": "KR", "emoji": "🤖", "name": "국내 로봇",
+        "desc": "휴머노이드·감속기·액추에이터·물류로봇 전 종목", "etfs": [],
+        "stocks": [
+            {"symbol": "319400.KQ", "name": "현대무벡스"}, {"symbol": "108490.KQ", "name": "로보티즈"},
+            {"symbol": "058610.KQ", "name": "에스피지"}, {"symbol": "090360.KQ", "name": "로보스타"},
+            {"symbol": "466100.KQ", "name": "클로봇"}, {"symbol": "125490.KQ", "name": "한라캐스트"},
+            {"symbol": "448900.KQ", "name": "한국피아이엠"}, {"symbol": "437730.KQ", "name": "삼현"},
+            {"symbol": "030530.KQ", "name": "원익홀딩스"}, {"symbol": "101170.KQ", "name": "우림피티에스"},
+            {"symbol": "277810.KQ", "name": "레인보우로보틱스"}, {"symbol": "484810.KQ", "name": "티엑스알로보틱스"},
+            {"symbol": "270660.KQ", "name": "에브리봇"}, {"symbol": "264850.KQ", "name": "이랜시스"},
+        ],
+    },
+    {
+        "id": "kr_battery", "market": "KR", "emoji": "🔌", "name": "국내 이차전지&ESS",
+        "desc": "ESS 전력저장장치·배터리 셀·양극재", "etfs": [],
+        "stocks": [
+            {"symbol": "373220.KS", "name": "LG에너지솔루션"}, {"symbol": "006400.KS", "name": "삼성SDI"},
+            {"symbol": "003670.KS", "name": "포스코퓨처엠"}, {"symbol": "086520.KQ", "name": "에코프로"},
         ],
     },
     {
         "id": "kr_cyber", "market": "KR", "emoji": "🛡️", "name": "국내 보안 · 양자암호",
-        "desc": "금융권 해킹 대응·양자내성암호(PQC) 전환 수혜", "etfs": [],
+        "desc": "지수 헷지 성격의 보안·양자내성암호(PQC)", "etfs": [],
         "stocks": [
             {"symbol": "053800.KQ", "name": "안랩"}, {"symbol": "356680.KQ", "name": "엑스게이트"},
             {"symbol": "263860.KQ", "name": "지니언스"}, {"symbol": "042510.KQ", "name": "라온시큐어"},
         ],
     },
     {
-        "id": "kr_robot", "market": "KR", "emoji": "🤖", "name": "국내 로보틱스 · 자율주행",
-        "desc": "휴머노이드·협동로봇·모빌리티 피지컬 AI", "etfs": [],
+        "id": "kr_defense", "market": "KR", "emoji": "🚀", "name": "국내 방산 · 원전 · 바이오",
+        "desc": "두산에너빌리티·방산·바이오 주요주", "etfs": [],
         "stocks": [
-            {"symbol": "277810.KQ", "name": "레인보우로보틱스"}, {"symbol": "454910.KS", "name": "두산로보틱스"}, {"symbol": "005380.KS", "name": "현대차"},
-        ],
-    },
-    {
-        "id": "kr_defense", "market": "KR", "emoji": "🚀", "name": "국내 방산 · 우주항공",
-        "desc": "글로벌 수주 잔고·지정학 리스크 방어주", "etfs": [],
-        "stocks": [
-            {"symbol": "012450.KS", "name": "한화에어로스페이스"}, {"symbol": "079550.KS", "name": "LIG넥스원"}, {"symbol": "047810.KS", "name": "한국항공우주"},
-        ],
-    },
-    {
-        "id": "kr_bio", "market": "KR", "emoji": "💊", "name": "국내 바이오 · 헬스케어",
-        "desc": "CDMO 수주·기술수출·JP모건 헬스케어 모멘텀", "etfs": [],
-        "stocks": [
-            {"symbol": "207940.KS", "name": "삼성바이오로직스"}, {"symbol": "068270.KS", "name": "셀트리온"}, {"symbol": "196170.KQ", "name": "알테오젠"},
+            {"symbol": "034020.KS", "name": "두산에너빌리티"}, {"symbol": "012450.KS", "name": "한화에어로스페이스"},
+            {"symbol": "207940.KS", "name": "삼성바이오로직스"}, {"symbol": "196170.KQ", "name": "알테오젠"},
         ],
     },
 ]
