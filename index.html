@@ -377,7 +377,7 @@ try {
 let activeMarket = "ALL";
 let activeFilter = "all";
 let activeChart = "KOSPI_FUT";
-let viewMode = "list";
+let viewMode = "board";
 let loadedAt = null;
 
 function setViewMode(vm) {
@@ -418,7 +418,7 @@ function fmtClock(d) {
 function setMarket(m) {
   activeMarket = m;
   activeFilter = (m === "NEWS") ? "KR" : "all";
-  viewMode = (m === "US") ? "board" : "list";
+  viewMode = "board";
   document.querySelectorAll(".m-tab").forEach(el => {
     el.classList.toggle("active", el.dataset.m === m);
   });
