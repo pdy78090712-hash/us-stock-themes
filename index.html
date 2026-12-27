@@ -377,7 +377,20 @@ try {
 let activeMarket = "ALL";
 let activeFilter = "all";
 let activeChart = "KOSPI_FUT";
+let viewMode = "list";
 let loadedAt = null;
+
+function setViewMode(vm) {
+  viewMode = vm;
+  render();
+}
+function tileColors(v) {
+  if (v >= 3) return "background:#dc2626;color:#fff;border-color:#b91c1c;";
+  if (v > 0) return "background:#fee2e2;color:#991b1b;border-color:#fca5a5;";
+  if (v <= -3) return "background:#2563eb;color:#fff;border-color:#1d4ed8;";
+  if (v < 0) return "background:#dbeafe;color:#1e40af;border-color:#93c5fd;";
+  return "background:#f1f5f9;color:#334155;border-color:#cbd5e1;";
+}
 
 function cls(v) {
   if (v > 0) return "up";
@@ -405,6 +418,7 @@ function fmtClock(d) {
 function setMarket(m) {
   activeMarket = m;
   activeFilter = (m === "NEWS") ? "KR" : "all";
+  viewMode = (m === "US") ? "board" : "list";
   document.querySelectorAll(".m-tab").forEach(el => {
     el.classList.toggle("active", el.dataset.m === m);
   });
@@ -852,7 +866,11 @@ function render() {
   const visibleThemes = (state.themes || []).filter(t => activeMarket === "ALL" || t.market === activeMarket);
   const chipItems = [{ id: "all", label: "전체" }, { id: "pinned", label: `⭐ 관심 (${pins.length})` }];
   visibleThemes.forEach(t => chipItems.push({ id: t.id, label: `${t.emoji} ${t.name.replace("국내 ", "").split(" · ")[0]}` }));
-  document.getElementById("chips").innerHTML = chipItems.map(c => `
+  const modeBar = `<div style="display:flex;gap:6px;margin-right:6px;padding-right:8px;border-right:1px solid var(--line);">
+    <button class="chip ${viewMode === "board" ? "active" : ""}" onclick="setViewMode('board')">📺 전광판</button>
+    <button class="chip ${viewMode === "list" ? "active" : ""}" onclick="setViewMode('list')">📋 상세</button>
+  </div>`;
+  document.getElementById("chips").innerHTML = modeBar + chipItems.map(c => `
     <button class="chip ${activeFilter === c.id ? "active" : ""}" onclick="setFilter('${c.id}')">${c.label}</button>
   `).join("");
 
@@ -870,6 +888,42 @@ function render() {
       }
     }
     if (!stocks.length) return;
+
+    const mktBadge = t.market === "KR" ? "🇰🇷 국내" : "🇺🇸 미국";
+    if (viewMode === "board") {
+      const chgs = stocks.map(s => Number(s.chg_1d || 0));
+      const avg = chgs.reduce((a, b) => a + b, 0) / chgs.length;
+      const upCnt = chgs.filter(c => c > 0).length;
+      const upPct = Math.round((upCnt / chgs.length) * 100);
+      const tilesHtml = stocks.map(s => {
+        const isPinned = pins.includes(s.symbol);
+        const symLabel = s.symbol.replace(".KS", "").replace(".KQ", "");
+        return `<div onclick="togglePin('${s.symbol}')" style="cursor:pointer;border:1px solid;border-radius:12px;padding:10px 10px 9px;display:flex;flex-direction:column;justify-content:space-between;min-height:82px;${tileColors(Number(s.chg_1d || 0))}">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:4px;">
+            <div style="font-size:16px;font-weight:800;line-height:1.2;word-break:keep-all;">${isPinned ? "★ " : ""}${s.name}</div>
+            <span style="font-size:11px;opacity:0.8;font-weight:700;">${symLabel}</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:8px;">
+            <span style="font-size:14px;font-weight:700;opacity:0.92;">${fmtPrice(s.price, s.market || t.market, s.symbol)}</span>
+            <span style="font-size:17px;font-weight:900;">${fmtPct(s.chg_1d)}</span>
+          </div>
+        </div>`;
+      }).join("");
+      html += `
+        <div class="theme-card" style="padding:14px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px;">
+            <div style="font-size:20px;font-weight:900;">${t.emoji} ${t.name}</div>
+            <span class="badge ${cls(avg)}" style="font-size:14px;font-weight:900;">평균 ${fmtPct(avg)}</span>
+          </div>
+          <div style="height:6px;background:#dbeafe;border-radius:999px;overflow:hidden;margin-bottom:10px;">
+            <div style="width:${upPct}%;height:100%;background:#dc2626;"></div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px;">
+            ${tilesHtml}
+          </div>
+        </div>`;
+      return;
+    }
 
     const etfsHtml = (t.etfs || []).length ? `<div class="etf-row">` + t.etfs.map(e => `
       <span class="etf-pill">${e.symbol.replace(".KS","")} <span class="${cls(e.chg_1d)}">${fmtPct(e.chg_1d)}</span></span>
@@ -898,7 +952,6 @@ function render() {
         </div>`;
     }).join("");
 
-    const mktBadge = t.market === "KR" ? "🇰🇷 국내" : "🇺🇸 미국";
     html += `
       <div class="theme-card">
         <div class="theme-head">
