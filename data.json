@@ -2366,6 +2366,70 @@
   "news": [
     {
       "market": "KR",
+      "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
+      "source": "네이버·매일경제",
+      "link": "https://n.news.naver.com/mnews/article/009/0005783360",
+      "time": "12/28 06:14",
+      "ts": 1798406049.0
+    },
+    {
+      "market": "KR",
+      "title": "“금 사모으라던 부모님, 말수 줄었습니다”…연초대비 24% 녹았다",
+      "source": "네이버·매일경제",
+      "link": "https://n.news.naver.com/mnews/article/009/0005783358",
+      "time": "12/28 06:11",
+      "ts": 1798405869.0
+    },
+    {
+      "market": "KR",
+      "title": "12월 27일 시황. 마지막 3거래일 변수는 금요일 미 증시는 휴장. 목요일은 상승 미중 무역 휴전 연장 안도감에 상승 11개 업종 모두 올라 전반적인 심리 개선…",
+      "source": "텔레그램·시황맨",
+      "link": "https://t.me/shmstory/9369",
+      "time": "12/28 06:06",
+      "ts": 1798405582.0
+    },
+    {
+      "market": "KR",
+      "title": "외국인 코스피 비중 8개월來 최저…삼성전자는 17년 만에 최저 [이런국장 저런주식]",
+      "source": "네이버·서울경제",
+      "link": "https://n.news.naver.com/mnews/article/011/0004696972",
+      "time": "12/28 06:02",
+      "ts": 1798405337.0
+    },
+    {
+      "market": "KR",
+      "title": "미래대응기금, 증시 하방은 받치겠지만… 외국인 빈자리 메우기엔 한계",
+      "source": "네이버·조선비즈",
+      "link": "https://n.news.naver.com/mnews/article/366/0001214199",
+      "time": "12/28 06:01",
+      "ts": 1798405293.0
+    },
+    {
+      "market": "KR",
+      "title": "윈도드레싱하고 북클로징…연말 증시의 비밀 [손엄지의 주식살롱]",
+      "source": "네이버·뉴스1",
+      "link": "https://n.news.naver.com/mnews/article/421/0009366884",
+      "time": "12/28 06:00",
+      "ts": 1798405200.0
+    },
+    {
+      "market": "KR",
+      "title": "현대차 로봇·자율주행 기대에 ETF '들썩'…주간 수익률 15%↑",
+      "source": "네이버·뉴스1",
+      "link": "https://n.news.naver.com/mnews/article/421/0009366882",
+      "time": "12/28 06:00",
+      "ts": 1798405200.0
+    },
+    {
+      "market": "KR",
+      "title": "자본시장 뜨거운 감자 된 '의무공개매수제' 무엇[금알못]",
+      "source": "네이버·뉴시스",
+      "link": "https://n.news.naver.com/mnews/article/003/0014408696",
+      "time": "12/28 06:00",
+      "ts": 1798405200.0
+    },
+    {
+      "market": "KR",
       "title": "오늘 '최종 매도+마지막 매수'…월요일 개미 시선집중",
       "source": "네이버·한국경제TV",
       "link": "https://n.news.naver.com/mnews/article/215/0001277645",
@@ -2373,12 +2437,13 @@
       "ts": 1798403403.0
     },
     {
-      "market": "KR",
-      "title": "국장 레버리지 팔아치운 개미들…이번엔 미국 지수 ETF 담았다",
-      "source": "네이버·파이낸셜뉴스",
-      "link": "https://n.news.naver.com/mnews/article/014/0005625114",
-      "time": "12/28 05:01",
-      "ts": 1798401673.0
+      "market": "US",
+      "title": "The Stock Market Is Doing Something for the First Time in Decades. Here's What History Says Comes Next.",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnNBcHJmTV9mU1pfTksxZmo2eUo2Tk4wRng4RDV3NjNTNUxXeDMwbW5QWWVwZ1REX2hWWnhEbFNFR25CMTA3NzNDVFp1aWl5dUp2aUxpLWZiVk1TNnJxemRmanhDb1ZzQlV5emQyYldsUlJRWGgzRjdINTk1cHA4dW03QkdVanRhMFVuMjNaajJUWTZwQmZMRU1JU0VJNjMzeUhobWVQRm9pekF2TC1xcWJNcjdnTWRNUXQ0SUxxbFVIMWlHS3BQYU51MkE3Vm9meDNKM2Z0cVRLN1U?oc=5",
+      "time": "12/28 05:00",
+      "ts": 1798401602.0,
+      "title_en": "The Stock Market Is Doing Something for the First Time in Decades. Here's What History Says Comes Next."
     },
     {
       "market": "US",
@@ -2387,14 +2452,6 @@
       "link": "https://www.saveticker.com/news",
       "time": "12/28 05:00",
       "ts": 1798401600.0
-    },
-    {
-      "market": "KR",
-      "title": "성과급·연말정산 환급금, 허투루 쓰지 마세요… 새해 목돈 굴리는 법",
-      "source": "네이버·한국일보",
-      "link": "https://n.news.naver.com/mnews/article/469/0000973903",
-      "time": "12/28 04:40",
-      "ts": 1798400413.0
     },
     {
       "market": "KR",
@@ -2412,22 +2469,6 @@
       "time": "12/28 04:20",
       "ts": 1798399204.0,
       "title_en": "Key US Stock Market Risks in 2027: AI Bubble, Bond Vigilantes, Cybersecurity"
-    },
-    {
-      "market": "KR",
-      "title": "美 추가 인상론에 글로벌 머니무브…유럽으로 몰린다",
-      "source": "네이버·이데일리",
-      "link": "https://n.news.naver.com/mnews/article/018/0006431343",
-      "time": "12/28 04:02",
-      "ts": 1798398133.0
-    },
-    {
-      "market": "KR",
-      "title": "외인 소화력·삼전 배당에 달렸다… 연말증시 '수급 시험대'",
-      "source": "네이버·머니투데이",
-      "link": "https://n.news.naver.com/mnews/article/008/0005460588",
-      "time": "12/28 03:44",
-      "ts": 1798397040.0
     },
     {
       "market": "US",
@@ -2454,30 +2495,6 @@
       "time": "12/28 01:27",
       "ts": 1798388863.0,
       "title_en": "U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec"
-    },
-    {
-      "market": "KR",
-      "title": "왈츠 주유엔 美 대사 \"쿠바 정권 흔들려\"…군사·경제적 압박",
-      "source": "네이버·아시아경제",
-      "link": "https://n.news.naver.com/mnews/article/277/0005861253",
-      "time": "12/28 00:42",
-      "ts": 1798386175.0
-    },
-    {
-      "market": "KR",
-      "title": "새해 모임 준비? 총무 수고 덜어주는 ‘모임통장’ 쓰세요",
-      "source": "네이버·조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017800",
-      "time": "12/28 00:37",
-      "ts": 1798385827.0
-    },
-    {
-      "market": "KR",
-      "title": "모더나 8배 폭등… BYD·LVMH는 반토막",
-      "source": "네이버·조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017788",
-      "time": "12/28 00:33",
-      "ts": 1798385594.0
     },
     {
       "market": "US",
@@ -2591,22 +2608,6 @@
       "link": "https://www.saveticker.com/news",
       "time": "12/27 15:32",
       "ts": 1798353120.0
-    },
-    {
-      "market": "KR",
-      "title": "SK하이닉스, 7세대 HBM4E 양산 개시...차세대 AI 메모리 경쟁 격화",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVRlNXBYMUZsVkRoSWZfNnAyRmJaQ0xZMjgxX3dqRmpkZ2JrWFE1N1JGcnZjRC1Kamd5TXhDNTBnNW1zS2Y0RlZ2eWtaYlNyNWtvSlpXcTJmWmk0Mk9VdzZJNWRfZWF0OUc0LTNHRk9JQzZFZnc4Wm5CMk83ZlVFbWJvbw?oc=5",
-      "time": "12/27 14:51",
-      "ts": 1798350692.0
-    },
-    {
-      "market": "KR",
-      "title": "SK하이닉스, ’최초 8단’ HBM4E 개발 완료",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OTXdUc09NdHpXX1ZTZG9lZnFuYmhYYzhKZ1RhRVlWYWlSNXhQYTJKT3lPRjFKLU1iaGNNQUtMNHBxaDVxdjJ6eGMxWW93ZGhrVTF5cEVHODJoNE5VRUlVZzFOMG9jWkU?oc=5",
-      "time": "12/27 14:42",
-      "ts": 1798350120.0
     }
   ],
   "cafe_digest": {
@@ -3619,6 +3620,20 @@
   },
   "briefings": [
     {
+      "id": "2026-12-28_morning",
+      "date": "2026-12-28",
+      "kind": "morning",
+      "kind_label": "아침 브리핑",
+      "title": "2026년 12월 28일(월) 아침 증권 브리핑",
+      "duration": "12분 50초",
+      "highlights": [
+        "중동 드론·미-이란 압박 속 유가($80.63) 안정, 미 반도체 수출통제법 서명 임박에 중국 AI 기업 화웨이 칩 전환·희토류 보복 경계",
+        "12월 FOMC 의사록(12/30) 앞두고 1월 추가 인상 확률 85~86%·미 10년물 5.03%·원/달러 1,333원대",
+        "오늘(12/28) 대주주 양도세 최종 매도일 & 배당락 전 마지막 매수일 충돌 — SK하이닉스 HBM4E 양산 vs 외인 지분 최저 경계"
+      ],
+      "filename": "morning-briefing-2026-12-28.mp3"
+    },
+    {
       "id": "2026-12-25_closing",
       "date": "2026-12-25",
       "kind": "closing",
@@ -4226,5 +4241,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 06:04"
+  "updated": "12/28 06:22"
 }
