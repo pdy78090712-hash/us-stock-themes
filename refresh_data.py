@@ -184,6 +184,36 @@ def fetch_news():
                 out.append({"market": market, "title": title.strip(), "source": source.strip(), "link": link, "time": time_str, "ts": ts})
         except Exception:
             pass
+    try:
+        nurl = "https://m.stock.naver.com/api/news/list?category=mainnews&pageSize=8"
+        nreq = urllib.request.Request(nurl, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(nreq, timeout=4) as r:
+            items = json.loads(r.read().decode("utf-8"))
+        for it in items:
+            tit = (it.get("tit") or "").strip()
+            oid = str(it.get("oid") or "").strip()
+            aid = str(it.get("aid") or "").strip()
+            ohnm = (it.get("ohnm") or "네이버증권").strip()
+            dt_s = str(it.get("dt") or "")
+            if not tit or not oid or not aid:
+                continue
+            ts, time_str = 0.0, ""
+            if len(dt_s) >= 12:
+                try:
+                    dt_obj = datetime.strptime(dt_s[:14].ljust(14, "0"), "%Y%m%d%H%M%S").replace(tzinfo=KST)
+                    ts, time_str = dt_obj.timestamp(), dt_obj.strftime("%m/%d %H:%M")
+                except Exception:
+                    pass
+            out.append({
+                "market": "KR",
+                "title": tit,
+                "source": f"네이버·{ohnm}",
+                "link": f"https://n.news.naver.com/mnews/article/{oid}/{aid}",
+                "time": time_str,
+                "ts": ts,
+            })
+    except Exception:
+        pass
     us_items = [x for x in out if x["market"] == "US"]
     if us_items:
         def _tr(text):
@@ -201,7 +231,7 @@ def fetch_news():
             item["title_en"] = item["title"]
             item["title"] = ko
     out.sort(key=lambda x: x["ts"], reverse=True)
-    return out[:16]
+    return out[:20]
 
 
 def fetch_krx_futures():

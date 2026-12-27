@@ -2406,19 +2406,19 @@
     },
     {
       "market": "KR",
-      "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다”",
-      "source": "매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaN19uLXJiYXpBNXQ0d01pNWlDdmhiREhTSUpoQWlZNHk0czdxX0ZIMXVaOS1lbFBQd0JoODNZTGNNZ1p6TlpheEdKTElkcHNUSVE?oc=5",
-      "time": "12/27 14:25",
-      "ts": 1798349152.0
-    },
-    {
-      "market": "KR",
       "title": "SK하이닉스에 엔비디아까지…반도체 허브된 멕시코",
       "source": "한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83cGwyeDFxaTBqenFMeGFWUjQ2RlpuVUZQWlRCRGhUcmdPMjRCLWJVNjJzY2ZqWncxaXdmdDlXWTctMm9qSkxrTk5CcUctYnNkRmlCN3c4OFV0UQ?oc=5",
       "time": "12/27 14:00",
       "ts": 1798347602.0
+    },
+    {
+      "market": "KR",
+      "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초",
+      "source": "JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5",
+      "time": "12/27 11:58",
+      "ts": 1798340280.0
     },
     {
       "market": "KR",
@@ -2499,6 +2499,38 @@
       "time": "12/22 17:00",
       "ts": 1797926400.0,
       "title_en": "What time does the stock market open and close? Hours, holidays and 23/5 trading"
+    },
+    {
+      "market": "KR",
+      "title": "하다하다 코인까지 SK하이닉스 주가 괴롭혀…무기한 선물, 현물의 80% 육박 [투자360]",
+      "source": "네이버·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002742012",
+      "time": "",
+      "ts": 0.0
+    },
+    {
+      "market": "KR",
+      "title": "\"내 정보는 이미 공공재?\"…연세대부터 오리온까지 줄줄이 해킹",
+      "source": "네이버·MBN",
+      "link": "https://n.news.naver.com/mnews/article/057/0001984418",
+      "time": "",
+      "ts": 0.0
+    },
+    {
+      "market": "KR",
+      "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431325",
+      "time": "",
+      "ts": 0.0
+    },
+    {
+      "market": "KR",
+      "title": "\"중국 쫓겨난 미국 시장, 싹쓸이?\" K배터리, 내년이 진짜 분기점 [주末머니]",
+      "source": "네이버·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861242",
+      "time": "",
+      "ts": 0.0
     }
   ],
   "charts": {
@@ -3486,5 +3518,5 @@
       "filename": "morning-briefing-2026-12-24.mp3"
     }
   ],
-  "updated": "12/27 22:27"
+  "updated": "12/27 22:34"
 }

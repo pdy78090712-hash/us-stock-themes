@@ -427,24 +427,35 @@ function setChart(key) {
 }
 
 const MARKET_EVENTS = [
-  { date: "12/28 (월)", market: "KR", title: "연말 배당 마지막 매수 · 대주주 50억 회피 마지막 매도", desc: "12/31 배당기준일 종목(삼성전자·삼성전기 등) 배당 권리 확보 마감일. 대주주 양도세 회피 매도 마감." },
-  { date: "12/29 (화)", market: "KR", title: "연말 배당락일 · SK하이닉스 3분기 배당 지급", desc: "12/31 기준일 종목 배당락 반영(SK하이닉스·현대차 등 이연 종목 제외). SK하이닉스 3분기 배당금 14.1조 원 지급." },
-  { date: "12/30 (수)", market: "KR", title: "2026년 국내 증시 폐장일 (최종 거래일)", desc: "올해 마지막 정규장 거래일. 대주주 50억 평가 종가 기준일. 18시 파생 야간거래 정상 운영." },
-  { date: "12/31 (목) 04:00", market: "US", title: "미국 12월 FOMC 의사록 공개", desc: "12/8~9 FOMC(25bp 인상) 회의록 공개. 2027년 추가 인상 경로 및 물가 전망 단서 확인." },
-  { date: "12/31 (목)", market: "KR", title: "국내 증시 연말 휴장 · 08:00 한국 12월 CPI", desc: "KRX·NXT 매매 및 결제 휴장(18시 야간선물 휴장). 삼성·SK 중국공장 미국 장비 반입 연 1회 승인 만료일." },
-  { date: "01/01 (금)", market: "KR", title: "신정 휴장 · 09:00 한국 12월 수출입 동향", desc: "국내 증시 휴장. 12월 반도체 수출액 및 무역수지 발표." },
-  { date: "01/01 (금)", market: "US", title: "뉴욕·나스닥 신정 휴장 (New Year's Day)", desc: "미국 주식·채권 시장 전면 휴장. 12/31 미국 정규장은 06:00 KST 정상 마감." },
-  { date: "01/04 (월)", market: "KR", title: "2027년 국내 증시 첫 개장 (10:00~15:30)", desc: "증시 개장식으로 정규장 1시간 순연(10:00 개장, 15:30 마감). NXT 프리마켓 미운영." },
-  { date: "01/05 (화)", market: "US", title: "미국 첫 개장 · CES 2027 기조연설 · ISM 제조업 PMI", desc: "CES 2027 개막(엔비디아·AMD 기조연설, AI·로봇 모멘텀). 미국 12월 ISM 제조업 PMI(01/06 00:00 KST)." },
-  { date: "01/08 (금) 전후", market: "KR", title: "삼성전자 2026년 4분기 잠정실적 발표 (예상)", desc: "국내 반도체·코스피 실적 시즌 신호탄. 메모리 업황 및 HBM 수익성 가늠자." },
-  { date: "01/08 (금) 22:30", market: "US", title: "미국 12월 고용보고서 (비농업고용·실업률)", desc: "연준 1월 금리 결정의 핵심 고용 지표. 실업률·시간당 평균임금 주목." },
-  { date: "01/13 (수) 22:30", market: "US", title: "미국 12월 소비자물가지수 (CPI)", desc: "근원 CPI 추이 확인. 국채 10년물 금리 및 기술주 밸류에이션 변수." },
-  { date: "01/14 (목) 22:30", market: "US", title: "미국 12월 PPI · JP모건 4분기 실적 발표", desc: "생산자물가(PPI) 발표 및 대형 은행주 시작으로 미국 4분기 어닝 시즌 개막." },
-  { date: "01/18 (월)", market: "US", title: "마틴 루터 킹 데이 (뉴욕·나스닥 휴장)", desc: "미국 주식·채권 시장 휴장. 국내 증시는 정상 운영." },
-  { date: "01/28 (목) 04:00", market: "US", title: "2027년 첫 FOMC 금리 결정 · Q4 GDP & PCE", desc: "04:00 KST FOMC 성명·기자회견, 22:30 KST 미국 4분기 GDP 속보치 및 12월 PCE 물가." }
+  { ymd: "2026-12-28", short: "배당막차", date: "12/28 (월)", market: "KR", title: "연말 배당 마지막 매수 · 대주주 50억 회피 마지막 매도", desc: "12/31 배당기준일 종목(삼성전자·삼성전기 등) 배당 권리 확보 마감일. 대주주 양도세 회피 매도 마감." },
+  { ymd: "2026-12-29", short: "배당락", date: "12/29 (화)", market: "KR", title: "연말 배당락일 · SK하이닉스 3분기 배당 지급", desc: "12/31 기준일 종목 배당락 반영(SK하이닉스·현대차 등 이연 종목 제외). SK하이닉스 3분기 배당금 14.1조 원 지급." },
+  { ymd: "2026-12-30", short: "폐장일", date: "12/30 (수)", market: "KR", title: "2026년 국내 증시 폐장일 (최종 거래일)", desc: "올해 마지막 정규장 거래일. 대주주 50억 평가 종가 기준일. 18시 파생 야간거래 정상 운영." },
+  { ymd: "2026-12-31", short: "FOMC록", date: "12/31 (목) 04:00", market: "US", title: "미국 12월 FOMC 의사록 공개", desc: "12/8~9 FOMC(25bp 인상) 회의록 공개. 2027년 추가 인상 경로 및 물가 전망 단서 확인." },
+  { ymd: "2026-12-31", short: "국내휴장", date: "12/31 (목)", market: "KR", title: "국내 증시 연말 휴장 · 08:00 한국 12월 CPI", desc: "KRX·NXT 매매 및 결제 휴장(18시 야간선물 휴장). 삼성·SK 중국공장 미국 장비 반입 연 1회 승인 만료일." },
+  { ymd: "2027-01-01", short: "신정휴장", date: "01/01 (금)", market: "KR", title: "신정 휴장 · 09:00 한국 12월 수출입 동향", desc: "국내 증시 휴장. 12월 반도체 수출액 및 무역수지 발표." },
+  { ymd: "2027-01-01", short: "미휴장", date: "01/01 (금)", market: "US", title: "뉴욕·나스닥 신정 휴장 (New Year's Day)", desc: "미국 주식·채권 시장 전면 휴장. 12/31 미국 정규장은 06:00 KST 정상 마감." },
+  { ymd: "2027-01-04", short: "10시개장", date: "01/04 (월)", market: "KR", title: "2027년 국내 증시 첫 개장 (10:00~15:30)", desc: "증시 개장식으로 정규장 1시간 순연(10:00 개장, 15:30 마감). NXT 프리마켓 미운영." },
+  { ymd: "2027-01-05", short: "CES개막", date: "01/05 (화)", market: "US", title: "미국 첫 개장 · CES 2027 기조연설 · ISM 제조업 PMI", desc: "CES 2027 개막(엔비디아·AMD 기조연설, AI·로봇 모멘텀). 미국 12월 ISM 제조업 PMI(01/06 00:00 KST)." },
+  { ymd: "2027-01-08", short: "삼전실적", date: "01/08 (금) 전후", market: "KR", title: "삼성전자 2026년 4분기 잠정실적 발표 (예상)", desc: "국내 반도체·코스피 실적 시즌 신호탄. 메모리 업황 및 HBM 수익성 가늠자." },
+  { ymd: "2027-01-08", short: "미고용", date: "01/08 (금) 22:30", market: "US", title: "미국 12월 고용보고서 (비농업고용·실업률)", desc: "연준 1월 금리 결정의 핵심 고용 지표. 실업률·시간당 평균임금 주목." },
+  { ymd: "2027-01-13", short: "미CPI", date: "01/13 (수) 22:30", market: "US", title: "미국 12월 소비자물가지수 (CPI)", desc: "근원 CPI 추이 확인. 국채 10년물 금리 및 기술주 밸류에이션 변수." },
+  { ymd: "2027-01-14", short: "PPI·실적", date: "01/14 (목) 22:30", market: "US", title: "미국 12월 PPI · JP모건 4분기 실적 발표", desc: "생산자물가(PPI) 발표 및 대형 은행주 시작으로 미국 4분기 어닝 시즌 개막." },
+  { ymd: "2027-01-18", short: "미휴장", date: "01/18 (월)", market: "US", title: "마틴 루터 킹 데이 (뉴욕·나스닥 휴장)", desc: "미국 주식·채권 시장 휴장. 국내 증시는 정상 운영." },
+  { ymd: "2027-01-28", short: "FOMC결정", date: "01/28 (목) 04:00", market: "US", title: "2027년 첫 FOMC 금리 결정 · Q4 GDP & PCE", desc: "04:00 KST FOMC 성명·기자회견, 22:30 KST 미국 4분기 GDP 속보치 및 12월 PCE 물가." }
 ];
 let calFilter = "ALL";
+let calYear = 2026;
+let calMonth = 12;
+let calSelected = "2026-12-28";
 function setCalFilter(f) { calFilter = f; render(); }
+function shiftCalMonth(delta) {
+  calMonth += delta;
+  if (calMonth > 12) { calMonth = 1; calYear += 1; }
+  if (calMonth < 1) { calMonth = 12; calYear -= 1; }
+  calSelected = `${calYear}-${String(calMonth).padStart(2, "0")}-01`;
+  render();
+}
+function selectCalDay(ymd) { calSelected = ymd; render(); }
 
 function renderChart() {
   const box = document.getElementById("chartBox");
@@ -570,16 +581,66 @@ function render() {
       (calFilter === "ALL" || ev.market === calFilter) &&
       (!q || ev.title.toLowerCase().includes(q) || ev.desc.toLowerCase().includes(q) || ev.date.toLowerCase().includes(q))
     );
-    themesEl.innerHTML = evs.length ? evs.map(ev => `
-      <div class="theme-card" style="padding:12px 14px;margin-bottom:10px;">
-        <div class="news-meta" style="margin-bottom:5px;">
-          <span class="mkt-tag">${ev.market === "KR" ? "🇰🇷 국내" : "🇺🇸 해외"}</span>
-          <span style="font-weight:700;color:var(--accent);">${ev.date}</span>
+    const firstDow = new Date(calYear, calMonth - 1, 1).getDay();
+    const lastDate = new Date(calYear, calMonth, 0).getDate();
+    const ymPrefix = `${calYear}-${String(calMonth).padStart(2, "0")}`;
+    const evByDay = {};
+    evs.forEach(ev => {
+      if (!evByDay[ev.ymd]) evByDay[ev.ymd] = [];
+      evByDay[ev.ymd].push(ev);
+    });
+    const dows = ["일", "월", "화", "수", "목", "금", "토"];
+    let cellsHtml = dows.map((d, idx) => `<div style="text-align:center;font-size:11px;font-weight:700;padding:4px 0;color:${idx===0?'#dc2626':idx===6?'#2563eb':'var(--sub)'};">${d}</div>`).join("");
+    for (let i = 0; i < firstDow; i++) cellsHtml += `<div></div>`;
+    for (let day = 1; day <= lastDate; day++) {
+      const ymd = `${ymPrefix}-${String(day).padStart(2, "0")}`;
+      const dayEvs = evByDay[ymd] || [];
+      const isSel = calSelected === ymd;
+      const dow = (firstDow + day - 1) % 7;
+      const numCol = dow === 0 ? "#dc2626" : dow === 6 ? "#2563eb" : "var(--text)";
+      const tagsHtml = dayEvs.slice(0, 2).map(ev => `
+        <div style="font-size:9px;line-height:1.15;padding:1px 3px;border-radius:4px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:${ev.market==='KR'?'#dbeafe':'#fef3c7'};color:${ev.market==='KR'?'#1d4ed8':'#b45309'};font-weight:600;">${ev.short}</div>
+      `).join("");
+      cellsHtml += `
+        <button onclick="selectCalDay('${ymd}')" style="min-height:54px;padding:4px 3px;border-radius:10px;border:${isSel?'2px solid var(--accent)':'1px solid var(--line)'};background:${isSel?'#eff6ff':'var(--bg)'};text-align:left;display:flex;flex-direction:column;cursor:pointer;overflow:hidden;">
+          <span style="font-size:12px;font-weight:700;color:${numCol};">${day}</span>
+          ${tagsHtml}
+        </button>`;
+    }
+    const selEvs = evByDay[calSelected] || [];
+    const monthEvs = evs.filter(ev => ev.ymd.startsWith(ymPrefix));
+    themesEl.innerHTML = `
+      <div class="theme-card" style="padding:12px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+          <button onclick="shiftCalMonth(-1)" style="border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:4px 10px;font-size:13px;font-weight:700;cursor:pointer;">◀</button>
+          <span style="font-size:15px;font-weight:800;">${calYear}년 ${calMonth}월</span>
+          <button onclick="shiftCalMonth(1)" style="border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:4px 10px;font-size:13px;font-weight:700;cursor:pointer;">▶</button>
         </div>
-        <div class="news-title" style="margin-bottom:4px;">${ev.title}</div>
-        <div style="font-size:12px;color:var(--sub);line-height:1.45;">${ev.desc}</div>
+        <div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;">${cellsHtml}</div>
       </div>
-    `).join("") : `<div class="empty">조건에 맞는 일정이 없어요.</div>`;
+      <div style="font-size:13px;font-weight:700;color:var(--sub);margin:12px 2px 8px;">📌 ${calSelected.slice(5).replace("-","/")} 선택일 일정</div>
+      ${selEvs.length ? selEvs.map(ev => `
+        <div class="theme-card" style="padding:12px 14px;margin-bottom:8px;border-left:4px solid ${ev.market==='KR'?'#2563eb':'#d97706'};">
+          <div class="news-meta" style="margin-bottom:4px;">
+            <span class="mkt-tag">${ev.market === "KR" ? "🇰🇷 국내" : "🇺🇸 해외"}</span>
+            <span style="font-weight:700;color:var(--accent);">${ev.date}</span>
+          </div>
+          <div class="news-title" style="margin-bottom:4px;">${ev.title}</div>
+          <div style="font-size:12px;color:var(--sub);line-height:1.45;">${ev.desc}</div>
+        </div>
+      `).join("") : `<div class="theme-card" style="padding:14px;text-align:center;color:var(--sub);font-size:13px;">선택한 날짜에는 등록된 주요 일정이 없어요.</div>`}
+      <div style="font-size:13px;font-weight:700;color:var(--sub);margin:14px 2px 8px;">🗓️ ${calMonth}월 전체 주요 일정</div>
+      ${monthEvs.length ? monthEvs.map(ev => `
+        <div class="theme-card" style="padding:11px 14px;margin-bottom:8px;">
+          <div class="news-meta" style="margin-bottom:4px;">
+            <span class="mkt-tag">${ev.market === "KR" ? "🇰🇷 국내" : "🇺🇸 해외"}</span>
+            <span style="font-weight:700;color:var(--accent);">${ev.date}</span>
+          </div>
+          <div class="news-title" style="margin-bottom:3px;">${ev.title}</div>
+          <div style="font-size:12px;color:var(--sub);line-height:1.45;">${ev.desc}</div>
+        </div>
+      `).join("") : `<div class="empty">이 달에는 표시할 일정이 없어요.</div>`}
+    `;
     return;
   }
 
