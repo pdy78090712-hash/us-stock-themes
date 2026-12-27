@@ -1,12 +1,114 @@
 [
-  {"market": "US", "title": "중국, 대미 무역장벽 조사 마무리…결과 발표는 보류", "source": "세이브티커·SAVE PICK", "link": "https://www.saveticker.com/news", "time": "12/27 22:55", "ts": 1798379700.0},
-  {"market": "US", "title": "월가, 2027년 미 증시 주도주로 ‘AI 하이퍼스케일러’ 주목", "source": "세이브티커·SAVE PICK", "link": "https://www.saveticker.com/news", "time": "12/27 22:52", "ts": 1798379520.0},
-  {"market": "US", "title": "[2보] 이스라엘 중앙은행 총재 아미르 야론, 사임 발표", "source": "세이브티커·로이터", "link": "https://www.saveticker.com/news", "time": "12/27 22:42", "ts": 1798378920.0},
-  {"market": "US", "title": "사우디 주도 연합군: 예멘 후티 반군, 제다 발전소 변압기 공격", "source": "세이브티커·속보", "link": "https://www.saveticker.com/news", "time": "12/27 22:33", "ts": 1798378380.0},
-  {"market": "US", "title": "미국 가치주, 2000년 이후 최대 격차로 성장주 앞질러", "source": "세이브티커·SAVE PICK", "link": "https://www.saveticker.com/news", "time": "12/27 22:10", "ts": 1798377000.0},
-  {"market": "US", "title": "미 군함, 크리스마스이브 쿠바 인근서 포착…", "source": "세이브티커·SAVE PICK", "link": "https://www.saveticker.com/news", "time": "12/27 21:56", "ts": 1798376160.0},
-  {"market": "US", "title": "젤렌스키, 우크라이나가 브랸스크 지역의 러시아 미사일 부품 공장을 타격했다고 밝혀", "source": "세이브티커·속보", "link": "https://www.saveticker.com/news", "time": "12/27 21:50", "ts": 1798375800.0},
-  {"market": "US", "title": "이스라엘, 헤즈볼라 최고 군사지휘관 사살…아이젠코트 정부 반대 시위 격화", "source": "세이브티커·SAVE PICK", "link": "https://www.saveticker.com/news", "time": "12/27 21:45", "ts": 1798375500.0},
-  {"market": "KR", "title": "트럼프, 반도체 수출 규제 강화 법안 서명 예고", "source": "세이브티커·주요뉴스", "link": "https://www.saveticker.com/news", "time": "12/27 02:41", "ts": 1798306860.0},
-  {"market": "KR", "title": "SK하이닉스, AI·반도체 펀드에 13조 4,000억 원 출자 결정", "source": "세이브티커·주요뉴스", "link": "https://www.saveticker.com/news", "time": "12/27 07:40", "ts": 1798324800.0}
+  {
+    "market": "US",
+    "title": "(카더라) 백악관, 반도체 규제 법안에 공화당 긴급 회동 요청",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/28 05:00",
+    "ts": 1798401600.0
+  },
+  {
+    "market": "US",
+    "title": "중국, 대미 무역장벽 조사 마무리…결과 발표는 보류",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 22:55",
+    "ts": 1798379700.0
+  },
+  {
+    "market": "US",
+    "title": "월가, 2027년 미 증시 주도주로 ‘AI 하이퍼스케일러’ 주목",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 22:52",
+    "ts": 1798379520.0
+  },
+  {
+    "market": "US",
+    "title": "[2보] 이스라엘 중앙은행 총재 아미르 야론, 사임 발표",
+    "source": "세이브티커·로이터",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 22:42",
+    "ts": 1798378920.0
+  },
+  {
+    "market": "US",
+    "title": "사우디 주도 연합군: 예멘 후티 반군, 제다 발전소 변압기 공격",
+    "source": "세이브티커·속보",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 22:33",
+    "ts": 1798378380.0
+  },
+  {
+    "market": "US",
+    "title": "미국 가치주, 2000년 이후 최대 격차로 성장주 앞질러",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 22:10",
+    "ts": 1798377000.0
+  },
+  {
+    "market": "US",
+    "title": "미 군함, 크리스마스이브 쿠바 인근서 포착…",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 21:56",
+    "ts": 1798376160.0
+  },
+  {
+    "market": "US",
+    "title": "젤렌스키, 우크라이나가 브랸스크 지역의 러시아 미사일 부품 공장을 타격했다고 밝혀",
+    "source": "세이브티커·속보",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 21:50",
+    "ts": 1798375800.0
+  },
+  {
+    "market": "US",
+    "title": "이스라엘, 헤즈볼라 최고 군사지휘관 사살…아이젠코트 정부 반대 시위 격화",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 21:45",
+    "ts": 1798375500.0
+  },
+  {
+    "market": "KR",
+    "title": "📌2026년 12월 5주 차 주요 일정",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 19:29",
+    "ts": 1798367340.0
+  },
+  {
+    "market": "US",
+    "title": "[종합] 미·중 무역 휴전 연장에도… 중국, 미 반도체 수출 규제 강행 시 보복 경고",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 15:32",
+    "ts": 1798353120.0
+  },
+  {
+    "market": "KR",
+    "title": "SK하이닉스, 차세대 HBM4E 개발 완료 및 양산 돌입",
+    "source": "세이브티커·SAVE PICK",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 08:56",
+    "ts": 1798329360.0
+  },
+  {
+    "market": "KR",
+    "title": "SK하이닉스, AI·반도체 펀드에 13조 4,000억 원 출자 결정",
+    "source": "세이브티커·주요뉴스",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 07:40",
+    "ts": 1798324800.0
+  },
+  {
+    "market": "KR",
+    "title": "트럼프, 반도체 수출 규제 강화 법안 서명 예고",
+    "source": "세이브티커·주요뉴스",
+    "link": "https://www.saveticker.com/news",
+    "time": "12/27 02:41",
+    "ts": 1798306860.0
+  }
 ]
