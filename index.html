@@ -927,7 +927,7 @@ function render() {
   const visibleThemes = getOrderedThemes((state.themes || []).filter(t => activeMarket === "ALL" || t.market === activeMarket));
   const chipItems = [{ id: "all", label: "전체" }, { id: "pinned", label: `⭐ 관심 (${pins.length})` }];
   visibleThemes.forEach(t => chipItems.push({ id: t.id, label: `${t.emoji} ${t.name.replace("국내 ", "").split(" · ")[0]}` }));
-  const modeBar = `<div style="display:flex;gap:6px;margin-right:6px;padding-right:8px;border-right:1px solid var(--line);">
+  const modeBar = `<div style="display:flex;flex-shrink:0;white-space:nowrap;gap:6px;margin-right:6px;padding-right:8px;border-right:1px solid var(--line);">
     <button class="chip ${viewMode === "board" ? "active" : ""}" onclick="setViewMode('board')">📺 전광판</button>
     <button class="chip ${viewMode === "list" ? "active" : ""}" onclick="setViewMode('list')">📋 상세</button>
   </div>`;
