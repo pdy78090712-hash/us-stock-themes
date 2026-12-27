@@ -72,11 +72,11 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1332.78,
-      "chg_1d": -0.26,
-      "chg_5d": -0.72,
+      "price": 1333.2,
+      "chg_1d": -0.23,
+      "chg_5d": -0.69,
       "high_52w": 1587.7,
-      "dd_52w": -16.1
+      "dd_52w": -16.0
     },
     {
       "symbol": "ES=F",
@@ -2365,20 +2365,116 @@
   ],
   "news": [
     {
-      "market": "KR",
-      "title": "✅ [속보] 트럼프 “대중 반도체 수출통제법 거부 않겠지만 서명도 않겠다”…법 발효",
-      "source": "텔레그램·주식 급등일보",
-      "link": "https://t.me/FastStockNews/129975",
-      "time": "12/28 07:28",
-      "ts": 1798410530.0
+      "title": "[종합] 트럼프, 반도체 수출통제 법안에 서명 않겠다고 밝혀",
+      "time": "12/28 08:00",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "url": "https://www.saveticker.com/news?label_group=2",
+      "ts": 1798412635
     },
     {
       "market": "KR",
-      "title": "삼성전자·SK하이닉스·HD현대일렉, 성장동력 기대 확대...상승 기류 탈까 - [MUST KNOW5]",
+      "title": "✅ 삼성 로봇 美 안보장벽 넘었다…레인보우 'RB-Y1' 수출 재개 청신호",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/129979",
+      "time": "12/28 08:02",
+      "ts": 1798412568.0
+    },
+    {
+      "market": "KR",
+      "title": "✅ 하나증권 “로보티즈, 휴머노이드 양산 시대 최대 수혜 기대…시총 10.7조 가능”",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/129978",
+      "time": "12/28 08:00",
+      "ts": 1798412457.0
+    },
+    {
+      "market": "KR",
+      "title": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다",
+      "source": "텔레그램·여의도스토리",
+      "link": "https://t.me/YeouidoStory2/121616",
+      "time": "12/28 08:00",
+      "ts": 1798412421.0
+    },
+    {
+      "market": "KR",
+      "title": "[신한투자증권 혁신성장 최승환, 이채윤] 지슨(446840.KQ) - AI 시험부정방지가 가세하는 2027년 ▶️ 신한생각: 본업 바닥에 시험 부정 탐지가 더해지…",
+      "source": "텔레그램·여의도스토리",
+      "link": "https://t.me/YeouidoStory2/121615",
+      "time": "12/28 07:59",
+      "ts": 1798412379.0
+    },
+    {
+      "market": "KR",
+      "title": "파라택시스이더리움, 보안 위협 증가로 업그레이드 교체 매출 기대-IBK",
       "source": "네이버·이데일리",
-      "link": "https://n.news.naver.com/mnews/article/018/0006431384",
-      "time": "12/28 07:08",
-      "ts": 1798409295.0
+      "link": "https://n.news.naver.com/mnews/article/018/0006431401",
+      "time": "12/28 07:51",
+      "ts": 1798411871.0
+    },
+    {
+      "market": "KR",
+      "title": "\"SK하이닉스, 미중 갈등에 메모리 공급 제약 가능성\"-하나",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005370270",
+      "time": "12/28 07:49",
+      "ts": 1798411755.0
+    },
+    {
+      "market": "KR",
+      "title": "반도체주 조정 언제까지…“연초 글로벌 자금 유입 주목”",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431399",
+      "time": "12/28 07:48",
+      "ts": 1798411701.0
+    },
+    {
+      "market": "KR",
+      "title": "농심, 라면 판매 호조에 신공장 효과까지…저평가 부각-하나",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431396",
+      "time": "12/28 07:42",
+      "ts": 1798411331.0
+    },
+    {
+      "market": "KR",
+      "title": "하나증권 “SK하닉, 주주환원 기대감 유효…280만원 간다”",
+      "source": "네이버·매일경제",
+      "link": "https://n.news.naver.com/mnews/article/009/0005783372",
+      "time": "12/28 07:36",
+      "ts": 1798410972.0
+    },
+    {
+      "market": "KR",
+      "title": "하나證 “SK하이닉스, 4분기 무난한 실적… 미·중 갈등·출하 변수 예의주시”",
+      "source": "네이버·조선비즈",
+      "link": "https://n.news.naver.com/mnews/article/366/0001214212",
+      "time": "12/28 07:34",
+      "ts": 1798410853.0
+    },
+    {
+      "market": "KR",
+      "title": "하나證 “SK하이닉스, 4분기 무난한 실적… 미·중 갈등·출하 변수 예의주시”",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNVRwbUF3Vy02dVQzd1hJcHdPSmpDSXE0ajh6UnA0azZqaXRocGk3bm9CbzhsRUQ0Qk90dV9Rell2Q0pJV2FFZmJkMHl5TXZHTUdWZVZUOXVSSElrS1g0WHVwQlRGaXMwTkk1bFFoU0xYa200bE82b25GNk5MLXE1RTg4LU9TLWIx0gGcAUFVX3lxTFBWQndnWFJodmRNblNMOEtZT3ZVWWs1ZXZnb1JpQ3RCNVRPTWw5R09kMEJWb3JTRXJka1FQUmtjTmZoQnNFR3g2MFFiZTNsNjRYRnVHdy1aWjB6cFI4U1F6SjJGcFFyUHk1Rkl6clc0TE5zc3ZqX3JsZUhsdGJ0czFkcEJ2S1J0UUlFUEl6TFkzUlV0NjNUU0YxdzV4Zw?oc=5",
+      "time": "12/28 07:33",
+      "ts": 1798410780.0
+    },
+    {
+      "market": "KR",
+      "title": "트럼프 \"반도체 수출통제법 서명 않을 것\"...법안 발효는 사실상 허용",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001277654",
+      "time": "12/28 07:32",
+      "ts": 1798410748.0
+    },
+    {
+      "market": "KR",
+      "title": "\"1억 벌고, 9100만원 잃었어요\"…천국과 지옥 오간 한국 개미들, 외신도 조명",
+      "source": "네이버·파이낸셜뉴스",
+      "link": "https://n.news.naver.com/mnews/article/014/0005625135",
+      "time": "12/28 07:31",
+      "ts": 1798410672.0
     },
     {
       "market": "KR",
@@ -2390,19 +2486,20 @@
     },
     {
       "market": "KR",
-      "title": "삼전닉스·단종레에 울고 웃은 코스피[격변 2026]",
-      "source": "네이버·데일리안",
-      "link": "https://n.news.naver.com/mnews/article/119/0003171016",
-      "time": "12/28 07:03",
-      "ts": 1798408991.0
-    },
-    {
-      "market": "KR",
       "title": "작년 매출 벌써 다 넘겼다…특수맞은 반도체 장비사 '이곳'",
       "source": "한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90c2Q3T0dlb2IweHdpbG0wekxlTU9XZlQ3OHMxbkY2NmMxNGNzVkl5cjZONm54UVNoRkZ0aE92eDlvVFlOWndKeW5vOS14U3dYVTNYR3p4TUR5dw?oc=5",
       "time": "12/28 07:00",
       "ts": 1798408802.0
+    },
+    {
+      "market": "US",
+      "title": "Charles Schwab, 주식 시장 투자자들에게 2027년에는 기대치가 낮아질 것이라고 경고",
+      "source": "BeInCrypto",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5",
+      "time": "12/28 07:00",
+      "ts": 1798408800.0,
+      "title_en": "Charles Schwab Warns Stock Market Investors to Expect Less in 2027"
     },
     {
       "market": "KR",
@@ -2414,11 +2511,11 @@
     },
     {
       "market": "KR",
-      "title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
-      "source": "네이버·연합뉴스",
-      "link": "https://n.news.naver.com/mnews/article/001/0016522293",
-      "time": "12/28 06:45",
-      "ts": 1798407900.0
+      "title": "[속보]트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LdldHNGN1d1p3OFF3RmZzZ3NSTm9TeVBVaWRFZlZ1VS1tbFU5NG4wZmJWNzdmV3lIZ1BieEI3RkRlQktiM2JFbXJUTzJHZmUtU09FVTI3b3dKX3ZuTklkTGo0TXZLWlU?oc=5",
+      "time": "12/28 06:43",
+      "ts": 1798407780.0
     },
     {
       "market": "KR",
@@ -2427,14 +2524,6 @@
       "link": "https://t.me/shmstory/9370",
       "time": "12/28 06:35",
       "ts": 1798407331.0
-    },
-    {
-      "market": "KR",
-      "title": "17만원대 주식이 26만원 간다고?…증권가 주목한 종목 [투자톡]",
-      "source": "네이버·한국경제",
-      "link": "https://n.news.naver.com/mnews/article/015/0005370257",
-      "time": "12/28 06:31",
-      "ts": 1798407078.0
     },
     {
       "market": "US",
@@ -2446,30 +2535,6 @@
     },
     {
       "market": "KR",
-      "title": "올해 마지막 3거래일…美 금리·반도체 규제에 쏠린 눈 [주간 증시 전망]",
-      "source": "네이버·서울경제",
-      "link": "https://n.news.naver.com/mnews/article/011/0004696973",
-      "time": "12/28 06:16",
-      "ts": 1798406170.0
-    },
-    {
-      "market": "KR",
-      "title": "1000만원 넣었으면 3.7억 됐다…트럼프가 끌어올린 ETF 뭐길래",
-      "source": "네이버·매일경제",
-      "link": "https://n.news.naver.com/mnews/article/009/0005783362",
-      "time": "12/28 06:14",
-      "ts": 1798406054.0
-    },
-    {
-      "market": "KR",
-      "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
-      "source": "네이버·매일경제",
-      "link": "https://n.news.naver.com/mnews/article/009/0005783360",
-      "time": "12/28 06:14",
-      "ts": 1798406049.0
-    },
-    {
-      "market": "KR",
       "title": "“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰",
       "source": "매일경제 마켓",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TQXIzaVZWTlMtS3dMZEduN3JBYzRJOVg2eTNDalp2aTY3dzF4Ylh2bEh0VHpHbjUyMmpDSHNjQmtMRlU5alpGNUx2RVlpcGxXUmc?oc=5",
@@ -2478,27 +2543,11 @@
     },
     {
       "market": "KR",
-      "title": "“금 사모으라던 부모님, 말수 줄었습니다”…연초대비 24% 녹았다",
-      "source": "네이버·매일경제",
-      "link": "https://n.news.naver.com/mnews/article/009/0005783358",
-      "time": "12/28 06:11",
-      "ts": 1798405869.0
-    },
-    {
-      "market": "KR",
       "title": "12월 27일 시황. 마지막 3거래일 변수는 금요일 미 증시는 휴장. 목요일은 상승 미중 무역 휴전 연장 안도감에 상승 11개 업종 모두 올라 전반적인 심리 개선…",
       "source": "텔레그램·시황맨",
       "link": "https://t.me/shmstory/9369",
       "time": "12/28 06:06",
       "ts": 1798405582.0
-    },
-    {
-      "market": "KR",
-      "title": "내년 경제, 반도체 훈풍에도 양극화…민생회복 과제",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55R1ROTWE4dGZremJUXzhVMzdCZnlUMHgyRmd3N05hMHZmVkthYk8tb1VwSDllamExZDhDdHZkTjdjQWotX2tFVW9MaTRTUndWRU1GQXkwQ2tCMV9XMmtjTjEtbzZSS00?oc=5",
-      "time": "12/28 05:45",
-      "ts": 1798404300.0
     },
     {
       "market": "US",
@@ -2516,14 +2565,6 @@
       "link": "https://www.saveticker.com/news",
       "time": "12/28 05:00",
       "ts": 1798401600.0
-    },
-    {
-      "market": "KR",
-      "title": "9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청",
-      "source": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45VDFEenJFUDZyZktsWTFvUEpneTBjWUFkVlhiSW1ZWXByVWhyVUF1LTNORERtZ0h5ZUJuTEpzRmcwZFd6bmJObGJuZkVwRmhMa1BwTjJxN2NFU1ZmSWpDQ2dLajBmNzNZaU9GS3ZSeUtZNG1uN0HSAWZBVV95cUxOOXVkOVlmUkxVTDVMU3hOVnRiRHEzakw5Zi1WM2M2cVZleHV3aTNiY3dLTnF0Xy1oZnNfand3ZC1yX2t4VzJWdHk4SkFMeE1hQWtDbEpaNHVWa25rQ0YzMlNvc3pGUUE?oc=5",
-      "time": "12/28 04:30",
-      "ts": 1798399800.0
     },
     {
       "market": "US",
@@ -2561,53 +2602,11 @@
     },
     {
       "market": "US",
-      "title": "미국 주식 시장: S&P 500, Nasdaq, Dow Jones는 2026년 마지막 월요일의 주요 요인에 의해 주도될 예정입니다.",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQnp4cXIwVml5dkJFa3JONi1kUTctcWwxVVZINlpGd3pvczBlaTg4VXVZX0t1TnUzTkNQR2hxcHRLUTNtMl9DYmhYc0Jjd2ZETVRsM0ltVmp0Y3hQSmlMbmRYdGhxZFN2Y0lBZ1FhTElfZ0h0QnBGWmRrdS03S2lUd1Rsd1RJbUROV0ttOGYxbXFKSzl5WERBSklNSlpNaXJnOHRMNDhIWk5kMXJmUDFpMkFVRlpKR2ZHdTJXeWYteGNaYnlGSV8xMlhsbWpsWk9LVXRIaWJ2RE9EYU9uTEl0NVFVOXpEbFk5WTVXRHVRQVR1OU02OHNsc01MWkxwdjdwUlBudlBBOEhjNDZ6WnE2ODRXaXYyQ1N6ZkhaSUF2ZXVMVWd5aHA5MEdrd212Yk9P0gG2AkFVX3lxTFBEVG8ySE1TREZyeENXZ3NuX0FWb05DYzR4Wmxrb1VoSUh6T3gzYU41M3BmNHQ3WEp2RmZFaTZDWWlZbW1zaHptMEtYbWVxbXJKRUtrRjVTNlhkZlRqQWVEX3pGTDFrNVZjU3dqeFZMMEJCM0pzVnVFOGp4RFNLZ2RFTEpxWDJnU2lYM3NfaU05d25qS2wyNXhvR0RIUmVJYlFQR0FwWVJUWEVwcWROX2wwb2EzLW1hdzdMdjBHeW5MSmxWWmRkd0JjSl9CWTE2Yy0yNmtkYXdGZGo2UmRIMEJmSk9JYUkySXo5TC1hUDBicktBSzVUZTQyUnMtSVBhNjdDaHYwS2dySW9UVVQ0bnU0NTVfNTJfV2NhNXlrT3ZDakJXWGQwV2RCenNXbVpKcEdSWmgxZWc?oc=5",
-      "time": "12/28 01:27",
-      "ts": 1798388863.0,
-      "title_en": "U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec"
-    },
-    {
-      "market": "US",
       "title": "중국, 대미 무역장벽 조사 마무리…결과 발표는 보류",
       "source": "세이브티커·SAVE PICK",
       "link": "https://www.saveticker.com/news",
       "time": "12/27 22:55",
       "ts": 1798379700.0
-    },
-    {
-      "market": "US",
-      "title": "월가, 2027년 미 증시 주도주로 ‘AI 하이퍼스케일러’ 주목",
-      "source": "세이브티커·SAVE PICK",
-      "link": "https://www.saveticker.com/news",
-      "time": "12/27 22:52",
-      "ts": 1798379520.0
-    },
-    {
-      "market": "US",
-      "title": "[2보] 이스라엘 중앙은행 총재 아미르 야론, 사임 발표",
-      "source": "세이브티커·로이터",
-      "link": "https://www.saveticker.com/news",
-      "time": "12/27 22:42",
-      "ts": 1798378920.0
-    },
-    {
-      "market": "US",
-      "title": "이번 주 미국 주식 시장: 월스트리트는 2주 연속 녹색 마감 - 산타 랠리가 한 주 더 연장될까?",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
-      "time": "12/27 22:40",
-      "ts": 1798378850.0,
-      "title_en": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?"
-    },
-    {
-      "market": "US",
-      "title": "사우디 주도 연합군: 예멘 후티 반군, 제다 발전소 변압기 공격",
-      "source": "세이브티커·속보",
-      "link": "https://www.saveticker.com/news",
-      "time": "12/27 22:33",
-      "ts": 1798378380.0
     }
   ],
   "cafe_digest": {
@@ -4241,5 +4240,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 07:33"
+  "updated": "12/28 08:04"
 }
