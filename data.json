@@ -2374,6 +2374,14 @@
     },
     {
       "market": "KR",
+      "title": "✅ '과잠' 이어 '교복' 행진, 다음 주도 대학 총회 줄이어",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/129974",
+      "time": "12/27 20:38",
+      "ts": 1798371498.0
+    },
+    {
+      "market": "KR",
       "title": "\"내 정보는 이미 공공재?\"…연세대부터 오리온까지 줄줄이 해킹",
       "source": "네이버·MBN",
       "link": "https://n.news.naver.com/mnews/article/057/0001984418",
@@ -2411,6 +2419,14 @@
       "link": "https://n.news.naver.com/mnews/article/277/0005861241",
       "time": "12/27 18:35",
       "ts": 1798364100.0
+    },
+    {
+      "market": "KR",
+      "title": "🔹 서학개미들의 12월 미국 주식 순매수 규모, 3개월 만에 최저 수준 전망 » 서학개미들의 12월 미국 주식 순매수 규모는 +17.3억달러. 현재의 일평균 순매…",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/129973",
+      "time": "12/27 18:22",
+      "ts": 1798363358.0
     },
     {
       "market": "KR",
@@ -2493,6 +2509,14 @@
       "ts": 1798327810.0
     },
     {
+      "market": "KR",
+      "title": "증시 전망대. 이번주 증시 전망, 시장 위협하는 변수와 반전 호재. 마지막 이틀이 내년 승부처인 이유. 현재 종목 장세 주도하는 5대장 공개. 연말 큰 손들이 집…",
+      "source": "텔레그램·시황맨",
+      "link": "https://t.me/shmstory/9368",
+      "time": "12/27 06:40",
+      "ts": 1798321217.0
+    },
+    {
       "market": "US",
       "title": "12월 26일 오늘 주식시장이 개장하나요? 아니요, 월요일에 다시 열립니다. 새해 영업 시간 설명",
       "source": "Nacionale",
@@ -2500,6 +2524,22 @@
       "time": "12/27 01:25",
       "ts": 1798302349.0,
       "title_en": "Is the stock market open today, December 26? No, it reopens Monday; New Year's hours explained"
+    },
+    {
+      "market": "KR",
+      "title": "12월 24일 차트바닥에서 평소대비 거래랑 20,131% 터진 동일제강 기업분석 리포트 왜 터졌는지 나오는건 아니고..",
+      "source": "텔레그램·여의도스토리",
+      "link": "https://t.me/YeouidoStory2/121601",
+      "time": "12/26 20:54",
+      "ts": 1798286044.0
+    },
+    {
+      "market": "KR",
+      "title": "플레어유 공연 장충체육관...외국인도 있음. Fnc엔터 ..될려나",
+      "source": "텔레그램·여의도스토리",
+      "link": "https://t.me/YeouidoStory2/121600",
+      "time": "12/26 18:44",
+      "ts": 1798278256.0
     },
     {
       "market": "US",
@@ -2511,22 +2551,12 @@
       "title_en": "Investor Focus: What’s Next For the US Fed, Gold, and Europe’s AI Stocks In 2027"
     },
     {
-      "market": "US",
-      "title": "2026년 12월 24일 목요일 미국 주요 주가 지수의 흐름",
-      "source": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDE0elpWc0JlTjJaYnV4T1lMZGlVTUhMMWFHLWd1b2lFcWVES1U1Rk53dl9aZXUybWtOU0ZNa3Z1RWNXMmRJUlBtaThlMWVJbFNjZTMwRFZIM0VYV25GNWY3QnVMeWFMTk9Xd0p2QUFKczhVS2ZIRjgxSkRNTmdkTVItanFLNm5yRUdxZ1RjUmZaUVE?oc=5",
-      "time": "12/25 03:26",
-      "ts": 1798136760.0,
-      "title_en": "How major US stock indexes fared Thursday 12/24/2026"
-    },
-    {
-      "market": "US",
-      "title": "12월 24일 정오: 미중 무역 휴전 연장에 대한 시장 반등",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTJWOUt0cWhYbXVxaDhod1pUZ2ViczdEQTh1d19uaDNNeGNyckc2NnVmaUtwRFp5bHFtSUVTdlItVHI2OFRnM2xsZXR0eFVYOEFKRGdWSXN0Z2huV0hqOV9ZMHBGT194MnY4NEVTRThTODdGUXE1c0JVUUw3bzFuNHlPTWg4dkozdnN3MDlYVHF0bFRhMGxTTERmVFdzZGZieVk5YnB3?oc=5",
-      "time": "12/25 02:40",
-      "ts": 1798134000.0,
-      "title_en": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension"
+      "market": "KR",
+      "title": "📰 인기뉴스 TOP 10 (2026.12.26) ━━━━━━━━━━━━━━━━━━ 1️⃣ D램 이어 HBM도 역전…내년 메모리 시장 '삼성 천하' [서울경제 10…",
+      "source": "텔레그램·번개맞은뉴스",
+      "link": "https://t.me/stock_messenger/35777",
+      "time": "12/26 17:02",
+      "ts": 1798272148.0
     }
   ],
   "charts": {
@@ -3514,5 +3544,5 @@
       "filename": "morning-briefing-2026-12-24.mp3"
     }
   ],
-  "updated": "12/27 22:40"
+  "updated": "12/27 22:42"
 }

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """한·미 주식 테마별 시세판 및 주요 뉴스 data.json 생성 스크립트."""
 import concurrent.futures
+import html as html_lib
 import json
 import os
 import re
@@ -214,6 +215,59 @@ def fetch_news():
             })
     except Exception:
         pass
+    try:
+        tg_channels = [
+            ("주식 급등일보", "FastStockNews"),
+            ("여의도스토리", "YeouidoStory2"),
+            ("시황맨", "shmstory"),
+            ("특징주 레이더", "characteristicstock"),
+            ("번개맞은뉴스", "stock_messenger"),
+        ]
+        def _fetch_tg(ch):
+            cname, slug = ch
+            res_list = []
+            try:
+                turl = f"https://t.me/s/{slug}"
+                treq = urllib.request.Request(turl, headers={"User-Agent": "Mozilla/5.0"})
+                body = urllib.request.urlopen(treq, timeout=4).read().decode("utf-8", errors="ignore")
+                blocks = body.split('class="tgme_widget_message_wrap')
+                for blk in blocks[-6:]:
+                    m_post = re.search(r'data-post="([^"]+)"', blk)
+                    m_dt = re.search(r'datetime="([^"]+)"', blk)
+                    m_txt = re.search(r'class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', blk, re.S)
+                    if not m_txt:
+                        continue
+                    raw = re.sub(r'<br\s*/?>', ' ', m_txt.group(1))
+                    txt = html_lib.unescape(re.sub(r'<[^>]+>', ' ', raw))
+                    txt = re.sub(r'https?://\S+', '', txt)
+                    txt = re.sub(r'\s+', ' ', txt).strip()
+                    if len(txt) < 12 or any(k in txt for k in ("아카데미", "마스터클래스", "아직도 안쓰고", "스폰서", "광고")):
+                        continue
+                    title_short = txt[:90] + ("…" if len(txt) > 90 else "")
+                    ts, time_str = 0.0, ""
+                    if m_dt:
+                        try:
+                            dt_obj = datetime.fromisoformat(m_dt.group(1).replace("Z", "+00:00")).astimezone(KST)
+                            ts, time_str = dt_obj.timestamp(), dt_obj.strftime("%m/%d %H:%M")
+                        except Exception:
+                            pass
+                    post_link = f"https://t.me/{m_post.group(1)}" if m_post else turl
+                    res_list.append({
+                        "market": "KR",
+                        "title": title_short,
+                        "source": f"텔레그램·{cname}",
+                        "link": post_link,
+                        "time": time_str,
+                        "ts": ts,
+                    })
+            except Exception:
+                pass
+            return res_list[-2:]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
+            for ch_items in ex.map(_fetch_tg, tg_channels):
+                out.extend(ch_items)
+    except Exception:
+        pass
     us_items = [x for x in out if x["market"] == "US"]
     if us_items:
         def _tr(text):
@@ -231,7 +285,7 @@ def fetch_news():
             item["title_en"] = item["title"]
             item["title"] = ko
     out.sort(key=lambda x: x["ts"], reverse=True)
-    return out[:20]
+    return out[:24]
 
 
 def fetch_krx_futures():
