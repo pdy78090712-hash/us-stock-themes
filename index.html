@@ -743,23 +743,32 @@ function render() {
     renderChart();
     document.getElementById("chips").innerHTML = "";
     const items = (state.cafe_digest && Array.isArray(state.cafe_digest.items)) ? state.cafe_digest.items : [];
-    const filtered = items.filter(it => !q || (it.title || "").toLowerCase().includes(q) || (it.summary || "").toLowerCase().includes(q) || (it.author || "").toLowerCase().includes(q));
+    const filtered = items.filter(it => !q || (it.title || "").toLowerCase().includes(q) || (it.summary || "").toLowerCase().includes(q) || (it.author || "").toLowerCase().includes(q) || ((it.body || []).join("\n")).toLowerCase().includes(q));
     themesEl.innerHTML = `
-      <div class="theme-card" style="padding:12px 14px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;">
+      <div class="theme-card" style="padding:14px 16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px;">
           <div>
-            <div style="font-size:17px;font-weight:900;">☕ 나는주식트레이더다</div>
-            <div class="sub">지니어스G 모닝브리핑 · 디선/레드니케 특징주 (${(state.cafe_digest && state.cafe_digest.updated) || ""})</div>
+            <div style="font-size:18px;font-weight:900;">☕ 나는주식트레이더다</div>
+            <div class="sub">카페 이동 없이 본문 전체 바로 보기 (${(state.cafe_digest && state.cafe_digest.updated) || ""})</div>
           </div>
           <a href="https://cafe.naver.com/stocktraining" target="_blank" rel="noopener" class="btn-refresh" style="text-decoration:none;">카페 열기</a>
         </div>
-        <div style="display:grid;gap:8px;">
-          ${filtered.length ? filtered.map(it => `
-            <a class="news-card" href="${it.url}" target="_blank" rel="noopener" style="margin:0;padding:10px 12px;">
-              <div class="news-meta"><span class="mkt-tag">${it.author}</span><span>· ${it.date}</span></div>
-              <div class="news-title" style="font-size:15px;margin-top:4px;">${it.title}</div>
-              <div class="sub" style="margin-top:4px;line-height:1.45;">${it.summary}</div>
-            </a>`).join("") : `<div class="empty">표시할 글이 없어요.</div>`}
+        <div style="display:grid;gap:10px;">
+          ${filtered.length ? filtered.map(it => {
+            const bodyLines = Array.isArray(it.body) && it.body.length ? it.body : [it.summary || ""];
+            return `
+            <details open class="news-card" style="margin:0;padding:12px 14px;display:block;cursor:default;">
+              <summary style="list-style:none;cursor:pointer;">
+                <div class="news-meta" style="justify-content:space-between;width:100%;">
+                  <div style="display:flex;align-items:center;gap:6px;"><span class="mkt-tag">${it.author}</span><span>· ${it.date}</span></div>
+                  <a href="${it.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:700;">원문 ↗</a>
+                </div>
+                <div class="news-title" style="font-size:16px;margin-top:6px;">${it.title}</div>
+                <div class="sub" style="margin-top:4px;line-height:1.45;">${it.summary}</div>
+              </summary>
+              <div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border);font-size:14.5px;line-height:1.68;color:var(--text);white-space:pre-line;">${bodyLines.join("\n")}</div>
+            </details>`;
+          }).join("") : `<div class="empty">표시할 글이 없어요.</div>`}
         </div>
       </div>`;
     return;
