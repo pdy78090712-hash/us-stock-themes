@@ -2447,14 +2447,6 @@
     },
     {
       "market": "KR",
-      "title": "하다하다 코인까지 SK하이닉스 주가 괴롭혀…무기한 선물, 현물의 80% 육박 [투자360]",
-      "source": "나주다·헤럴드경제",
-      "link": "https://n.news.naver.com/mnews/article/016/0002742012",
-      "time": "20:41",
-      "ts": 1798371660.0
-    },
-    {
-      "market": "KR",
       "title": "✅ '과잠' 이어 '교복' 행진, 다음 주도 대학 총회 줄이어",
       "source": "텔레그램·주식 급등일보",
       "link": "https://t.me/FastStockNews/129974",
@@ -2471,27 +2463,11 @@
     },
     {
       "market": "KR",
-      "title": "\"내 정보는 이미 공공재?\"…연세대부터 오리온까지 줄줄이 해킹",
-      "source": "나주다·MBN",
-      "link": "https://n.news.naver.com/mnews/article/057/0001984418",
-      "time": "20:13",
-      "ts": 1798369980.0
-    },
-    {
-      "market": "KR",
       "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
       "source": "네이버·이데일리",
       "link": "https://n.news.naver.com/mnews/article/018/0006431325",
       "time": "12/27 19:36",
       "ts": 1798367779.0
-    },
-    {
-      "market": "KR",
-      "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
-      "source": "나주다·이데일리",
-      "link": "https://n.news.naver.com/mnews/article/018/0006431325",
-      "time": "19:36",
-      "ts": 1798367760.0
     },
     {
       "market": "KR",
@@ -2511,26 +2487,10 @@
     },
     {
       "market": "KR",
-      "title": "\"중국 쫓겨난 미국 시장, 싹쓸이?\" K배터리, 내년이 진짜 분기점 [주末머니]",
-      "source": "나주다·아시아경제",
-      "link": "https://n.news.naver.com/mnews/article/277/0005861242",
-      "time": "18:43",
-      "ts": 1798364580.0
-    },
-    {
-      "market": "KR",
       "title": "삼성·SK 메모리 덜 산다는 中테크…왜?[주末머니]",
       "source": "네이버·아시아경제",
       "link": "https://n.news.naver.com/mnews/article/277/0005861241",
       "time": "12/27 18:35",
-      "ts": 1798364100.0
-    },
-    {
-      "market": "KR",
-      "title": "삼성·SK 메모리 덜 산다는 中테크…왜?[주末머니]",
-      "source": "나주다·아시아경제",
-      "link": "https://n.news.naver.com/mnews/article/277/0005861241",
-      "time": "18:35",
       "ts": 1798364100.0
     },
     {
@@ -2540,14 +2500,6 @@
       "link": "https://t.me/FastStockNews/129973",
       "time": "12/27 18:22",
       "ts": 1798363358.0
-    },
-    {
-      "market": "KR",
-      "title": "“반도체주, 하락 전환 우려…지금 보유해야 하는 것은”",
-      "source": "나주다·문화일보",
-      "link": "https://n.news.naver.com/mnews/article/021/0002842771",
-      "time": "18:18",
-      "ts": 1798363080.0
     },
     {
       "market": "KR",
@@ -2604,6 +2556,54 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtSnpOcDJweTJOR3FzdFBmdktwY2lBdUh5RGtpaUFiYVJWV0FtTTR4TlVKWFVZOXpUb09Yclo3bW84TW5kY3BvMVFPeWIxVDQ1aGliV1lOclptOUnSAWBBVV95cUxQRHh1ZDhQVjFDV2dlcVVlRFp3aFQ5OTJ3eGIwNGtCeUFsTXNzc1g4c3h6MkZZTFI5bjVsUWhtNGJlSmVCejQyRl9EeEtTQTVncEJzWGwxT2xhUUJIc1lpcDU?oc=5",
       "time": "12/27 14:33",
       "ts": 1798349623.0
+    },
+    {
+      "market": "KR",
+      "title": "SK하이닉스에 엔비디아까지…반도체 허브된 멕시코",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83cGwyeDFxaTBqenFMeGFWUjQ2RlpuVUZQWlRCRGhUcmdPMjRCLWJVNjJzY2ZqWncxaXdmdDlXWTctMm9qSkxrTk5CcUctYnNkRmlCN3c4OFV0UQ?oc=5",
+      "time": "12/27 14:00",
+      "ts": 1798347602.0
+    },
+    {
+      "market": "KR",
+      "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
+      "source": "디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xdmxWR2ZyNmJqUDRZSXZCMGV2N2lBekRsZlROUGk0Vk1meGo5Z2pSV1dFcHh5c1hJU3Q3NUUtN2xqX2lnNExtZ3JXaDQ0U0dnRk52VFhxa1BENVZIRzhiZ3NVOHJEZw?oc=5",
+      "time": "12/27 12:44",
+      "ts": 1798343060.0
+    },
+    {
+      "market": "KR",
+      "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시",
+      "source": "SK hynix",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mcDhVd2ZEcGhKeGxjZVo1SlhNSEtjMkFIWUVscVRBS0JQd2VkYzlaV1E5RWN2RjZuOWdwcGM5TlV6cl9HTjhWcDFOUFBSREhVWkhKcTBsU1VtODJtMVE?oc=5",
+      "time": "12/27 08:30",
+      "ts": 1798327810.0
+    },
+    {
+      "market": "KR",
+      "title": "SK하이닉스, AI·반도체 펀드에 13조 4,000억 원 출자 결정",
+      "source": "세이브티커·주요뉴스",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 07:40",
+      "ts": 1798324800.0
+    },
+    {
+      "market": "KR",
+      "title": "증시 전망대. 이번주 증시 전망, 시장 위협하는 변수와 반전 호재. 마지막 이틀이 내년 승부처인 이유. 현재 종목 장세 주도하는 5대장 공개. 연말 큰 손들이 집…",
+      "source": "텔레그램·시황맨",
+      "link": "https://t.me/shmstory/9368",
+      "time": "12/27 06:40",
+      "ts": 1798321217.0
+    },
+    {
+      "market": "KR",
+      "title": "트럼프, 반도체 수출 규제 강화 법안 서명 예고",
+      "source": "세이브티커·주요뉴스",
+      "link": "https://www.saveticker.com/news",
+      "time": "12/27 02:41",
+      "ts": 1798306860.0
     }
   ],
   "charts": {
@@ -4142,5 +4142,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/27 23:24"
+  "updated": "12/27 23:28"
 }

@@ -291,35 +291,6 @@ def fetch_news():
                 out.extend(json.load(sf))
     except Exception:
         pass
-    try:
-        req = urllib.request.Request("https://najudastocknote.com/api/news", headers={"User-Agent": "Mozilla/5.0", "Referer": "https://najudastocknote.com/"})
-        with urllib.request.urlopen(req, timeout=5) as r:
-            nd = json.loads(r.read().decode("utf-8"))
-        kst_today = datetime.now(timezone(timedelta(hours=9))).date()
-        for item in (nd.get("n") or [])[:6]:
-            t_str = (item.get("t") or "").strip()
-            d_str = (item.get("d") or "").strip()
-            ts = 0.0
-            if ":" in d_str:
-                try:
-                    hh, mm = map(int, d_str.split(":"))
-                    dt = datetime(kst_today.year, kst_today.month, kst_today.day, hh, mm, tzinfo=timezone(timedelta(hours=9)))
-                    if dt > datetime.now(timezone(timedelta(hours=9))) + timedelta(minutes=10):
-                        dt = dt - timedelta(days=1)
-                    ts = dt.timestamp()
-                except Exception:
-                    pass
-            if t_str:
-                out.append({
-                    "market": "KR",
-                    "title": t_str,
-                    "source": f"나주다·{item.get('s') or '증시노트'}",
-                    "link": item.get("u") or "https://najudastocknote.com/",
-                    "time": d_str,
-                    "ts": ts,
-                })
-    except Exception:
-        pass
     out.sort(key=lambda x: x["ts"], reverse=True)
     return out[:30]
 
