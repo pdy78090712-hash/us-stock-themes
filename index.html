@@ -729,7 +729,24 @@ function render() {
         </div>
         <div class="news-title">${n.title}</div>
       </a>`;
-    themesEl.innerHTML = newsList.length ? newsList.map(cardHtml).join("") : `<div class="empty">표시할 뉴스가 없어요.</div>`;
+    let cafeHtml = "";
+    if (curNews === "KR" && !q && state.cafe_digest && Array.isArray(state.cafe_digest.items) && state.cafe_digest.items.length) {
+      cafeHtml = `<div class="theme-card" style="padding:10px 12px;margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <div style="font-size:15px;font-weight:800;">☕ 나는주식트레이더다 · 모닝브리핑 & 특징주</div>
+          <span class="sub">${state.cafe_digest.updated || ""}</span>
+        </div>
+        <div style="display:grid;gap:6px;">
+          ${state.cafe_digest.items.map(it => `
+            <a class="news-card" href="${it.url}" target="_blank" rel="noopener" style="margin:0;padding:8px 10px;">
+              <div class="news-meta"><span class="mkt-tag">${it.author}</span><span>· ${it.date}</span></div>
+              <div class="news-title" style="font-size:14.5px;margin-top:2px;">${it.title}</div>
+              <div class="sub" style="margin-top:3px;line-height:1.35;">${it.summary}</div>
+            </a>`).join("")}
+        </div>
+      </div>`;
+    }
+    themesEl.innerHTML = cafeHtml + (newsList.length ? newsList.map(cardHtml).join("") : `<div class="empty">표시할 뉴스가 없어요.</div>`);
     return;
   }
 

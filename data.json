@@ -2559,19 +2559,19 @@
     },
     {
       "market": "KR",
-      "title": "SK하이닉스에 엔비디아까지…반도체 허브된 멕시코",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83cGwyeDFxaTBqenFMeGFWUjQ2RlpuVUZQWlRCRGhUcmdPMjRCLWJVNjJzY2ZqWncxaXdmdDlXWTctMm9qSkxrTk5CcUctYnNkRmlCN3c4OFV0UQ?oc=5",
-      "time": "12/27 14:00",
-      "ts": 1798347602.0
-    },
-    {
-      "market": "KR",
       "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초",
       "source": "JTBC",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5",
       "time": "12/27 11:58",
       "ts": 1798340280.0
+    },
+    {
+      "market": "KR",
+      "title": "“삼전닉스? 안 가요”…연·고대 반도체학과 60% 수시 등록 포기 [이런뉴스]",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd01QRlJNaEhUb2VHc0FPSElDSmxuX3pYejBKQUlvRHN1cE1jWDk4OGJ2dmpXbG9WWU1BSGlGNEVHUDMwWmZrTFhTSXhVdVRTWndMSDA0MlR4UHc?oc=5",
+      "time": "12/27 11:53",
+      "ts": 1798339980.0
     },
     {
       "market": "KR",
@@ -2606,6 +2606,35 @@
       "ts": 1798306860.0
     }
   ],
+  "cafe_digest": {
+    "updated": "2026-12-24",
+    "items": [
+      {
+        "key": "genius_g",
+        "author": "지니어스G · 모닝브리핑",
+        "title": "20261224(목) 오늘의 모닝브리핑&특징주",
+        "date": "2026.12.24.",
+        "url": "https://cafe.naver.com/f-e/cafes/29798500/menus/277?viewType=L",
+        "summary": "장전 모닝브리핑 및 당일 특징주 요약 (평일 06:30 자동 갱신)"
+      },
+      {
+        "key": "diseon",
+        "author": "디선 · 당일특징주",
+        "title": "12.24 특징주",
+        "date": "2026.12.24.",
+        "url": "https://cafe.naver.com/stocktraining/1236307",
+        "summary": "삼천당제약(400억 조달)·제논(상장 첫날 급등)·스페이스X/엔비디아·비에이치(휴머노이드)·진흥기업(매각)·오가노이드사이언스·LG이노텍·일신방직(호남 반도체 클러스터)"
+      },
+      {
+        "key": "rednike",
+        "author": "레드니케 · 오전특징주",
+        "title": "26.12.24 당일 특징주 | 특징 테마",
+        "date": "2026.12.24.",
+        "url": "https://cafe.naver.com/stocktraining",
+        "summary": "당일 오전 특징주 및 특징 테마 정리 (평일 18:30 자동 갱신)"
+      }
+    ]
+  },
   "charts": {
     "NQ=F": [
       {
@@ -4142,5 +4171,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/27 23:33"
+  "updated": "12/27 23:35"
 }

@@ -469,6 +469,14 @@ def main():
     quotes.update(fetch_krx_futures())
 
     sentiment, najuda_cal = fetch_najuda()
+    cafe_digest = {}
+    try:
+        cd_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "najuda-cafe-digest.json")
+        if os.path.exists(cd_path):
+            with open(cd_path, "r", encoding="utf-8") as f:
+                cafe_digest = json.load(f)
+    except Exception:
+        pass
     payload = {
         "indices": [{**i, **quotes.get(i["symbol"], {})} for i in INDICES],
         "themes": sorted([
@@ -480,6 +488,7 @@ def main():
             for t in THEMES
         ], key=lambda x: 0 if x["market"] == "KR" else 1),
         "news": fetch_news(),
+        "cafe_digest": cafe_digest,
         "charts": fetch_charts(),
         "briefings": load_briefings(),
         "sentiment": sentiment,
