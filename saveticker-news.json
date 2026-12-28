@@ -1,5 +1,29 @@
 [
   {
+    "title": "중국 외교부 “미 반도체 수출 규제 법안, 양국 관계에 타격 줄 것”",
+    "time": "12/28 16:20",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "ts": 1798442525,
+    "link": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "트럼프, 쿠바 정밀 타격 발표…아바나항 군사시설·해군 조선소 파괴",
+    "time": "12/28 16:08",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "ts": 1798441805,
+    "link": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "금일 백악관 일정",
+    "time": "12/28 16:04",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "ts": 1798441565,
+    "link": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
     "title": "대중 반도체 규제 우려에 아시아 증시·미 주가 선물 하락…",
     "time": "12/28 15:33",
     "market": "US",
@@ -94,29 +118,5 @@
     "link": "https://www.saveticker.com/news",
     "time": "12/28 05:00",
     "ts": 1798401600.0
-  },
-  {
-    "market": "US",
-    "title": "미 반도체 규제에 딥시크 등 중국 AI 기업들 화웨이 칩 도입 확대",
-    "source": "세이브티커·SAVE PICK",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/28 02:30",
-    "ts": 1798392600.0
-  },
-  {
-    "market": "US",
-    "title": "마이크로소프트 CEO, \"AI 에이전트 통제와 국제 협력 촉구\"",
-    "source": "세이브티커·SAVE PICK",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/28 01:30",
-    "ts": 1798389000.0
-  },
-  {
-    "market": "US",
-    "title": "중국, 대미 무역장벽 조사 마무리…결과 발표는 보류",
-    "source": "세이브티커·SAVE PICK",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/27 22:55",
-    "ts": 1798379700.0
   }
 ]
