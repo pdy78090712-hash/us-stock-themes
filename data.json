@@ -24,9 +24,9 @@
       "symbol": "KOSPI_NIGHT",
       "name": "🌙 코스피200 야간선물",
       "market": "KR",
-      "price": 776.75,
-      "chg_1d": -0.25,
-      "chg_5d": -0.25,
+      "price": 775.85,
+      "chg_1d": -0.37,
+      "chg_5d": -0.37,
       "dd_52w": null
     },
     {
@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1340.61,
-      "chg_1d": 0.33,
-      "chg_5d": 0.68,
+      "price": 1340.28,
+      "chg_1d": 0.3,
+      "chg_5d": 0.66,
       "high_52w": 1587.7,
       "dd_52w": -15.6
     },
@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7456.0,
-      "chg_1d": -0.51,
-      "chg_5d": 0.98,
+      "price": 7456.75,
+      "chg_1d": -0.5,
+      "chg_5d": 0.99,
       "high_52w": 7897.5,
       "dd_52w": -5.6
     },
@@ -92,9 +92,9 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27974.75,
-      "chg_1d": -1.05,
-      "chg_5d": 0.58,
+      "price": 27978.25,
+      "chg_1d": -1.04,
+      "chg_5d": 0.59,
       "high_52w": 31616.5,
       "dd_52w": -11.5
     },
@@ -102,8 +102,8 @@
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50755.0,
-      "chg_1d": -0.25,
+      "price": 50756.0,
+      "chg_1d": -0.24,
       "chg_5d": 1.16,
       "high_52w": 54884.0,
       "dd_52w": -7.5
@@ -2366,11 +2366,35 @@
   "news": [
     {
       "market": "KR",
+      "title": "✅ 엔비디아·아마존도 찾는다…AI 추론비용 깎는 노타",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/130020",
+      "time": "12/28 18:29",
+      "ts": 1798450168.0
+    },
+    {
+      "title": "이란 “제재 문제 다루지 않으면 미국과의 직접 협상 무의미”",
+      "time": "12/28 18:20",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798449660,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
       "title": "✅ (단독)'100만원' 미프진 비용 낮아질까…정부, 검사·진찰비 건보 적용 검토",
       "source": "텔레그램·주식 급등일보",
       "link": "https://t.me/FastStockNews/130019",
       "time": "12/28 18:18",
       "ts": 1798449531.0
+    },
+    {
+      "title": "암호화폐 주요 소식 [12/25 00시~12/28 18시]",
+      "time": "12/28 18:16",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798449420,
+      "link": "https://www.saveticker.com/news?label_group=2"
     },
     {
       "market": "KR",
@@ -2387,6 +2411,14 @@
       "link": "https://n.news.naver.com/mnews/article/014/0005625589",
       "time": "12/28 18:07",
       "ts": 1798448833.0
+    },
+    {
+      "title": "트럼프, 공습 직후 쿠바와 협상 가능성 시사",
+      "time": "12/28 18:06",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798448820,
+      "link": "https://www.saveticker.com/news?label_group=2"
     },
     {
       "market": "KR",
@@ -2493,6 +2525,14 @@
       "link": "https://www.saveticker.com/news?label_group=2"
     },
     {
+      "market": "KR",
+      "title": "싱가포르, '엔비디아 반도체 밀수 의혹' 관련 메가스피드 최초 기소",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13bFE5S18tbEpGajJ0Q0MySFhQYXhlLV84YlJNNTNQVloyY0ZsTUMxY1JSY0lKUWNfaUFhUC1hVDhnM3dGSW5XQnRYVlZFYkhfemVJNkxrbS1zeFhuUFHSAWNBVV95cUxOX1dPQ1lqN0FEM2ZERkNLVmt4V0hSOGVKV3V1U0NSQkpFU2dYenBLcFYybFlMRFZqZGJURVBkTU15cnFsNXBTZHNlX2VpWEdkeGx4b3lTLUZpeGJJaTdNQXllN0E?oc=5",
+      "time": "12/28 17:33",
+      "ts": 1798446784.0
+    },
+    {
       "title": "(카더라) 미국, 쿠바 당국과 접촉 중",
       "time": "12/28 17:29",
       "market": "US",
@@ -2509,6 +2549,23 @@
       "link": "https://www.saveticker.com/news?label_group=2"
     },
     {
+      "market": "US",
+      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+      "time": "12/28 17:23",
+      "ts": 1798446223.0,
+      "title_en": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap"
+    },
+    {
+      "market": "KR",
+      "title": "코스피 2% 급락 마감…’美 반도체 규제’ 타격",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HZEN6eHoya3VQT0paRVJjdUw3VjQ2ZUtOdVpwRnREZ1g4OVhKQUpFOWxkakQyb2pxendVZjA0OXlFV2FMVnpkU0MzRDRtWVRVTUtaZENtTnphRTZLMVd6NnktVzF2NzQ?oc=5",
+      "time": "12/28 16:51",
+      "ts": 1798444260.0
+    },
+    {
       "title": "미 국방장관 “F-35 전투기로 쿠바 해군 조선소 정밀 타격”",
       "time": "12/28 16:42",
       "market": "US",
@@ -2518,11 +2575,20 @@
     },
     {
       "market": "KR",
-      "title": "✅ 한국 시장용 엔비디아 그래픽카드, 美 제재 뚫고 中으로…선전 전자상가서 유통 포착 👉 3년도 더 된 이야기. 이제 와서 새삼스럽게 😅",
-      "source": "텔레그램·주식 급등일보",
-      "link": "https://t.me/FastStockNews/130018",
-      "time": "12/28 16:33",
-      "ts": 1798443218.0
+      "title": "코스피, 2.05% 내려 5,139로 마감…원·달러 환율 1.7원 올라 1,335.8원",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LcGpDWE82aV84ZjA2bWtYR1pLejIyQ05DNDVKa3lVeHlKS080LUJrOE00LWdLVmRJOTBJSmJackZ6RDR5TWJQa2UwNVpLMkRiazF2YmNQOVZMR0hhMlRLT0lPWDVMQQ?oc=5",
+      "time": "12/28 16:40",
+      "ts": 1798443600.0
+    },
+    {
+      "market": "US",
+      "title": "U.S. stock futures fall as Trump lets China AI chip bill become law",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFo4T2UwYjF4RDgzTVNiZlNsTzR6Wm1QTUJqNnhHTFJubWFTUFhmYjE1TkpHOXppcGE3VzJvWG5VLTA2ZVNRNVBXdk9URHoteVRQcUIwMnpUMkI1OERGb0dfVzlDR3laSTFvbS04UzNQVnhPUHo4Q0RpOUFHbGppdDlVNnJnaHN1dzFlUG5Cci1jUF9EMVRYcTZ4Ql9WT3BiTjJwYmxwQnhFUGNCT1JTcy1laVJzMkVIcEhnQVF3?oc=5",
+      "time": "12/28 16:27",
+      "ts": 1798442846.0,
+      "title_en": "U.S. stock futures fall as Trump lets China AI chip bill become law"
     },
     {
       "market": "KR",
@@ -2539,70 +2605,6 @@
       "link": "https://t.me/YeouidoStory2/121712",
       "time": "12/28 16:25",
       "ts": 1798442747.0
-    },
-    {
-      "title": "중국 외교부 “미 반도체 수출 규제 법안, 양국 관계에 타격 줄 것”",
-      "time": "12/28 16:20",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798442525,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "트럼프, 쿠바 정밀 타격 발표…아바나항 군사시설·해군 조선소 파괴",
-      "time": "12/28 16:08",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798441805,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "금일 백악관 일정",
-      "time": "12/28 16:04",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798441565,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "market": "KR",
-      "title": "🇺🇸 월가캡틴과 함께하는 미국주식 무료 LIVE ✔️ 미국주식 시황 브리핑 ✔️ 주도 섹터 및 수급 분석 ✔️ 미국주식 투자 기초 ✔️ 미국주식 실전 매매 기법 …",
-      "source": "텔레그램·특징주 레이더",
-      "link": "https://t.me/characteristicstock/88679",
-      "time": "12/28 16:04",
-      "ts": 1798441484.0
-    },
-    {
-      "market": "KR",
-      "title": "📊 장마감 브리핑 | 2026년 12월 28일 (월) ━━━━━━━━━━━━━━━ 📈 증시 마감 코멘트 - 코스피 5,139.09 (-107.34pt, -2.05…",
-      "source": "텔레그램·번개맞은뉴스",
-      "link": "https://t.me/stock_messenger/35783",
-      "time": "12/28 16:02",
-      "ts": 1798441373.0
-    },
-    {
-      "title": "대중 반도체 규제 우려에 아시아 증시·미 주가 선물 하락…",
-      "time": "12/28 15:33",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798439650,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "일본은행, 12월 회의서 엔저발 물가 우려 제기…금리 인상 배경 작용",
-      "time": "12/28 15:19",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798438870,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "market": "KR",
-      "title": "[특징주] 범양건영, 정리매매 첫날 95% 폭락",
-      "source": "텔레그램·특징주 레이더",
-      "link": "https://t.me/characteristicstock/88678",
-      "time": "12/28 15:18",
-      "ts": 1798438719.0
     }
   ],
   "cafe_digest": {
@@ -6441,14 +6443,14 @@
         "o": 27998.5,
         "h": 28004.5,
         "l": 27952.0,
-        "c": 27968.5
+        "c": 27978.25
       },
       {
-        "t": "12/28 18:17",
-        "o": 27969.75,
-        "h": 27969.75,
-        "l": 27969.75,
-        "c": 27969.75
+        "t": "12/28 18:23",
+        "o": 27978.25,
+        "h": 27978.25,
+        "l": 27978.25,
+        "c": 27978.25
       }
     ],
     "ES=F": [
@@ -6695,14 +6697,14 @@
         "o": 7458.5,
         "h": 7459.5,
         "l": 7452.5,
-        "c": 7455.5
+        "c": 7456.75
       },
       {
-        "t": "12/28 18:17",
-        "o": 7455.25,
-        "h": 7455.25,
-        "l": 7455.25,
-        "c": 7455.25
+        "t": "12/28 18:23",
+        "o": 7456.75,
+        "h": 7456.75,
+        "l": 7456.75,
+        "c": 7456.75
       }
     ],
     "^KS11": [
@@ -7739,5 +7741,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 18:27"
+  "updated": "12/28 18:34"
 }
