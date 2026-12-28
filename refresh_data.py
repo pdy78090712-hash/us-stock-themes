@@ -298,6 +298,7 @@ def fetch_news():
                 out.extend(prev_news)
     except Exception:
         pass
+    cutoff_ts = time.time() - 7 * 86400
     seen_titles = set()
     deduped = []
     out.sort(key=lambda x: x.get("ts", 0), reverse=True)
@@ -305,13 +306,11 @@ def fetch_news():
         t = (item.get("title") or "").strip()
         if not t or t in seen_titles:
             continue
+        if (item.get("ts") or 0) < cutoff_ts:
+            continue
         seen_titles.add(t)
         deduped.append(item)
-    kr_list = [x for x in deduped if x.get("market") == "KR"][:100]
-    us_list = [x for x in deduped if x.get("market") == "US"][:100]
-    merged = kr_list + us_list
-    merged.sort(key=lambda x: x.get("ts", 0), reverse=True)
-    return merged
+    return deduped[:2000]
 
 
 def fetch_krx_futures():
