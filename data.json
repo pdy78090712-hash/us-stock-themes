@@ -24,9 +24,9 @@
       "symbol": "KOSPI_NIGHT",
       "name": "🌙 코스피200 야간선물",
       "market": "KR",
-      "price": 775.1,
-      "chg_1d": -0.46,
-      "chg_5d": -0.46,
+      "price": 777.35,
+      "chg_1d": -0.17,
+      "chg_5d": -0.17,
       "dd_52w": null
     },
     {
@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1339.89,
-      "chg_1d": 0.27,
-      "chg_5d": 0.63,
+      "price": 1339.47,
+      "chg_1d": 0.24,
+      "chg_5d": 0.6,
       "high_52w": 1587.7,
       "dd_52w": -15.6
     },
@@ -82,29 +82,29 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7449.75,
-      "chg_1d": -0.59,
-      "chg_5d": 0.9,
+      "price": 7452.25,
+      "chg_1d": -0.56,
+      "chg_5d": 0.93,
       "high_52w": 7897.5,
-      "dd_52w": -5.7
+      "dd_52w": -5.6
     },
     {
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27967.5,
-      "chg_1d": -1.08,
-      "chg_5d": 0.55,
+      "price": 28002.0,
+      "chg_1d": -0.96,
+      "chg_5d": 0.67,
       "high_52w": 31616.5,
-      "dd_52w": -11.5
+      "dd_52w": -11.4
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50690.0,
-      "chg_1d": -0.37,
-      "chg_5d": 1.03,
+      "price": 50707.0,
+      "chg_1d": -0.34,
+      "chg_5d": 1.06,
       "high_52w": 54884.0,
       "dd_52w": -7.6
     }
@@ -2373,6 +2373,15 @@
       "ts": 1798460449.0
     },
     {
+      "market": "US",
+      "title": "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
+      "time": "12/28 21:03",
+      "ts": 1798459380.0,
+      "title_en": "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba"
+    },
+    {
       "title": "SAVE 장 전 리포트｜26년 12월 28일 (월)",
       "time": "12/28 20:52",
       "market": "US",
@@ -2387,15 +2396,6 @@
       "link": "https://n.news.naver.com/mnews/article/215/0001277776",
       "time": "12/28 20:45",
       "ts": 1798458300.0
-    },
-    {
-      "market": "US",
-      "title": "트럼프가 쿠바에 대한 공격을 발표하면서 미국 선물이 하락했습니다. 중국 AI 칩 억제",
-      "source": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFo4T2UwYjF4RDgzTVNiZlNsTzR6Wm1QTUJqNnhHTFJubWFTUFhmYjE1TkpHOXppcGE3VzJvWG5VLTA2ZVNRNVBXdk9URHoteVRQcUIwMnpUMkI1OERGb0dfVzlDR3laSTFvbS04UzNQVnhPUHo4Q0RpOUFHbGppdDlVNnJnaHN1dzFlUG5Cci1jUF9EMVRYcTZ4Ql9WT3BiTjJwYmxwQnhFUGNCT1JTcy1laVJzMkVIcEhnQVF3?oc=5",
-      "time": "12/28 20:37",
-      "ts": 1798457850.0,
-      "title_en": "U.S. futures slide as Trump announces strike on Cuba; China AI chip curbs"
     },
     {
       "title": "쿠바 대통령 “확전 막기 위해 최선 다하겠지만 자위권은 포기 안 해”",
@@ -2414,15 +2414,6 @@
       "link": "https://www.saveticker.com/news?label_group=2"
     },
     {
-      "market": "US",
-      "title": "미국이 쿠바를 공격하면서 달러 상승, 주식 선물 하락: 시장 마무리",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-      "time": "12/28 20:02",
-      "ts": 1798455722.0,
-      "title_en": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap"
-    },
-    {
       "market": "KR",
       "title": "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]",
       "source": "네이버·한국경제",
@@ -2432,7 +2423,7 @@
     },
     {
       "market": "US",
-      "title": "미국 주식은 2026년에 실적 호황을 누렸습니다. 다음은 무엇일까요?",
+      "title": "US Stocks Rode an Earnings Boom in 2026. What’s Next?",
       "source": "Morningstar",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDI1OGtUSzlvbC12cE5fVEtmLXpHaU02cHN2WEhfeXZuMjQ5eTBCQUktLVdLSXQ2NDJyX0k0RTlSNHJycWlOOFNjMC1DV0tvbUszVkxBTnhQaWwxTU5RN3lCb1NQdS1iWDJ3MEZEbGxhRTJpSHZfaEtRcDVIWTluWmoydlFCdWFvT2NObFBIc1dXQQ?oc=5",
       "time": "12/28 20:00",
@@ -2473,7 +2464,7 @@
     },
     {
       "market": "US",
-      "title": "주식시장은 40년 만에 5번째로 뭔가를 했습니다. 역사는 이런 일이 2027년에 일어날 것이라고 말합니다.",
+      "title": "The Stock Market Just Did Something for Only the 5th Time in 40 Years. History Says This Will Happen in 2027.",
       "source": "The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFQtQV9keXpTM2pPTXpSY2dtazBraklneGkwTGwya1EwN0phRHB2QW9zcjhnN0JXVGwxNDFiWVY3Sm1ONXBDWHIxWmN4bnByeWlZc19SNFotQWdhTEc5T0xvVm5VQkF3WkJaLVk3MURXY0tHZlNhbWt4RW01TUhueHdoQXhzZlNIUFRJMkRiQTRDSFhM?oc=5",
       "time": "12/28 19:12",
@@ -2490,7 +2481,7 @@
     },
     {
       "market": "US",
-      "title": "2027년이 시작되면서 미국 주식 강세장이 압박을 받고 있습니다.",
+      "title": "US stock bull market under pressure as 2027 kicks off",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
       "time": "12/28 19:01",
@@ -2499,7 +2490,7 @@
     },
     {
       "market": "US",
-      "title": "칩 우려로 인해 주가가 흔들리고 있습니다. 미국의 쿠바 공격으로 달러 가치 상승",
+      "title": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
       "time": "12/28 19:01",
@@ -2609,6 +2600,14 @@
       "source": "세이브티커·SAVE PICK",
       "ts": 1798447260,
       "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "개미들, 삼전닉스 1.8조 던졌다…기관·외인 매수에도 코스피 2% 하락",
+      "source": "텔레그램·번개맞은뉴스",
+      "link": "https://t.me/stock_messenger/35786",
+      "time": "12/28 17:39",
+      "ts": 1798447194.0
     }
   ],
   "cafe_digest": {
@@ -6445,16 +6444,16 @@
       {
         "t": "12/28 21:00",
         "o": 27971.75,
-        "h": 27979.0,
+        "h": 28004.0,
         "l": 27942.0,
-        "c": 27967.25
+        "c": 27998.75
       },
       {
-        "t": "12/28 21:23",
-        "o": 27969.25,
-        "h": 27969.25,
-        "l": 27969.25,
-        "c": 27969.25
+        "t": "12/28 21:53",
+        "o": 27996.75,
+        "h": 27996.75,
+        "l": 27996.75,
+        "c": 27996.75
       }
     ],
     "ES=F": [
@@ -6700,15 +6699,15 @@
         "t": "12/28 21:00",
         "o": 7452.0,
         "h": 7452.5,
-        "l": 7446.0,
-        "c": 7449.5
+        "l": 7444.25,
+        "c": 7451.75
       },
       {
-        "t": "12/28 21:23",
-        "o": 7450.0,
-        "h": 7450.0,
-        "l": 7450.0,
-        "c": 7450.0
+        "t": "12/28 21:53",
+        "o": 7451.5,
+        "h": 7451.5,
+        "l": 7451.5,
+        "c": 7451.5
       }
     ],
     "^KS11": [
@@ -7745,5 +7744,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 21:33"
+  "updated": "12/28 22:03"
 }
