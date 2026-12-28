@@ -477,6 +477,14 @@ def main():
                 cafe_digest = json.load(f)
     except Exception:
         pass
+    kr_3gang = []
+    try:
+        k_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kr-3gang.json")
+        if os.path.exists(k_path):
+            with open(k_path, "r", encoding="utf-8") as f:
+                kr_3gang = json.load(f)
+    except Exception:
+        pass
     payload = {
         "indices": [{**i, **quotes.get(i["symbol"], {})} for i in INDICES],
         "themes": sorted([
@@ -489,6 +497,7 @@ def main():
         ], key=lambda x: 0 if x["market"] == "KR" else 1),
         "news": fetch_news(),
         "cafe_digest": cafe_digest,
+        "kr_3gang": kr_3gang,
         "charts": fetch_charts(),
         "briefings": load_briefings(),
         "sentiment": sentiment,

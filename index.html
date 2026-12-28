@@ -355,6 +355,7 @@
     <button class="m-tab" data-m="CAL" onclick="setMarket('CAL')">📅 일정</button>
     <button class="m-tab" data-m="BRIEF" onclick="setMarket('BRIEF')">🎙️ 브리핑</button>
     <button class="m-tab" data-m="NAJUDA" onclick="setMarket('NAJUDA')">☕ 나주다</button>
+    <button class="m-tab" data-m="3GANG" onclick="setMarket('3GANG')">🎯 3강 타점</button>
   </div>
 
   <div id="indices" class="indices"></div>
@@ -521,7 +522,7 @@ function selectCalDay(ymd) { calSelected = ymd; render(); }
 function renderChart() {
   const box = document.getElementById("chartBox");
   if (!box) return;
-  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA") {
+  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG") {
     box.style.display = "none";
     return;
   }
@@ -623,7 +624,7 @@ function renderSentBar() {
   const el = document.getElementById("sentBar");
   if (!el) return;
   const s = state.sentiment || {};
-  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA") {
+  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG") {
     el.innerHTML = "";
     return;
   }
@@ -735,6 +736,70 @@ function render() {
       </div>`;
     }
     themesEl.innerHTML = html;
+    return;
+  }
+
+  if (activeMarket === "3GANG") {
+    document.getElementById("indices").style.display = "none";
+    renderChart();
+    const all3 = state.kr_3gang || [];
+    const hotCnt = all3.filter(r => r.status !== "대기").length;
+    const bigQCnt = all3.filter(r => r.lane === "대형(Q)").length;
+    const nearIndCnt = all3.filter(r => r.near_inds_cnt >= 2).length;
+    const curF = activeFilter || "all";
+    document.getElementById("chips").innerHTML = [
+      { id: "all", label: `전체 (${all3.length})` },
+      { id: "hot", label: `🔥 전저점 터치·이탈 (${hotCnt})` },
+      { id: "bigq", label: `👑 대형 차선 Q (${bigQCnt})` },
+      { id: "inds", label: `🎯 보조지표 중첩 (${nearIndCnt})` },
+    ].map(c => `<button class="chip ${curF === c.id ? "active" : ""}" onclick="setFilter('${c.id}')">${c.label}</button>`).join("");
+    let list = all3.slice();
+    if (curF === "hot") list = list.filter(r => r.status !== "대기");
+    else if (curF === "bigq") list = list.filter(r => r.lane === "대형(Q)");
+    else if (curF === "inds") list = list.filter(r => r.near_inds_cnt >= 2);
+    if (q) {
+      list = list.filter(r => (r.name || "").toLowerCase().includes(q) || (r.code || "").includes(q) || (r.themes || "").toLowerCase().includes(q));
+    }
+    const orderMap = { "2번 가유포 도달": 0, "1번 가유포 진입": 1, "1번 전저점 터치·이탈": 2, "1번 가유포 코앞": 3, "대기": 4 };
+    list.sort((a, b) => (orderMap[a.status] ?? 9) - (orderMap[b.status] ?? 9) || (a.dist_g1 ?? 999) - (b.dist_g1 ?? 999));
+    const fmtWon = v => (v !== null && v !== undefined) ? Number(v).toLocaleString("ko-KR") + "원" : "-";
+    themesEl.innerHTML = `
+      <div class="theme-card" style="padding:12px 14px;margin-bottom:10px;background:#f8fafc;">
+        <div style="font-size:15px;font-weight:800;margin-bottom:4px;">🎯 국내 158종목 3강 눌림 매매 타점표</div>
+        <div style="font-size:12.5px;color:var(--sub);line-height:1.45;">패시브(1·2번 전저점 이탈 -5% 가유포) + 액티브(120일선 · 기준선120 · 엔벨로프20 하단) + 차선 구분(대형 Q / 미니 q) 기준</div>
+      </div>
+      ${list.length ? list.map(r => {
+        const isHot = r.status !== "대기";
+        const isBigQ = r.lane === "대형(Q)";
+        const stColor = isHot ? "#dc2626" : "#475569";
+        const stBg = isHot ? "#fee2e2" : "#f1f5f9";
+        const laneBg = isBigQ ? "#fef3c7" : "#e0f2fe";
+        const laneCol = isBigQ ? "#b45309" : "#0369a1";
+        return `
+          <div class="theme-card" style="padding:12px 14px;margin-bottom:8px;${isHot ? "border-left:4px solid #dc2626;" : ""}">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:6px;">
+              <div>
+                <a href="https://finance.naver.com/item/main.naver?code=${r.code}" target="_blank" rel="noopener" style="font-size:16px;font-weight:900;color:var(--text);text-decoration:none;">${r.name}</a>
+                <span style="font-size:12px;color:var(--sub);margin-left:4px;">${r.code} · ${r.themes}</span>
+              </div>
+              <div style="text-align:right;white-space:nowrap;">
+                <span style="font-size:15.5px;font-weight:900;">${fmtWon(r.cur)}</span>
+                <span class="badge ${cls(r.chg)}" style="margin-left:4px;">${fmtPct(r.chg)}</span>
+              </div>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+              <span style="font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:${stBg};color:${stColor};">${r.status}</span>
+              <span style="font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:${laneBg};color:${laneCol};">${r.lane}</span>
+              ${r.dist_g1 !== null && r.dist_g1 !== undefined ? `<span style="font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;background:#f8fafc;border:1px solid var(--line);color:var(--sub);">1번 가유포까지 ${r.dist_g1 > 0 ? "+" : ""}${r.dist_g1}%</span>` : ""}
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:6px;font-size:12.5px;line-height:1.45;background:#f8fafc;padding:8px 10px;border-radius:8px;">
+              <div><strong style="color:var(--sub);">1번 전저점→가유포</strong><br>${fmtWon(r.p1)} → <strong style="color:#dc2626;">${fmtWon(r.g1)}</strong></div>
+              <div><strong style="color:var(--sub);">2번 전저점→가유포</strong><br>${fmtWon(r.p2)} → <strong>${fmtWon(r.g2)}</strong></div>
+              <div><strong style="color:var(--sub);">보조지표 (120·기준·엔벨)</strong><br>${fmtWon(r.ma120)} · ${fmtWon(r.kijun120)} · ${fmtWon(r.env20_dn)}</div>
+            </div>
+          </div>`;
+      }).join("") : `<div class="empty">조건에 맞는 종목이 없어요.</div>`}
+    `;
     return;
   }
 
