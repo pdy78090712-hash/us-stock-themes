@@ -33,9 +33,9 @@
       "symbol": "KOSPI_DAY",
       "name": "☀️ 코스피200 주간선물",
       "market": "KR",
-      "price": 796.75,
-      "chg_1d": 0.0,
-      "chg_5d": 0.0,
+      "price": 788.1,
+      "chg_1d": -1.09,
+      "chg_5d": -1.09,
       "dd_52w": null
     },
     {
@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1336.48,
-      "chg_1d": 0.02,
-      "chg_5d": 0.37,
+      "price": 1336.28,
+      "chg_1d": 0.0,
+      "chg_5d": 0.36,
       "high_52w": 1587.7,
       "dd_52w": -15.8
     },
@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7471.5,
-      "chg_1d": -0.3,
-      "chg_5d": 0.77,
+      "price": 7470.0,
+      "chg_1d": -0.32,
+      "chg_5d": 0.75,
       "high_52w": 7897.5,
       "dd_52w": -5.4
     },
@@ -92,19 +92,19 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28125.25,
-      "chg_1d": -0.52,
-      "chg_5d": -0.19,
+      "price": 28119.5,
+      "chg_1d": -0.54,
+      "chg_5d": -0.21,
       "high_52w": 31616.5,
-      "dd_52w": -11.0
+      "dd_52w": -11.1
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50789.0,
-      "chg_1d": -0.18,
-      "chg_5d": 1.16,
+      "price": 50777.0,
+      "chg_1d": -0.2,
+      "chg_5d": 1.14,
       "high_52w": 54884.0,
       "dd_52w": -7.5
     }
@@ -2366,6 +2366,22 @@
   "news": [
     {
       "market": "KR",
+      "title": "[리스트] 곧 새해..외국인의 선택은?",
+      "source": "텔레그램·특징주 레이더",
+      "link": "https://t.me/characteristicstock/88618",
+      "time": "12/28 09:03",
+      "ts": 1798416213.0
+    },
+    {
+      "market": "KR",
+      "title": "中, 내년 태양광·배터리 생산능력 통제 계획…韓기업 반사이익 기대감",
+      "source": "텔레그램·여의도스토리",
+      "link": "https://t.me/YeouidoStory2/121628",
+      "time": "12/28 09:03",
+      "ts": 1798416186.0
+    },
+    {
+      "market": "KR",
       "title": "✅ 中, 내년 태양광·배터리 생산능력 통제 계획…韓기업 반사이익 기대감",
       "source": "텔레그램·주식 급등일보",
       "link": "https://t.me/FastStockNews/129986",
@@ -2504,14 +2520,6 @@
     },
     {
       "market": "KR",
-      "title": "희토류 이어 光송수신기… 中, 새 반격카드 가능성|동아일보",
-      "source": "텔레그램·여의도스토리",
-      "link": "https://t.me/YeouidoStory2/121625",
-      "time": "12/28 08:28",
-      "ts": 1798414130.0
-    },
-    {
-      "market": "KR",
       "title": "[2026 재계결산②] SK, 하이닉스 초호황·에너지 계열사는 재편",
       "source": "연합인포맥스",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RYkJvVks0VGhYSF9NU2tZLTIyanphakZFX0tMN0t5cUlTakV6bTJDTVFfOGEwS3lVUFNXOWdDMzNzMmZsaVFuc05KZ0x4dUdnVXFUdmtUZW5UTmdDWnRKN0FJU0loM2JFaHF2Zjlyd1M?oc=5",
@@ -2599,15 +2607,6 @@
       "link": "https://www.saveticker.com/news",
       "time": "12/28 05:00",
       "ts": 1798401600.0
-    },
-    {
-      "market": "US",
-      "title": "2027년 미국 주식 시장의 주요 위험: AI 버블, 채권 자경단, 사이버 보안",
-      "source": "Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekYyYi10M3B4TmRtd2paTnVkWFlJYkVuNUFDMlNLWVdyc2lUVFZQaHo0SUNUVHJrYzBJYTJJRDVONDBseE03clRBOTN1VjVNeFN5VlBsWGoyMmhEZ1ZERHhvOWluMllWUVpqaDBONUhDMk5WVm1MSjZYak9wVVhlb25CWDR0U3dUWHBVaHAzeEpINThUWXZIRTdXeWRTWUpUeTVhaWt2VnZYVVg4dkdoS0RLYnMteGhCYWZXanhqNzk1M1NleFNxUjV3?oc=5",
-      "time": "12/28 04:20",
-      "ts": 1798399204.0,
-      "title_en": "Key US Stock Market Risks in 2027: AI Bubble, Bond Vigilantes, Cybersecurity"
     }
   ],
   "cafe_digest": {
@@ -2936,14 +2935,14 @@
         "o": 28230.0,
         "h": 28283.0,
         "l": 28053.5,
-        "c": 28131.25
+        "c": 28123.25
       },
       {
-        "t": "12/28 08:53",
-        "o": 28127.25,
-        "h": 28127.25,
-        "l": 28127.25,
-        "c": 28127.25
+        "t": "12/28 08:56",
+        "o": 28120.25,
+        "h": 28120.25,
+        "l": 28120.25,
+        "c": 28120.25
       }
     ],
     "ES=F": [
@@ -3190,14 +3189,14 @@
         "o": 7493.0,
         "h": 7498.0,
         "l": 7467.0,
-        "c": 7471.75
+        "c": 7470.25
       },
       {
-        "t": "12/28 08:53",
-        "o": 7471.5,
-        "h": 7471.5,
-        "l": 7471.5,
-        "c": 7471.5
+        "t": "12/28 08:56",
+        "o": 7470.5,
+        "h": 7470.5,
+        "l": 7470.5,
+        "c": 7470.5
       }
     ],
     "^KS11": [
@@ -3336,13 +3335,6 @@
       }
     ],
     "KOSPI_FUT": [
-      {
-        "t": "11/05",
-        "o": 875.85,
-        "h": 878.35,
-        "l": 830.6,
-        "c": 837.25
-      },
       {
         "t": "11/06",
         "o": 770.3,
@@ -3587,6 +3579,13 @@
         "h": 807.2,
         "l": 794.25,
         "c": 796.75
+      },
+      {
+        "t": "12/28",
+        "o": 785.5,
+        "h": 788.2,
+        "l": 781.3,
+        "c": 788.1
       }
     ]
   },
@@ -4213,5 +4212,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 09:03"
+  "updated": "12/28 09:06"
 }
