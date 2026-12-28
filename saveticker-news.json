@@ -1,5 +1,21 @@
 [
   {
+    "title": "(카더라) 미국, 쿠바 당국과 접촉 중",
+    "time": "12/28 17:29",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "ts": 1798446730,
+    "link": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "트럼프, 월요일 23시 30분 쿠바 관련 기자회견 예정",
+    "time": "12/28 17:28",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "ts": 1798446670,
+    "link": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
     "title": "미 국방장관 “F-35 전투기로 쿠바 해군 조선소 정밀 타격”",
     "time": "12/28 16:42",
     "market": "US",
@@ -102,21 +118,5 @@
     "source": "세이브티커·SAVE PICK",
     "ts": 1798434734,
     "link": "https://www.saveticker.com/news?label_group=2"
-  },
-  {
-    "title": "[종합] 트럼프, 반도체 수출통제 법안에 서명 않겠다고 밝혀",
-    "time": "12/28 08:00",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "ts": 1798412635,
-    "link": "https://www.saveticker.com/news?label_group=2"
-  },
-  {
-    "market": "US",
-    "title": "트럼프 대통령: 불필요하므로 2026년 수출 통제 현대화법에 서명하지 않을 것",
-    "source": "세이브티커·속보",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/28 06:30",
-    "ts": 1798407000.0
   }
 ]
