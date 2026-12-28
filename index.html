@@ -933,7 +933,7 @@ function render() {
       const isSel = calSelected === ymd;
       const dow = (firstDow + day - 1) % 7;
       const numCol = dow === 0 ? "#dc2626" : dow === 6 ? "#2563eb" : "var(--text)";
-      const tagsHtml = dayEvs.slice(0, 2).map(ev => `
+      const tagsHtml = dayEvs.filter(ev => ev.short).slice(0, 2).map(ev => `
         <div style="font-size:9px;line-height:1.15;padding:1px 3px;border-radius:4px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:${ev.market==='KR'?'#dbeafe':'#fef3c7'};color:${ev.market==='KR'?'#1d4ed8':'#b45309'};font-weight:600;">${ev.short}</div>
       `).join("");
       cellsHtml += `
