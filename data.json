@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1339.73,
-      "chg_1d": 0.26,
-      "chg_5d": 0.62,
+      "price": 1339.89,
+      "chg_1d": 0.27,
+      "chg_5d": 0.63,
       "high_52w": 1587.7,
       "dd_52w": -15.6
     },
@@ -82,19 +82,19 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7452.5,
-      "chg_1d": -0.56,
-      "chg_5d": 0.93,
+      "price": 7449.75,
+      "chg_1d": -0.59,
+      "chg_5d": 0.9,
       "high_52w": 7897.5,
-      "dd_52w": -5.6
+      "dd_52w": -5.7
     },
     {
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27980.75,
-      "chg_1d": -1.03,
-      "chg_5d": 0.6,
+      "price": 27967.5,
+      "chg_1d": -1.08,
+      "chg_5d": 0.55,
       "high_52w": 31616.5,
       "dd_52w": -11.5
     },
@@ -102,9 +102,9 @@
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50698.0,
-      "chg_1d": -0.36,
-      "chg_5d": 1.04,
+      "price": 50690.0,
+      "chg_1d": -0.37,
+      "chg_5d": 1.03,
       "high_52w": 54884.0,
       "dd_52w": -7.6
     }
@@ -2365,6 +2365,14 @@
   ],
   "news": [
     {
+      "market": "KR",
+      "title": "📌 [김과장 네프콘] 폭증하는 AI 트래픽, 차세대 통신 인프라 DAS가 답이다! AI 서비스가 대중화될수록 모바일 데이터 사용량이 급증하면서 안정적인 데이터 전…",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/130021",
+      "time": "12/28 21:20",
+      "ts": 1798460449.0
+    },
+    {
       "title": "SAVE 장 전 리포트｜26년 12월 28일 (월)",
       "time": "12/28 20:52",
       "market": "US",
@@ -2374,7 +2382,7 @@
     },
     {
       "market": "KR",
-      "title": "46%대 31%였는데…삼성전자가 웃는 이유",
+      "title": "46%대 31%였는데…내년엔 삼성전자가 웃는 이유",
       "source": "네이버·한국경제TV",
       "link": "https://n.news.naver.com/mnews/article/215/0001277776",
       "time": "12/28 20:45",
@@ -2416,7 +2424,7 @@
     },
     {
       "market": "KR",
-      "title": "37만전자 기대했는데 어쩌나…보고서 한 장에 개미들 '술렁' [종목+]",
+      "title": "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]",
       "source": "네이버·한국경제",
       "link": "https://n.news.naver.com/mnews/article/015/0005370667",
       "time": "12/28 20:01",
@@ -2482,6 +2490,15 @@
     },
     {
       "market": "US",
+      "title": "2027년이 시작되면서 미국 주식 강세장이 압박을 받고 있습니다.",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+      "time": "12/28 19:01",
+      "ts": 1798452089.0,
+      "title_en": "US stock bull market under pressure as 2027 kicks off"
+    },
+    {
+      "market": "US",
       "title": "칩 우려로 인해 주가가 흔들리고 있습니다. 미국의 쿠바 공격으로 달러 가치 상승",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
@@ -2514,15 +2531,6 @@
       "ts": 1798450168.0
     },
     {
-      "market": "US",
-      "title": "트럼프가 미국이 쿠바를 공격했다고 말한 후 미국 주식 선물이 하락했습니다.",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
-      "time": "12/28 18:29",
-      "ts": 1798450140.0,
-      "title_en": "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba"
-    },
-    {
       "market": "KR",
       "title": "몸집 줄어든 ETF, 39개 문 닫았다…대형사 쏠림은 여전",
       "source": "네이버·디지털타임스",
@@ -2537,14 +2545,6 @@
       "source": "세이브티커·SAVE PICK",
       "ts": 1798449660,
       "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "market": "KR",
-      "title": "✅ (단독)'100만원' 미프진 비용 낮아질까…정부, 검사·진찰비 건보 적용 검토",
-      "source": "텔레그램·주식 급등일보",
-      "link": "https://t.me/FastStockNews/130019",
-      "time": "12/28 18:18",
-      "ts": 1798449531.0
     },
     {
       "title": "암호화폐 주요 소식 [12/25 00시~12/28 18시]",
@@ -6205,13 +6205,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/23 20:00",
-        "o": 27840.5,
-        "h": 27854.75,
-        "l": 27797.25,
-        "c": 27798.0
-      },
-      {
         "t": "12/23 21:00",
         "o": 27801.5,
         "h": 27841.25,
@@ -6446,25 +6439,25 @@
         "t": "12/28 20:00",
         "o": 27997.5,
         "h": 28038.75,
-        "l": 27975.5,
-        "c": 27980.25
+        "l": 27967.5,
+        "c": 27972.25
       },
       {
-        "t": "12/28 20:53",
-        "o": 27981.25,
-        "h": 27981.25,
-        "l": 27981.25,
-        "c": 27981.25
+        "t": "12/28 21:00",
+        "o": 27971.75,
+        "h": 27979.0,
+        "l": 27942.0,
+        "c": 27967.25
+      },
+      {
+        "t": "12/28 21:23",
+        "o": 27969.25,
+        "h": 27969.25,
+        "l": 27969.25,
+        "c": 27969.25
       }
     ],
     "ES=F": [
-      {
-        "t": "12/23 20:00",
-        "o": 7394.0,
-        "h": 7398.0,
-        "l": 7390.5,
-        "c": 7393.25
-      },
       {
         "t": "12/23 21:00",
         "o": 7393.25,
@@ -6700,15 +6693,22 @@
         "t": "12/28 20:00",
         "o": 7456.25,
         "h": 7461.25,
-        "l": 7451.5,
-        "c": 7452.5
+        "l": 7451.25,
+        "c": 7452.25
       },
       {
-        "t": "12/28 20:53",
-        "o": 7452.75,
-        "h": 7452.75,
-        "l": 7452.75,
-        "c": 7452.75
+        "t": "12/28 21:00",
+        "o": 7452.0,
+        "h": 7452.5,
+        "l": 7446.0,
+        "c": 7449.5
+      },
+      {
+        "t": "12/28 21:23",
+        "o": 7450.0,
+        "h": 7450.0,
+        "l": 7450.0,
+        "c": 7450.0
       }
     ],
     "^KS11": [
@@ -7745,5 +7745,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 21:03"
+  "updated": "12/28 21:33"
 }
