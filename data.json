@@ -72,39 +72,39 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1337.88,
-      "chg_1d": 0.12,
-      "chg_5d": 0.48,
+      "price": 1339.48,
+      "chg_1d": 0.24,
+      "chg_5d": 0.6,
       "high_52w": 1587.7,
-      "dd_52w": -15.7
+      "dd_52w": -15.6
     },
     {
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7454.0,
-      "chg_1d": -0.54,
-      "chg_5d": 0.95,
+      "price": 7448.25,
+      "chg_1d": -0.61,
+      "chg_5d": 0.88,
       "high_52w": 7897.5,
-      "dd_52w": -5.6
+      "dd_52w": -5.7
     },
     {
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27940.5,
-      "chg_1d": -1.17,
-      "chg_5d": 0.45,
+      "price": 27892.25,
+      "chg_1d": -1.34,
+      "chg_5d": 0.28,
       "high_52w": 31616.5,
-      "dd_52w": -11.6
+      "dd_52w": -11.8
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50780.0,
-      "chg_1d": -0.2,
-      "chg_5d": 1.21,
+      "price": 50744.0,
+      "chg_1d": -0.27,
+      "chg_5d": 1.14,
       "high_52w": 54884.0,
       "dd_52w": -7.5
     }
@@ -2366,6 +2366,63 @@
   "news": [
     {
       "market": "KR",
+      "title": "배당락일 쏟아지는 기관 매물 주의할 때…美 쿠바 공급 영향은 '제한적'",
+      "source": "네이버·머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005460984",
+      "time": "12/28 16:55",
+      "ts": 1798444556.0
+    },
+    {
+      "market": "KR",
+      "title": "코스피 2% 급락 마감…’美 반도체 규제’ 타격",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HZEN6eHoya3VQT0paRVJjdUw3VjQ2ZUtOdVpwRnREZ1g4OVhKQUpFOWxkakQyb2pxendVZjA0OXlFV2FMVnpkU0MzRDRtWVRVTUtaZENtTnphRTZLMVd6NnktVzF2NzQ?oc=5",
+      "time": "12/28 16:51",
+      "ts": 1798444260.0
+    },
+    {
+      "market": "US",
+      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+      "time": "12/28 16:50",
+      "ts": 1798444200.0,
+      "title_en": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap"
+    },
+    {
+      "title": "미 국방장관 “F-35 전투기로 쿠바 해군 조선소 정밀 타격”",
+      "time": "12/28 16:42",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798443895,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "삼전닉스, 코스피보다도 더 떨어졌다…새해엔 달라질까",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431776",
+      "time": "12/28 16:38",
+      "ts": 1798443493.0
+    },
+    {
+      "market": "KR",
+      "title": "개미, 코스피 2.2조 매도…'삼전 배당' 욕심 나지만 주가 급락 무섭다",
+      "source": "네이버·뉴스1",
+      "link": "https://n.news.naver.com/mnews/article/421/0009368493",
+      "time": "12/28 16:36",
+      "ts": 1798443371.0
+    },
+    {
+      "market": "KR",
+      "title": "산타랠리 없었다...\"1월엔 반등\" 반짝 상승 여부, '이것'에 달렸다",
+      "source": "네이버·머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005460973",
+      "time": "12/28 16:33",
+      "ts": 1798443226.0
+    },
+    {
+      "market": "KR",
       "title": "✅ 한국 시장용 엔비디아 그래픽카드, 美 제재 뚫고 中으로…선전 전자상가서 유통 포착 👉 3년도 더 된 이야기. 이제 와서 새삼스럽게 😅",
       "source": "텔레그램·주식 급등일보",
       "link": "https://t.me/FastStockNews/130018",
@@ -2387,6 +2444,14 @@
       "link": "https://t.me/YeouidoStory2/121712",
       "time": "12/28 16:25",
       "ts": 1798442747.0
+    },
+    {
+      "market": "KR",
+      "title": "금융권도 양자암호 전환 시동…\"보안시장 새 먹거리\"",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001277731",
+      "time": "12/28 16:24",
+      "ts": 1798442683.0
     },
     {
       "title": "중국 외교부 “미 반도체 수출 규제 법안, 양국 관계에 타격 줄 것”",
@@ -2470,45 +2535,12 @@
     },
     {
       "market": "US",
-      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-      "time": "12/28 16:01",
-      "ts": 1798441260.0,
-      "title_en": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap"
-    },
-    {
-      "market": "US",
       "title": "Markets Brief: The Market’s Best Stock Is Up More Than 750% in 2026—and It’s Not an AI Trade",
       "source": "Morningstar",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEhDanlKd2Y0T2tlNW96aVRGRnB1R2c1djhyZS1KVGs5aG01Vm1nNGVOLUZ0TVZ1eTlrR08tVElMNEU5UmpKVk5TTDNsbHJQVXhaalBfMFRScXBhWFJEVEYxRnZhWEwzWmtpRU9KRU5EbE1HU2xlbFE0NU5XWkw1MDYxbHpqVGFwUGZFZ0hva2NGSC1oZEk3cW8wdjF1NHpzbnJLclFNY2lFY24xSlhCT19tVUZXN0N1TkJRUQ?oc=5",
       "time": "12/28 16:00",
       "ts": 1798441200.0,
       "title_en": "Markets Brief: The Market’s Best Stock Is Up More Than 750% in 2026—and It’s Not an AI Trade"
-    },
-    {
-      "market": "KR",
-      "title": "반도체주 약세에… 코스피 2% 하락[마켓뷰]",
-      "source": "네이버·조선비즈",
-      "link": "https://n.news.naver.com/mnews/article/366/0001214405",
-      "time": "12/28 15:57",
-      "ts": 1798441032.0
-    },
-    {
-      "market": "KR",
-      "title": "외인 '사자' 돌아섰는데...2조원 던진 개미, 코스피 2%대 하락 마감",
-      "source": "네이버·머니투데이",
-      "link": "https://n.news.naver.com/mnews/article/008/0005460943",
-      "time": "12/28 15:54",
-      "ts": 1798440883.0
-    },
-    {
-      "market": "KR",
-      "title": "과반이 ‘벚꽃배당’인데…코스피, ‘배당락’ 딛고 반등 할까",
-      "source": "네이버·디지털타임스",
-      "link": "https://n.news.naver.com/mnews/article/029/0003066592",
-      "time": "12/28 15:44",
-      "ts": 1798440259.0
     },
     {
       "market": "KR",
@@ -2519,28 +2551,21 @@
       "ts": 1798440232.0
     },
     {
-      "market": "KR",
-      "title": "한국은 단종레 땅치고 후회했는데…대만에 ‘TSMC 2배’ 없는 이유",
-      "source": "네이버·매일경제",
-      "link": "https://n.news.naver.com/mnews/article/009/0005783609",
-      "time": "12/28 15:41",
-      "ts": 1798440066.0
-    },
-    {
-      "market": "KR",
-      "title": "삼전·닉스가 끌어올릴까…현대차증권, 내년 코스피 7500 전망",
-      "source": "네이버·파이낸셜뉴스",
-      "link": "https://n.news.naver.com/mnews/article/014/0005625464",
-      "time": "12/28 15:36",
-      "ts": 1798439774.0
-    },
-    {
       "title": "대중 반도체 규제 우려에 아시아 증시·미 주가 선물 하락…",
       "time": "12/28 15:33",
       "market": "US",
       "source": "세이브티커·SAVE PICK",
       "ts": 1798439650,
       "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "US",
+      "title": "Stocks falter on chip worries; yen hits five-month low",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "time": "12/28 15:22",
+      "ts": 1798438965.0,
+      "title_en": "Stocks falter on chip worries; yen hits five-month low"
     },
     {
       "title": "일본은행, 12월 회의서 엔저발 물가 우려 제기…금리 인상 배경 작용",
@@ -2581,30 +2606,6 @@
       "source": "세이브티커·SAVE PICK",
       "ts": 1798437582,
       "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "'35년 만의 민주당 텍사스 주지사' 이노호사, 취임 전부터 중도 노선 시험대",
-      "time": "12/28 14:51",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798437282,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "AI 기업 CDS 프리미엄, 올해 내내 상승…사상 최고치 경신",
-      "time": "12/28 14:40",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798436622,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "market": "KR",
-      "title": "[단독] 최태원의 반도체 승부수…SK하이닉스 핵심조직, 서린빌딩으로",
-      "source": "매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jdW5VUURBNUVkSzQ1TEFNbk82d1pIRWlUd3d3X3dFTl9aYlY2dDEyaE5GRmlMaHdCQnRzcC10YjAtT0F6RWVzcjAzVEJTOXdyOEtTXzRn?oc=5",
-      "time": "12/28 14:39",
-      "ts": 1798436360.0
     }
   ],
   "cafe_digest": {
@@ -6169,20 +6170,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/23 14:00",
-        "o": 27718.25,
-        "h": 27733.75,
-        "l": 27656.75,
-        "c": 27677.0
-      },
-      {
-        "t": "12/23 15:00",
-        "o": 27676.25,
-        "h": 27704.75,
-        "l": 27648.0,
-        "c": 27693.0
-      },
-      {
         "t": "12/23 16:00",
         "o": 27690.25,
         "h": 27875.25,
@@ -6390,7 +6377,21 @@
         "o": 28061.5,
         "h": 28145.5,
         "l": 28042.5,
-        "c": 28106.5
+        "c": 28072.75
+      },
+      {
+        "t": "12/28 12:00",
+        "o": 28072.5,
+        "h": 28143.5,
+        "l": 28071.75,
+        "c": 28130.5
+      },
+      {
+        "t": "12/28 13:00",
+        "o": 28131.75,
+        "h": 28136.25,
+        "l": 28053.0,
+        "c": 28087.5
       },
       {
         "t": "12/28 14:00",
@@ -6410,32 +6411,18 @@
         "t": "12/28 16:00",
         "o": 28058.75,
         "h": 28077.0,
-        "l": 27929.0,
-        "c": 27933.75
+        "l": 27861.0,
+        "c": 27896.25
       },
       {
-        "t": "12/28 16:25",
-        "o": 27941.75,
-        "h": 27941.75,
-        "l": 27941.75,
-        "c": 27941.75
+        "t": "12/28 16:55",
+        "o": 27896.0,
+        "h": 27896.0,
+        "l": 27896.0,
+        "c": 27896.0
       }
     ],
     "ES=F": [
-      {
-        "t": "12/23 14:00",
-        "o": 7372.25,
-        "h": 7374.5,
-        "l": 7363.5,
-        "c": 7366.25
-      },
-      {
-        "t": "12/23 15:00",
-        "o": 7366.25,
-        "h": 7370.25,
-        "l": 7361.75,
-        "c": 7369.25
-      },
       {
         "t": "12/23 16:00",
         "o": 7369.0,
@@ -6644,7 +6631,21 @@
         "o": 7469.0,
         "h": 7477.75,
         "l": 7465.0,
-        "c": 7472.25
+        "c": 7470.0
+      },
+      {
+        "t": "12/28 12:00",
+        "o": 7469.75,
+        "h": 7476.75,
+        "l": 7468.0,
+        "c": 7474.75
+      },
+      {
+        "t": "12/28 13:00",
+        "o": 7475.0,
+        "h": 7475.5,
+        "l": 7467.25,
+        "c": 7470.5
       },
       {
         "t": "12/28 14:00",
@@ -6664,15 +6665,15 @@
         "t": "12/28 16:00",
         "o": 7467.25,
         "h": 7470.5,
-        "l": 7449.75,
-        "c": 7452.75
+        "l": 7443.5,
+        "c": 7448.5
       },
       {
-        "t": "12/28 16:25",
-        "o": 7454.0,
-        "h": 7454.0,
-        "l": 7454.0,
-        "c": 7454.0
+        "t": "12/28 16:55",
+        "o": 7448.0,
+        "h": 7448.0,
+        "l": 7448.0,
+        "c": 7448.0
       }
     ],
     "^KS11": [
@@ -7695,5 +7696,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 16:35"
+  "updated": "12/28 17:06"
 }
