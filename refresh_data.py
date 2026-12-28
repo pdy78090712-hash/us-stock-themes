@@ -291,8 +291,27 @@ def fetch_news():
                 out.extend(json.load(sf))
     except Exception:
         pass
-    out.sort(key=lambda x: x["ts"], reverse=True)
-    return out[:30]
+    try:
+        if os.path.isfile(OUT_PATH):
+            with open(OUT_PATH, encoding="utf-8") as df:
+                prev_news = json.load(df).get("news", [])
+                out.extend(prev_news)
+    except Exception:
+        pass
+    seen_titles = set()
+    deduped = []
+    out.sort(key=lambda x: x.get("ts", 0), reverse=True)
+    for item in out:
+        t = (item.get("title") or "").strip()
+        if not t or t in seen_titles:
+            continue
+        seen_titles.add(t)
+        deduped.append(item)
+    kr_list = [x for x in deduped if x.get("market") == "KR"][:100]
+    us_list = [x for x in deduped if x.get("market") == "US"][:100]
+    merged = kr_list + us_list
+    merged.sort(key=lambda x: x.get("ts", 0), reverse=True)
+    return merged
 
 
 def fetch_krx_futures():
