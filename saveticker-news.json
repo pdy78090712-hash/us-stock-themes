@@ -1,5 +1,29 @@
 [
   {
+    "title": "대중 반도체 규제 우려에 아시아 증시·미 주가 선물 하락…",
+    "time": "12/28 15:33",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "ts": 1798439650,
+    "link": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "일본은행, 12월 회의서 엔저발 물가 우려 제기…금리 인상 배경 작용",
+    "time": "12/28 15:19",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "ts": 1798438870,
+    "link": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "(카더라) 골드만삭스 CEO, 사모펀드 업계에 \"시장 탓 그만하고 자산 팔아야\"",
+    "time": "12/28 15:09",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "ts": 1798438270,
+    "link": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
     "title": "중국, 인프라 투자 수년 만에 첫 감소 전망…수출 의존도 심화",
     "time": "12/28 14:56",
     "market": "US",
@@ -94,29 +118,5 @@
     "link": "https://www.saveticker.com/news",
     "time": "12/27 22:55",
     "ts": 1798379700.0
-  },
-  {
-    "market": "US",
-    "title": "월가, 2027년 미 증시 주도주로 ‘AI 하이퍼스케일러’ 주목",
-    "source": "세이브티커·SAVE PICK",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/27 22:52",
-    "ts": 1798379520.0
-  },
-  {
-    "market": "US",
-    "title": "[2보] 이스라엘 중앙은행 총재 아미르 야론, 사임 발표",
-    "source": "세이브티커·로이터",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/27 22:42",
-    "ts": 1798378920.0
-  },
-  {
-    "market": "US",
-    "title": "사우디 주도 연합군: 예멘 후티 반군, 제다 발전소 변압기 공격",
-    "source": "세이브티커·속보",
-    "link": "https://www.saveticker.com/news",
-    "time": "12/27 22:33",
-    "ts": 1798378380.0
   }
 ]
