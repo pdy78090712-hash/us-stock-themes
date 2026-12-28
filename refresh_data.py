@@ -268,22 +268,6 @@ def fetch_news():
                 out.extend(ch_items)
     except Exception:
         pass
-    us_items = [x for x in out if x["market"] == "US"]
-    if us_items:
-        def _tr(text):
-            try:
-                url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ko&dt=t&q={urllib.parse.quote(text)}"
-                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-                with urllib.request.urlopen(req, timeout=4) as r:
-                    res = json.loads(r.read().decode("utf-8"))
-                return "".join(seg[0] for seg in res[0] if seg and seg[0]).strip() or text
-            except Exception:
-                return text
-        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
-            translated = list(ex.map(lambda x: _tr(x["title"]), us_items))
-        for item, ko in zip(us_items, translated):
-            item["title_en"] = item["title"]
-            item["title"] = ko
     try:
         st_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "saveticker-news.json")
         if os.path.isfile(st_path):
@@ -310,7 +294,43 @@ def fetch_news():
             continue
         seen_titles.add(t)
         deduped.append(item)
-    return deduped[:2000]
+
+    def _has_ko(s):
+        return bool(re.search(r"[가-힣]", s or ""))
+
+    def _tr(text):
+        for attempt in range(3):
+            try:
+                url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ko&dt=t&q={urllib.parse.quote(text)}"
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=5) as r:
+                    res = json.loads(r.read().decode("utf-8"))
+                ko = "".join(seg[0] for seg in res[0] if seg and seg[0]).strip()
+                if ko and _has_ko(ko):
+                    return ko
+            except Exception:
+                time.sleep(0.3 * (attempt + 1))
+        return text
+
+    need_tr = [x for x in deduped if not _has_ko(x.get("title", ""))]
+    if need_tr:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+            translated = list(ex.map(lambda x: _tr(x["title"]), need_tr))
+        for item, ko in zip(need_tr, translated):
+            if ko and _has_ko(ko):
+                if not item.get("title_en"):
+                    item["title_en"] = item["title"]
+                item["title"] = ko
+
+    final_seen = set()
+    final_list = []
+    for item in deduped:
+        t = (item.get("title") or "").strip()
+        if not t or t in final_seen:
+            continue
+        final_seen.add(t)
+        final_list.append(item)
+    return final_list[:2000]
 
 
 def fetch_krx_futures():
