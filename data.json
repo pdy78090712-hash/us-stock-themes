@@ -24,9 +24,9 @@
       "symbol": "KOSPI_NIGHT",
       "name": "🌙 코스피200 야간선물",
       "market": "KR",
-      "price": 777.35,
-      "chg_1d": -0.17,
-      "chg_5d": -0.17,
+      "price": 778.1,
+      "chg_1d": -0.08,
+      "chg_5d": -0.08,
       "dd_52w": null
     },
     {
@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1339.47,
-      "chg_1d": 0.24,
-      "chg_5d": 0.6,
+      "price": 1339.27,
+      "chg_1d": 0.23,
+      "chg_5d": 0.58,
       "high_52w": 1587.7,
       "dd_52w": -15.6
     },
@@ -82,7 +82,7 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7452.25,
+      "price": 7452.5,
       "chg_1d": -0.56,
       "chg_5d": 0.93,
       "high_52w": 7897.5,
@@ -92,21 +92,21 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28002.0,
-      "chg_1d": -0.96,
-      "chg_5d": 0.67,
+      "price": 28030.0,
+      "chg_1d": -0.86,
+      "chg_5d": 0.77,
       "high_52w": 31616.5,
-      "dd_52w": -11.4
+      "dd_52w": -11.3
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50707.0,
-      "chg_1d": -0.34,
-      "chg_5d": 1.06,
+      "price": 50673.0,
+      "chg_1d": -0.41,
+      "chg_5d": 0.99,
       "high_52w": 54884.0,
-      "dd_52w": -7.6
+      "dd_52w": -7.7
     }
   ],
   "themes": [
@@ -2365,6 +2365,31 @@
   ],
   "news": [
     {
+      "title": "트럼프 “쿠바, 미 국무장관에게 평화 원한다는 뜻 전달”",
+      "time": "12/28 22:11",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798463460,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "US",
+      "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "time": "12/28 22:06",
+      "ts": 1798463213.0,
+      "title_en": "Stocks dip on chip worries; US attack on Cuba boosts dollar"
+    },
+    {
+      "market": "KR",
+      "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+      "source": "네이버·매일경제",
+      "link": "https://n.news.naver.com/mnews/article/009/0005783867",
+      "time": "12/28 22:04",
+      "ts": 1798463056.0
+    },
+    {
       "market": "KR",
       "title": "📌 [김과장 네프콘] 폭증하는 AI 트래픽, 차세대 통신 인프라 DAS가 답이다! AI 서비스가 대중화될수록 모바일 데이터 사용량이 급증하면서 안정적인 데이터 전…",
       "source": "텔레그램·주식 급등일보",
@@ -2447,6 +2472,14 @@
       "ts": 1798454467.0
     },
     {
+      "market": "KR",
+      "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LT1RpWXBjWlYwRUVrZEgxVTNZYklxWk5WbUdtYVZER0pIRXhpa1M3SVd2NVh5MHJtb2EtZk95dlNNMU1raTJKLWRENUpkRGtoRUJRN0lUSzlLakFiRnFYa1dkMzRTTEVDOXRNNUNxLUw?oc=5",
+      "time": "12/28 19:37",
+      "ts": 1798454257.0
+    },
+    {
       "title": "쿠바 외교부 “미국의 공격은 명백한 국제법 위반”",
       "time": "12/28 19:29",
       "market": "US",
@@ -2487,15 +2520,6 @@
       "time": "12/28 19:01",
       "ts": 1798452089.0,
       "title_en": "US stock bull market under pressure as 2027 kicks off"
-    },
-    {
-      "market": "US",
-      "title": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-      "time": "12/28 19:01",
-      "ts": 1798452066.0,
-      "title_en": "Stocks falter on chip worries; US attack on Cuba lifts dollar"
     },
     {
       "market": "KR",
@@ -2546,14 +2570,6 @@
       "link": "https://www.saveticker.com/news?label_group=2"
     },
     {
-      "market": "KR",
-      "title": "반도체도 아닌데 올해만 212% 뛰었다…소외주의 '반란'",
-      "source": "네이버·한국경제",
-      "link": "https://n.news.naver.com/mnews/article/015/0005370587",
-      "time": "12/28 18:09",
-      "ts": 1798448949.0
-    },
-    {
       "title": "트럼프, 공습 직후 쿠바와 협상 가능성 시사",
       "time": "12/28 18:06",
       "market": "US",
@@ -2592,22 +2608,6 @@
       "source": "세이브티커·SAVE PICK",
       "ts": 1798447680,
       "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "(카더라) 트럼프 행정부, 수개월간 쿠바 지도부에 튀르키예 망명 압박",
-      "time": "12/28 17:40",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798447260,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "market": "KR",
-      "title": "개미들, 삼전닉스 1.8조 던졌다…기관·외인 매수에도 코스피 2% 하락",
-      "source": "텔레그램·번개맞은뉴스",
-      "link": "https://t.me/stock_messenger/35786",
-      "time": "12/28 17:39",
-      "ts": 1798447194.0
     }
   ],
   "cafe_digest": {
@@ -6204,13 +6204,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/23 21:00",
-        "o": 27801.5,
-        "h": 27841.25,
-        "l": 27783.5,
-        "c": 27832.25
-      },
-      {
         "t": "12/23 22:00",
         "o": 27831.75,
         "h": 27861.25,
@@ -6444,26 +6437,26 @@
       {
         "t": "12/28 21:00",
         "o": 27971.75,
-        "h": 28004.0,
+        "h": 28017.0,
         "l": 27942.0,
-        "c": 27998.75
+        "c": 28015.0
       },
       {
-        "t": "12/28 21:53",
-        "o": 27996.75,
-        "h": 27996.75,
-        "l": 27996.75,
-        "c": 27996.75
+        "t": "12/28 22:00",
+        "o": 28014.5,
+        "h": 28032.5,
+        "l": 27981.0,
+        "c": 28030.25
+      },
+      {
+        "t": "12/28 22:23",
+        "o": 28030.25,
+        "h": 28030.25,
+        "l": 28030.25,
+        "c": 28030.25
       }
     ],
     "ES=F": [
-      {
-        "t": "12/23 21:00",
-        "o": 7393.25,
-        "h": 7401.0,
-        "l": 7391.25,
-        "c": 7396.75
-      },
       {
         "t": "12/23 22:00",
         "o": 7397.0,
@@ -6698,16 +6691,23 @@
       {
         "t": "12/28 21:00",
         "o": 7452.0,
-        "h": 7452.5,
+        "h": 7454.5,
         "l": 7444.25,
-        "c": 7451.75
+        "c": 7453.5
       },
       {
-        "t": "12/28 21:53",
-        "o": 7451.5,
-        "h": 7451.5,
-        "l": 7451.5,
-        "c": 7451.5
+        "t": "12/28 22:00",
+        "o": 7453.5,
+        "h": 7454.0,
+        "l": 7447.25,
+        "c": 7452.75
+      },
+      {
+        "t": "12/28 22:23",
+        "o": 7452.75,
+        "h": 7452.75,
+        "l": 7452.75,
+        "c": 7452.75
       }
     ],
     "^KS11": [
@@ -7744,5 +7744,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 22:03"
+  "updated": "12/28 22:33"
 }
