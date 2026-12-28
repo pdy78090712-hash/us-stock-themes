@@ -24,9 +24,9 @@
       "symbol": "KOSPI_NIGHT",
       "name": "🌙 코스피200 야간선물",
       "market": "KR",
-      "price": 778.1,
-      "chg_1d": -0.08,
-      "chg_5d": -0.08,
+      "price": 776.75,
+      "chg_1d": -0.25,
+      "chg_5d": -0.25,
       "dd_52w": null
     },
     {
@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1339.27,
-      "chg_1d": 0.23,
-      "chg_5d": 0.58,
+      "price": 1339.53,
+      "chg_1d": 0.25,
+      "chg_5d": 0.6,
       "high_52w": 1587.7,
       "dd_52w": -15.6
     },
@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7452.5,
-      "chg_1d": -0.56,
-      "chg_5d": 0.93,
+      "price": 7456.0,
+      "chg_1d": -0.51,
+      "chg_5d": 0.98,
       "high_52w": 7897.5,
       "dd_52w": -5.6
     },
@@ -92,9 +92,9 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28030.0,
-      "chg_1d": -0.86,
-      "chg_5d": 0.77,
+      "price": 28054.0,
+      "chg_1d": -0.77,
+      "chg_5d": 0.86,
       "high_52w": 31616.5,
       "dd_52w": -11.3
     },
@@ -102,11 +102,11 @@
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50673.0,
-      "chg_1d": -0.41,
-      "chg_5d": 0.99,
+      "price": 50697.0,
+      "chg_1d": -0.36,
+      "chg_5d": 1.04,
       "high_52w": 54884.0,
-      "dd_52w": -7.7
+      "dd_52w": -7.6
     }
   ],
   "themes": [
@@ -2365,6 +2365,38 @@
   ],
   "news": [
     {
+      "title": "쿠바, 미국과 단교 선언…미 국무부 주장 일축",
+      "time": "12/28 23:02",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798466520,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "title": "[내용 추가] 미 국방부, 연방항소법원 판결에 따라 창신메모리 군사기업 명단서 제외",
+      "time": "12/28 22:58",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798466280,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "title": "미국, 중국 창신메모리를 중국 군사기업 명단(1260H)에서 제외",
+      "time": "12/28 22:51",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798465860,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "“국장은 안 되겠다” 미장으로 향한 개미들…전문가가 짚은 함정은",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431921",
+      "time": "12/28 22:37",
+      "ts": 1798465029.0
+    },
+    {
       "title": "트럼프 “쿠바, 미 국무장관에게 평화 원한다는 뜻 전달”",
       "time": "12/28 22:11",
       "market": "US",
@@ -2374,7 +2406,16 @@
     },
     {
       "market": "US",
-      "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+      "title": "오늘 미국 주식 시장: S&P 500 선물은 수익률 상승으로 인해 하락했습니다.",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMm02UHBDMmwyTTJTQVR3dWU5WkZYMXVCOTBVUFgxNHZVX2JxU3RRTTdjd083ZTA1UmhRb1hWUXhoWl9xRmtCNVJHaHkzNkU0MGdZVHQtdjNkMmVzQTFEdzVTQ1FmNG9ETnc5SFJ6ZXhYZGp1N1NxdWdRVUN6eDdxQnBSNzBmemg0ZktDcS1keVRjUQ?oc=5",
+      "time": "12/28 22:07",
+      "ts": 1798463252.0,
+      "title_en": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite"
+    },
+    {
+      "market": "US",
+      "title": "칩 우려로 주식 하락; 미국의 쿠바 공격으로 달러 상승",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
       "time": "12/28 22:06",
@@ -2398,8 +2439,16 @@
       "ts": 1798460449.0
     },
     {
+      "market": "KR",
+      "title": "삼성전자·SK하이닉스 반도체 팹 입주협약식 다음달 7일",
+      "source": "KBC광주방송",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wMWZYdExSdWppR1ZXRFF1VGdNbTFNaVJPckxzWnl0aEdaVi1fVHhkNkNUNGJuYVpuQkdvN0dhMm9KWVlpcmdwSHFMbzYyWF9IZTByYnJxaVZNOUpXYzRGZg?oc=5",
+      "time": "12/28 21:17",
+      "ts": 1798460279.0
+    },
+    {
       "market": "US",
-      "title": "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba",
+      "title": "트럼프가 미국이 쿠바를 공격했다고 말한 후 미국 주식 선물이 하락했습니다.",
       "source": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
       "time": "12/28 21:03",
@@ -2448,12 +2497,21 @@
     },
     {
       "market": "US",
-      "title": "US Stocks Rode an Earnings Boom in 2026. What’s Next?",
+      "title": "미국 주식은 2026년에 실적 호황을 누렸습니다. 다음은 무엇일까요?",
       "source": "Morningstar",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDI1OGtUSzlvbC12cE5fVEtmLXpHaU02cHN2WEhfeXZuMjQ5eTBCQUktLVdLSXQ2NDJyX0k0RTlSNHJycWlOOFNjMC1DV0tvbUszVkxBTnhQaWwxTU5RN3lCb1NQdS1iWDJ3MEZEbGxhRTJpSHZfaEtRcDVIWTluWmoydlFCdWFvT2NObFBIc1dXQQ?oc=5",
       "time": "12/28 20:00",
       "ts": 1798455600.0,
       "title_en": "US Stocks Rode an Earnings Boom in 2026. What’s Next?"
+    },
+    {
+      "market": "US",
+      "title": "쿠바의 파업으로 미국 주식 선물 하락, 다가오는 칩 억제로 인해 위험 선호도 약화",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+      "time": "12/28 19:56",
+      "ts": 1798455383.0,
+      "title_en": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite"
     },
     {
       "market": "KR",
@@ -2472,14 +2530,6 @@
       "ts": 1798454467.0
     },
     {
-      "market": "KR",
-      "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락",
-      "source": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LT1RpWXBjWlYwRUVrZEgxVTNZYklxWk5WbUdtYVZER0pIRXhpa1M3SVd2NVh5MHJtb2EtZk95dlNNMU1raTJKLWRENUpkRGtoRUJRN0lUSzlLakFiRnFYa1dkMzRTTEVDOXRNNUNxLUw?oc=5",
-      "time": "12/28 19:37",
-      "ts": 1798454257.0
-    },
-    {
       "title": "쿠바 외교부 “미국의 공격은 명백한 국제법 위반”",
       "time": "12/28 19:29",
       "market": "US",
@@ -2496,15 +2546,6 @@
       "ts": 1798453260.0
     },
     {
-      "market": "US",
-      "title": "The Stock Market Just Did Something for Only the 5th Time in 40 Years. History Says This Will Happen in 2027.",
-      "source": "The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFQtQV9keXpTM2pPTXpSY2dtazBraklneGkwTGwya1EwN0phRHB2QW9zcjhnN0JXVGwxNDFiWVY3Sm1ONXBDWHIxWmN4bnByeWlZc19SNFotQWdhTEc5T0xvVm5VQkF3WkJaLVk3MURXY0tHZlNhbWt4RW01TUhueHdoQXhzZlNIUFRJMkRiQTRDSFhM?oc=5",
-      "time": "12/28 19:12",
-      "ts": 1798452722.0,
-      "title_en": "The Stock Market Just Did Something for Only the 5th Time in 40 Years. History Says This Will Happen in 2027."
-    },
-    {
       "market": "KR",
       "title": "이오플로우, 20억 규모 CB 추가 발행…美 소송 이기고도 재기 난항",
       "source": "네이버·이데일리",
@@ -2514,7 +2555,7 @@
     },
     {
       "market": "US",
-      "title": "US stock bull market under pressure as 2027 kicks off",
+      "title": "2027년이 시작되면서 미국 주식 강세장이 압박을 받고 있습니다.",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
       "time": "12/28 19:01",
@@ -2546,14 +2587,6 @@
       "ts": 1798450168.0
     },
     {
-      "market": "KR",
-      "title": "몸집 줄어든 ETF, 39개 문 닫았다…대형사 쏠림은 여전",
-      "source": "네이버·디지털타임스",
-      "link": "https://n.news.naver.com/mnews/article/029/0003066665",
-      "time": "12/28 18:28",
-      "ts": 1798450120.0
-    },
-    {
       "title": "이란 “제재 문제 다루지 않으면 미국과의 직접 협상 무의미”",
       "time": "12/28 18:20",
       "market": "US",
@@ -2575,38 +2608,6 @@
       "market": "US",
       "source": "세이브티커·SAVE PICK",
       "ts": 1798448820,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "트럼프 “쿠바 공격에 지상군 투입 안 해”",
-      "time": "12/28 17:59",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798448400,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "트럼프 “쿠바 공습 수 시간 전 지도부에 사전 통보”",
-      "time": "12/28 17:54",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798448100,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "트럼프 “쿠바에 정밀유도폭탄 32발 투하…루비오, 쿠바 지도부와 직접 대화 중”",
-      "time": "12/28 17:49",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798447800,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "title": "유가, 중동 긴장·미국의 쿠바 공습에도 보합세",
-      "time": "12/28 17:47",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798447680,
       "link": "https://www.saveticker.com/news?label_group=2"
     }
   ],
@@ -6444,16 +6445,16 @@
       {
         "t": "12/28 22:00",
         "o": 28014.5,
-        "h": 28032.5,
+        "h": 28082.0,
         "l": 27981.0,
-        "c": 28030.25
+        "c": 28061.0
       },
       {
-        "t": "12/28 22:23",
-        "o": 28030.25,
-        "h": 28030.25,
-        "l": 28030.25,
-        "c": 28030.25
+        "t": "12/28 22:53",
+        "o": 28055.25,
+        "h": 28055.25,
+        "l": 28055.25,
+        "c": 28055.25
       }
     ],
     "ES=F": [
@@ -6698,16 +6699,16 @@
       {
         "t": "12/28 22:00",
         "o": 7453.5,
-        "h": 7454.0,
+        "h": 7458.5,
         "l": 7447.25,
-        "c": 7452.75
+        "c": 7457.25
       },
       {
-        "t": "12/28 22:23",
-        "o": 7452.75,
-        "h": 7452.75,
-        "l": 7452.75,
-        "c": 7452.75
+        "t": "12/28 22:53",
+        "o": 7456.0,
+        "h": 7456.0,
+        "l": 7456.0,
+        "c": 7456.0
       }
     ],
     "^KS11": [
@@ -7744,5 +7745,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 22:33"
+  "updated": "12/28 23:03"
 }
