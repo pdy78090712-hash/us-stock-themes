@@ -34,8 +34,8 @@
       "name": "☀️ 코스피200 주간선물",
       "market": "KR",
       "price": 778.7,
-      "chg_1d": -2.27,
-      "chg_5d": -2.27,
+      "chg_1d": 0.0,
+      "chg_5d": 0.0,
       "dd_52w": null
     },
     {
@@ -72,7 +72,7 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1338.04,
+      "price": 1338.01,
       "chg_1d": 0.13,
       "chg_5d": 0.49,
       "high_52w": 1587.7,
@@ -82,28 +82,28 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7482.0,
-      "chg_1d": -0.16,
-      "chg_5d": 1.33,
+      "price": 7484.5,
+      "chg_1d": -0.13,
+      "chg_5d": 1.37,
       "high_52w": 7897.5,
-      "dd_52w": -5.3
+      "dd_52w": -5.2
     },
     {
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28201.0,
-      "chg_1d": -0.25,
-      "chg_5d": 1.39,
+      "price": 28225.5,
+      "chg_1d": -0.17,
+      "chg_5d": 1.48,
       "high_52w": 31616.5,
-      "dd_52w": -10.8
+      "dd_52w": -10.7
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50868.0,
-      "chg_1d": -0.02,
+      "price": 50864.0,
+      "chg_1d": -0.03,
       "chg_5d": 1.38,
       "high_52w": 54884.0,
       "dd_52w": -7.3
@@ -2366,6 +2366,86 @@
   "news": [
     {
       "market": "KR",
+      "title": "✅ 삼성E&A, 안정적 수주와 현금흐름…목표가↑-신한",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/130031",
+      "time": "12/29 08:32",
+      "ts": 1798500767.0
+    },
+    {
+      "market": "KR",
+      "title": "✅ 현대모비스·트랜시스 새 수장, CES서 첫 행보…로봇·전동화 고객 넓힌다",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/130030",
+      "time": "12/29 08:31",
+      "ts": 1798500699.0
+    },
+    {
+      "market": "KR",
+      "title": "[교보증권 IT 최보영] * 삼성전자(005930) 4Q26 Preview 눈높이를 낮춰도 역대 최대 실적 - 삼성전자의 4Q26 연결 매출액은 212.7조원(Y…",
+      "source": "텔레그램·여의도스토리",
+      "link": "https://t.me/YeouidoStory2/121725",
+      "time": "12/29 08:22",
+      "ts": 1798500140.0
+    },
+    {
+      "market": "KR",
+      "title": ">>하나 광모듈 가격 상승…고급 DSP 공급 부족이 핵심 병목 •광모듈 업계의 수급 불균형으로 현물 가격이 상승하고 있음. 800G 제품 가격이 오르고 있으며, …",
+      "source": "텔레그램·여의도스토리",
+      "link": "https://t.me/YeouidoStory2/121724",
+      "time": "12/29 08:21",
+      "ts": 1798500097.0
+    },
+    {
+      "market": "KR",
+      "title": "SK스퀘어 목표가 228만→130만원…“주가 하락은 과도”",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006432002",
+      "time": "12/29 08:17",
+      "ts": 1798499832.0
+    },
+    {
+      "title": "(카더라) SK하이닉스, 2027년 3D 적층 D램 시제품 출시 목표",
+      "time": "12/29 08:11",
+      "market": "KR",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798499504,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "🌅 12월 29일 (화) 오전 7시 증시 브리핑 ━━━━━━━━━━━━━━━━━━ 📌 데이터 기준: 국내 12/28(월) 마감 · 미국 12/28(월) 마감 ━━…",
+      "source": "텔레그램·번개맞은뉴스",
+      "link": "https://t.me/stock_messenger/35791",
+      "time": "12/29 08:10",
+      "ts": 1798499413.0
+    },
+    {
+      "market": "KR",
+      "title": "열달새 200조 늘어 국내 수탁고 1700조…초고령사회에 '신탁 대전'[신탁의 세계]②",
+      "source": "네이버·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861766",
+      "time": "12/29 08:10",
+      "ts": 1798499400.0
+    },
+    {
+      "title": "[정정] 플렉스 분사 기업 액시엄 솔루션스, S&P 500 편입",
+      "time": "12/29 08:08",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798499324,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "기술주 약세·美 쿠바공습에 뉴욕증시 하락[뉴스새벽배송]",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431993",
+      "time": "12/29 08:04",
+      "ts": 1798499055.0
+    },
+    {
+      "market": "KR",
       "title": "[신한투자증권 방위산업 이동헌, 이지한] 방위산업 - 쿠바 아바나 타격, 지정학 리스크 재부각 ▶️ 신한생각: 미 당국 발표 기준, 드론·미사일 시설 겨냥 - 1…",
       "source": "텔레그램·여의도스토리",
       "link": "https://t.me/YeouidoStory2/121719",
@@ -2382,11 +2462,27 @@
     },
     {
       "market": "KR",
+      "title": "인내심 다한 가치투자 명가들…신영·VIP, '주주행동' 채비[신도리코 밸류업]",
+      "source": "네이버·블로터",
+      "link": "https://n.news.naver.com/mnews/article/293/0000095516",
+      "time": "12/29 08:00",
+      "ts": 1798498816.0
+    },
+    {
+      "market": "KR",
       "title": "✅ “미중 휴머노이드 싸움은 한국에 기회...산업 AI로 승부해야”[김창영의 실리콘밸리 룩]",
       "source": "텔레그램·주식 급등일보",
       "link": "https://t.me/FastStockNews/130026",
       "time": "12/29 07:52",
       "ts": 1798498325.0
+    },
+    {
+      "market": "KR",
+      "title": "“코스피 46% 오른다”…목표치 9000→7500 낮췄지만 낙관하는 이유",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431983",
+      "time": "12/29 07:50",
+      "ts": 1798498213.0
     },
     {
       "market": "KR",
@@ -2452,6 +2548,14 @@
       "link": "https://t.me/FastStockNews/130023",
       "time": "12/29 07:27",
       "ts": 1798496857.0
+    },
+    {
+      "market": "KR",
+      "title": "얼어붙은 내 주식에 언제 볕 들까…리더스인덱스, “코스피 7764까지 올라야 본전”",
+      "source": "경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wczBpUkx4RkItYll1QzBrWmFwTjJabFlsT09wTWVVc1VDbVdGY3RtRkJNb0tDazZWU1UzMXlFejc3NnFIN1RraGVVWWtLQWhOWFdGaWRtMzNFZ9IBX0FVX3lxTE5ZQ3ZaR3g2bFVUZEFJWGZhMFNYSzRSUDVTUGxZZ3NnNE9tSC1kbWpwQ3ZaSEFWOER3N3NnZmR6R1Vhc3dIelJtSXNvTDU2X0dOS3FaZUh5SnhrdVZwU19B?oc=5",
+      "time": "12/29 07:27",
+      "ts": 1798496820.0
     },
     {
       "market": "KR",
@@ -2894,6 +2998,15 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuU1QwZGFxMlh3VXlGcG9XS2s3Z205TEVFSkVPb2JEdVVnQlVPOXJiMGRTX2RTMWhPWjNZNmplVUpZaHcxRHVzY2dLTXB4OW5Lb1pmRFltSzhwVVnSAWBBVV95cUxNR3U3Z2FBM2ZVckFXZ01yWllEVW1YYUt6bXRDSk44c0tPMW16aE0zSHlvME9ZdGYzdTZvUENFQjlBOENPLVBObFhYa0M1QkVxOEtlYmR6TGFpcEtVSXNSQlo?oc=5",
       "time": "12/28 23:55",
       "ts": 1798469731.0
+    },
+    {
+      "market": "US",
+      "title": "오늘의 주식 시장: 오프닝 벨에서 다우, S&P 500, 나스닥에 초점을 맞췄습니다.",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd29RenY5cHdZVEQyT2xwT2QtR0hpck55TmxyRXhZdUc5bjV5Sy02UFB5OXAtU2p3d0Iyb0o3ZWkzVXZlLUdnXzRPRVUzM1VQS1EteGJfZmU5NWEwV0pvaktMR1U0Q09OUFBhVnFMcDlXcERxcmFFX0M4MVFJUHRCMVBVdk0waDhYSHhYMjI0ZWlWT1U?oc=5",
+      "time": "12/28 23:33",
+      "ts": 1798468411.0,
+      "title_en": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
     },
     {
       "market": "US",
@@ -9749,13 +9862,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/24 06:00",
-        "o": 28143.5,
-        "h": 28205.0,
-        "l": 28139.5,
-        "c": 28198.5
-      },
-      {
         "t": "12/24 08:00",
         "o": 28218.0,
         "h": 28257.25,
@@ -9994,21 +10100,21 @@
         "c": 28201.0
       },
       {
-        "t": "12/29 06:59",
-        "o": 28201.0,
-        "h": 28201.0,
-        "l": 28201.0,
-        "c": 28201.0
+        "t": "12/29 08:00",
+        "o": 28211.0,
+        "h": 28233.0,
+        "l": 28158.5,
+        "c": 28225.25
+      },
+      {
+        "t": "12/29 08:23",
+        "o": 28226.75,
+        "h": 28226.75,
+        "l": 28226.75,
+        "c": 28226.75
       }
     ],
     "ES=F": [
-      {
-        "t": "12/24 06:00",
-        "o": 7442.25,
-        "h": 7455.0,
-        "l": 7441.75,
-        "c": 7453.25
-      },
       {
         "t": "12/24 08:00",
         "o": 7454.25,
@@ -10248,11 +10354,18 @@
         "c": 7482.0
       },
       {
-        "t": "12/29 06:59",
-        "o": 7482.0,
-        "h": 7482.0,
-        "l": 7482.0,
-        "c": 7482.0
+        "t": "12/29 08:00",
+        "o": 7483.0,
+        "h": 7485.5,
+        "l": 7477.0,
+        "c": 7484.5
+      },
+      {
+        "t": "12/29 08:23",
+        "o": 7484.75,
+        "h": 7484.75,
+        "l": 7484.75,
+        "c": 7484.75
       }
     ],
     "^KS11": [
@@ -11282,5 +11395,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/29 08:03"
+  "updated": "12/29 08:33"
 }
