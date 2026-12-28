@@ -24,9 +24,9 @@
       "symbol": "KOSPI_NIGHT",
       "name": "🌙 코스피200 야간선물",
       "market": "KR",
-      "price": 776.55,
-      "chg_1d": -0.28,
-      "chg_5d": -0.28,
+      "price": 777.25,
+      "chg_1d": -0.19,
+      "chg_5d": -0.19,
       "dd_52w": null
     },
     {
@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1339.41,
-      "chg_1d": 0.24,
-      "chg_5d": 0.59,
+      "price": 1339.25,
+      "chg_1d": 0.22,
+      "chg_5d": 0.58,
       "high_52w": 1587.7,
       "dd_52w": -15.6
     },
@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7456.25,
-      "chg_1d": -0.51,
-      "chg_5d": 0.99,
+      "price": 7453.25,
+      "chg_1d": -0.55,
+      "chg_5d": 0.94,
       "high_52w": 7897.5,
       "dd_52w": -5.6
     },
@@ -92,19 +92,19 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27989.25,
-      "chg_1d": -1.0,
-      "chg_5d": 0.63,
+      "price": 27998.25,
+      "chg_1d": -0.97,
+      "chg_5d": 0.66,
       "high_52w": 31616.5,
-      "dd_52w": -11.5
+      "dd_52w": -11.4
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50738.0,
-      "chg_1d": -0.28,
-      "chg_5d": 1.12,
+      "price": 50687.0,
+      "chg_1d": -0.38,
+      "chg_5d": 1.02,
       "high_52w": 54884.0,
       "dd_52w": -7.6
     }
@@ -2365,6 +2365,39 @@
   ],
   "news": [
     {
+      "title": "쿠바 대통령 “확전 막기 위해 최선 다하겠지만 자위권은 포기 안 해”",
+      "time": "12/28 20:21",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798456860,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "title": "중국, 미국의 쿠바 공격 강력 규탄…“즉각 군사행동 중단하라”",
+      "time": "12/28 20:08",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798456080,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "37만전자 기대했는데 어쩌나…보고서 한 장에 개미들 '술렁' [종목+]",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005370667",
+      "time": "12/28 20:01",
+      "ts": 1798455667.0
+    },
+    {
+      "market": "US",
+      "title": "미국 주식은 2026년에 실적 호황을 누렸습니다. 다음은 무엇일까요?",
+      "source": "Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDI1OGtUSzlvbC12cE5fVEtmLXpHaU02cHN2WEhfeXZuMjQ5eTBCQUktLVdLSXQ2NDJyX0k0RTlSNHJycWlOOFNjMC1DV0tvbUszVkxBTnhQaWwxTU5RN3lCb1NQdS1iWDJ3MEZEbGxhRTJpSHZfaEtRcDVIWTluWmoydlFCdWFvT2NObFBIc1dXQQ?oc=5",
+      "time": "12/28 20:00",
+      "ts": 1798455600.0,
+      "title_en": "US Stocks Rode an Earnings Boom in 2026. What’s Next?"
+    },
+    {
       "market": "KR",
       "title": "상추 한 봉지 4천 원 오이 1개 2천 원…연말이라지만 채솟값 너무 심한데",
       "source": "네이버·MBN",
@@ -2379,14 +2412,6 @@
       "link": "https://n.news.naver.com/mnews/article/016/0002742504",
       "time": "12/28 19:41",
       "ts": 1798454467.0
-    },
-    {
-      "market": "KR",
-      "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락",
-      "source": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LT1RpWXBjWlYwRUVrZEgxVTNZYklxWk5WbUdtYVZER0pIRXhpa1M3SVd2NVh5MHJtb2EtZk95dlNNMU1raTJKLWRENUpkRGtoRUJRN0lUSzlLakFiRnFYa1dkMzRTTEVDOXRNNUNxLUw?oc=5",
-      "time": "12/28 19:37",
-      "ts": 1798454257.0
     },
     {
       "title": "쿠바 외교부 “미국의 공격은 명백한 국제법 위반”",
@@ -2529,14 +2554,6 @@
       "link": "https://www.saveticker.com/news?label_group=2"
     },
     {
-      "market": "KR",
-      "title": "'파죽지세' 안랩, 시총 100위 진입",
-      "source": "네이버·한국경제",
-      "link": "https://n.news.naver.com/mnews/article/015/0005370583",
-      "time": "12/28 18:05",
-      "ts": 1798448715.0
-    },
-    {
       "title": "트럼프 “쿠바 공격에 지상군 투입 안 해”",
       "time": "12/28 17:59",
       "market": "US",
@@ -2590,22 +2607,6 @@
       "market": "US",
       "source": "세이브티커·SAVE PICK",
       "ts": 1798447140,
-      "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "market": "KR",
-      "title": "싱가포르, '엔비디아 반도체 밀수 의혹' 관련 메가스피드 최초 기소",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13bFE5S18tbEpGajJ0Q0MySFhQYXhlLV84YlJNNTNQVloyY0ZsTUMxY1JSY0lKUWNfaUFhUC1hVDhnM3dGSW5XQnRYVlZFYkhfemVJNkxrbS1zeFhuUFHSAWNBVV95cUxOX1dPQ1lqN0FEM2ZERkNLVmt4V0hSOGVKV3V1U0NSQkpFU2dYenBLcFYybFlMRFZqZGJURVBkTU15cnFsNXBTZHNlX2VpWEdkeGx4b3lTLUZpeGJJaTdNQXllN0E?oc=5",
-      "time": "12/28 17:33",
-      "ts": 1798446784.0
-    },
-    {
-      "title": "(카더라) 미국, 쿠바 당국과 접촉 중",
-      "time": "12/28 17:29",
-      "market": "US",
-      "source": "세이브티커·SAVE PICK",
-      "ts": 1798446730,
       "link": "https://www.saveticker.com/news?label_group=2"
     }
   ],
@@ -6203,13 +6204,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/23 19:00",
-        "o": 27815.25,
-        "h": 27857.25,
-        "l": 27808.25,
-        "c": 27838.75
-      },
-      {
         "t": "12/23 20:00",
         "o": 27840.5,
         "h": 27854.75,
@@ -6445,24 +6439,24 @@
         "o": 27986.75,
         "h": 28021.5,
         "l": 27963.75,
-        "c": 27987.0
+        "c": 27999.75
       },
       {
-        "t": "12/28 19:53",
-        "o": 27989.0,
-        "h": 27989.0,
-        "l": 27989.0,
-        "c": 27989.0
+        "t": "12/28 20:00",
+        "o": 27997.5,
+        "h": 28038.75,
+        "l": 27993.5,
+        "c": 27998.0
+      },
+      {
+        "t": "12/28 20:23",
+        "o": 27998.25,
+        "h": 27998.25,
+        "l": 27998.25,
+        "c": 27998.25
       }
     ],
     "ES=F": [
-      {
-        "t": "12/23 19:00",
-        "o": 7389.5,
-        "h": 7396.75,
-        "l": 7388.75,
-        "c": 7394.25
-      },
       {
         "t": "12/23 20:00",
         "o": 7394.0,
@@ -6699,14 +6693,21 @@
         "o": 7456.25,
         "h": 7460.5,
         "l": 7453.0,
-        "c": 7455.75
+        "c": 7456.25
       },
       {
-        "t": "12/28 19:53",
+        "t": "12/28 20:00",
         "o": 7456.25,
-        "h": 7456.25,
-        "l": 7456.25,
-        "c": 7456.25
+        "h": 7461.25,
+        "l": 7453.25,
+        "c": 7454.0
+      },
+      {
+        "t": "12/28 20:23",
+        "o": 7453.25,
+        "h": 7453.25,
+        "l": 7453.25,
+        "c": 7453.25
       }
     ],
     "^KS11": [
@@ -7743,5 +7744,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/28 20:03"
+  "updated": "12/28 20:33"
 }
