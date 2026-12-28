@@ -42,7 +42,7 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "market": "US",
-      "price": 7418.95,
+      "price": 7418.97,
       "chg_1d": -0.16,
       "chg_5d": 1.61,
       "high_52w": 7844.52,
@@ -62,7 +62,7 @@
       "symbol": "^SOX",
       "name": "필라델피아 반도체",
       "market": "US",
-      "price": 9825.03,
+      "price": 9825.07,
       "chg_1d": 0.84,
       "chg_5d": -3.62,
       "high_52w": 14655.29,
@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1337.96,
-      "chg_1d": 0.13,
-      "chg_5d": 0.48,
+      "price": 1338.33,
+      "chg_1d": 0.16,
+      "chg_5d": 0.51,
       "high_52w": 1587.7,
       "dd_52w": -15.7
     },
@@ -82,31 +82,31 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7473.75,
-      "chg_1d": -0.27,
-      "chg_5d": 1.22,
+      "price": 7482.5,
+      "chg_1d": -0.16,
+      "chg_5d": 1.34,
       "high_52w": 7897.5,
-      "dd_52w": -5.4
+      "dd_52w": -5.3
     },
     {
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28146.5,
-      "chg_1d": -0.45,
-      "chg_5d": 1.19,
+      "price": 28202.75,
+      "chg_1d": -0.25,
+      "chg_5d": 1.4,
       "high_52w": 31616.5,
-      "dd_52w": -11.0
+      "dd_52w": -10.8
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50805.0,
-      "chg_1d": -0.15,
-      "chg_5d": 1.26,
+      "price": 50859.0,
+      "chg_1d": -0.04,
+      "chg_5d": 1.37,
       "high_52w": 54884.0,
-      "dd_52w": -7.4
+      "dd_52w": -7.3
     }
   ],
   "themes": [
@@ -2038,9 +2038,9 @@
         {
           "symbol": "TSM",
           "name": "TSMC",
-          "price": 348.07,
-          "chg_1d": -0.01,
-          "chg_5d": -1.97,
+          "price": 348.03,
+          "chg_1d": -0.02,
+          "chg_5d": -1.98,
           "high_52w": 487.47,
           "dd_52w": -28.6,
           "market": "US"
@@ -2056,9 +2056,9 @@
       "etfs": [
         {
           "symbol": "IGV",
-          "price": 104.29,
-          "chg_1d": -0.55,
-          "chg_5d": -0.13,
+          "price": 104.21,
+          "chg_1d": -0.63,
+          "chg_5d": -0.21,
           "high_52w": 113.7,
           "dd_52w": -8.3
         },
@@ -2105,9 +2105,9 @@
         {
           "symbol": "ORCL",
           "name": "오라클",
-          "price": 117.69,
-          "chg_1d": -1.96,
-          "chg_5d": -2.3,
+          "price": 117.53,
+          "chg_1d": -2.09,
+          "chg_5d": -2.43,
           "high_52w": 250.25,
           "dd_52w": -53.0,
           "market": "US"
@@ -2188,20 +2188,20 @@
         },
         {
           "symbol": "NLR",
-          "price": 85.05,
-          "chg_1d": -0.41,
-          "chg_5d": 0.9,
+          "price": 84.99,
+          "chg_1d": -0.48,
+          "chg_5d": 0.83,
           "high_52w": 165.21,
-          "dd_52w": -48.5
+          "dd_52w": -48.6
         }
       ],
       "stocks": [
         {
           "symbol": "VST",
           "name": "비스트라",
-          "price": 148.04,
-          "chg_1d": -0.47,
-          "chg_5d": 5.85,
+          "price": 147.99,
+          "chg_1d": -0.5,
+          "chg_5d": 5.81,
           "high_52w": 182.56,
           "dd_52w": -18.9,
           "market": "US"
@@ -2219,19 +2219,19 @@
         {
           "symbol": "OKLO",
           "name": "오클로",
-          "price": 20.42,
-          "chg_1d": -1.45,
-          "chg_5d": -6.72,
+          "price": 20.44,
+          "chg_1d": -1.35,
+          "chg_5d": -6.62,
           "high_52w": 115.72,
-          "dd_52w": -82.4,
+          "dd_52w": -82.3,
           "market": "US"
         },
         {
           "symbol": "VRT",
           "name": "버티브",
-          "price": 187.53,
-          "chg_1d": 1.07,
-          "chg_5d": -2.23,
+          "price": 187.58,
+          "chg_1d": 1.09,
+          "chg_5d": -2.21,
           "high_52w": 379.94,
           "dd_52w": -50.6,
           "market": "US"
@@ -2255,11 +2255,11 @@
         },
         {
           "symbol": "TCAI",
-          "price": 36.89,
-          "chg_1d": 0.24,
-          "chg_5d": -1.55,
+          "price": 36.69,
+          "chg_1d": -0.3,
+          "chg_5d": -2.08,
           "high_52w": 58.63,
-          "dd_52w": -37.1
+          "dd_52w": -37.4
         }
       ],
       "stocks": [
@@ -2312,9 +2312,9 @@
         },
         {
           "symbol": "XBI",
-          "price": 155.33,
-          "chg_1d": -1.15,
-          "chg_5d": -1.96,
+          "price": 155.3,
+          "chg_1d": -1.17,
+          "chg_5d": -1.98,
           "high_52w": 169.89,
           "dd_52w": -8.6
         }
@@ -2323,9 +2323,9 @@
         {
           "symbol": "IONQ",
           "name": "아이온큐",
-          "price": 29.55,
-          "chg_1d": -4.74,
-          "chg_5d": -19.53,
+          "price": 29.57,
+          "chg_1d": -4.67,
+          "chg_5d": -19.47,
           "high_52w": 73.65,
           "dd_52w": -59.9,
           "market": "US"
@@ -2365,6 +2365,31 @@
   ],
   "news": [
     {
+      "market": "KR",
+      "title": "코스피에 삼전닉스 빼면 뭐가 남죠?…“대만의 호국신산은 여럿입니다”",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GcWxNRTRfei1xTkpzOGFIYVpHYXA3WnVWai1UY2YyYm93cFdnd3hYWER4b0dYTEJGU0FLQ0pjbUlDcTBaU2NUU0M5OFRtQmp2VFE?oc=5",
+      "time": "12/29 06:11",
+      "ts": 1798492261.0
+    },
+    {
+      "market": "US",
+      "title": "US stocks slip following US strikes on Cuba, pullback in big tech stocks",
+      "source": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
+      "time": "12/29 06:10",
+      "ts": 1798492200.0,
+      "title_en": "US stocks slip following US strikes on Cuba, pullback in big tech stocks"
+    },
+    {
+      "market": "KR",
+      "title": "이차전지 열풍 올라탔다 발 묶인 투자자들… CB 재발행·풋옵션·고발 ‘각자도생’",
+      "source": "네이버·조선비즈",
+      "link": "https://n.news.naver.com/mnews/article/366/0001214479",
+      "time": "12/29 06:02",
+      "ts": 1798491730.0
+    },
+    {
       "market": "US",
       "title": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
       "source": "Reuters",
@@ -2372,6 +2397,54 @@
       "time": "12/29 06:01",
       "ts": 1798491709.0,
       "title_en": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite"
+    },
+    {
+      "market": "KR",
+      "title": "양자컴이 암호 풀면 비트코인 545만개 ‘위험권’…“내년이 코인 보안 최대 고비” [크립토360]",
+      "source": "네이버·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002742561",
+      "time": "12/29 06:01",
+      "ts": 1798491689.0
+    },
+    {
+      "market": "KR",
+      "title": "자사주 매입 한도 풀어도 잠잠… 주주환원 확대 열쇠는 ‘세금’",
+      "source": "네이버·조선비즈",
+      "link": "https://n.news.naver.com/mnews/article/366/0001214468",
+      "time": "12/29 06:01",
+      "ts": 1798491678.0
+    },
+    {
+      "market": "KR",
+      "title": "코스피 7,764 돼야 개미 본전…고점매수에 29조원 손실 추정",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yU0Rqak43Q3BlMVJOR1ZiWGZmWEQ2SGlDbXZ4cFN3MHB3LWd5NFo3OE1aNExQcEhkb0pFRUotSWh4azQxeG9KZXV0MkRvNWdVQS1paFU2S19wZ1nSAWBBVV95cUxQQnRmeEJVWXM2V3J1TWZwdFVTSWRYaHNjQmZicVQ2NHVtUklRY1hQR09hcEFueV96NmtqdEd2d0pIMjItNTkyQTRiVU1BT3VZU1lBeWwxSC1jek5CbWlNVnk?oc=5",
+      "time": "12/29 06:00",
+      "ts": 1798491604.0
+    },
+    {
+      "market": "KR",
+      "title": "\"연말 증시 지루해도 참아야\"…13년 중 11번 통했던 새해 '반등 공식'",
+      "source": "네이버·뉴스1",
+      "link": "https://n.news.naver.com/mnews/article/421/0009369091",
+      "time": "12/29 06:00",
+      "ts": 1798491600.0
+    },
+    {
+      "market": "KR",
+      "title": "코스피보다 잘나간다더니…거래 끊긴 '좀비 ETF' 수십개",
+      "source": "네이버·머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005461159",
+      "time": "12/29 06:00",
+      "ts": 1798491600.0
+    },
+    {
+      "market": "KR",
+      "title": "올해 증시 폐장 D-1…코스피 시총 10위권 얼마나 바꼈나",
+      "source": "네이버·뉴시스",
+      "link": "https://n.news.naver.com/mnews/article/003/0014411098",
+      "time": "12/29 06:00",
+      "ts": 1798491600.0
     },
     {
       "market": "KR",
@@ -9557,13 +9630,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/24 05:00",
-        "o": 28057.75,
-        "h": 28165.75,
-        "l": 28053.75,
-        "c": 28142.5
-      },
-      {
         "t": "12/24 06:00",
         "o": 28143.5,
         "h": 28205.0,
@@ -9797,26 +9863,26 @@
       {
         "t": "12/29 05:00",
         "o": 28140.0,
-        "h": 28183.75,
+        "h": 28216.75,
         "l": 28115.5,
-        "c": 28143.5
+        "c": 28186.5
       },
       {
-        "t": "12/29 05:53",
-        "o": 28146.0,
-        "h": 28146.0,
-        "l": 28146.0,
-        "c": 28146.0
+        "t": "12/29 06:00",
+        "o": 28186.5,
+        "h": 28211.0,
+        "l": 28172.0,
+        "c": 28197.0
+      },
+      {
+        "t": "12/29 06:06",
+        "o": 28202.75,
+        "h": 28202.75,
+        "l": 28202.75,
+        "c": 28202.75
       }
     ],
     "ES=F": [
-      {
-        "t": "12/24 05:00",
-        "o": 7427.5,
-        "h": 7446.25,
-        "l": 7425.75,
-        "c": 7442.25
-      },
       {
         "t": "12/24 06:00",
         "o": 7442.25,
@@ -10053,14 +10119,21 @@
         "o": 7478.0,
         "h": 7485.5,
         "l": 7471.0,
-        "c": 7473.0
+        "c": 7481.25
       },
       {
-        "t": "12/29 05:53",
-        "o": 7473.75,
-        "h": 7473.75,
-        "l": 7473.75,
-        "c": 7473.75
+        "t": "12/29 06:00",
+        "o": 7481.5,
+        "h": 7483.75,
+        "l": 7478.5,
+        "c": 7482.0
+      },
+      {
+        "t": "12/29 06:06",
+        "o": 7482.5,
+        "h": 7482.5,
+        "l": 7482.5,
+        "c": 7482.5
       }
     ],
     "^KS11": [
@@ -11090,5 +11163,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/29 06:03"
+  "updated": "12/29 06:16"
 }
