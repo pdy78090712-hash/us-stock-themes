@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1338.85,
-      "chg_1d": 0.19,
-      "chg_5d": 0.55,
+      "price": 1338.57,
+      "chg_1d": 0.17,
+      "chg_5d": 0.53,
       "high_52w": 1587.7,
       "dd_52w": -15.7
     },
@@ -92,7 +92,7 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28202.0,
+      "price": 28201.0,
       "chg_1d": -0.25,
       "chg_5d": 1.39,
       "high_52w": 31616.5,
@@ -2366,6 +2366,110 @@
   "news": [
     {
       "market": "KR",
+      "title": "✅ 뉴욕증시, 미국 쿠바 공습 여파에 하락 마감",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/130023",
+      "time": "12/29 07:27",
+      "ts": 1798496857.0
+    },
+    {
+      "market": "KR",
+      "title": "✅ 뉴욕증시, 미국 쿠바 공습 여파에 하락 마감 sid=104",
+      "source": "텔레그램·주식 급등일보",
+      "link": "https://t.me/FastStockNews/130022",
+      "time": "12/29 07:26",
+      "ts": 1798496794.0
+    },
+    {
+      "title": "플랙스, S&P500 편입 예정",
+      "time": "12/29 07:17",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798496283,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "title": "아이온큐, S&P 미드캡 400 편입 예정",
+      "time": "12/29 07:17",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798496282,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "3000스닥 간다더니 성적 ‘낙제점’…코스닥이 남긴 숙제[격변 2026]",
+      "source": "네이버·데일리안",
+      "link": "https://n.news.naver.com/mnews/article/119/0003171490",
+      "time": "12/29 07:08",
+      "ts": 1798495693.0
+    },
+    {
+      "market": "KR",
+      "title": "[2027 산업전망①] 반도체, 메모리만 2조달러 …'피크' 우려는 여전",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wQmJQVmxwUHhkVmd3bTNfb1pZMFF4T1E3aTczUVgzWGZqMzVOOERfQ05HRkpWNnZaTzhseG5OdWRwcWFjcTZmQ0dEV3psOGNlVGRzSWt5RUtHbUplREx4Tnh3MmszVjRqTG9YR1d6Q28?oc=5",
+      "time": "12/29 07:07",
+      "ts": 1798495659.0
+    },
+    {
+      "market": "KR",
+      "title": "美 쿠바 공습·대중 반도체 규제에 기술주 약세…나스닥 0.38%↓ [뉴욕증시 브리핑]",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005370732",
+      "time": "12/29 07:04",
+      "ts": 1798495456.0
+    },
+    {
+      "market": "KR",
+      "title": "배당락 맞은 증시… 반도체株 변수, 메모리 고점론·삼성전자 주주환원[투자노트]",
+      "source": "네이버·조선비즈",
+      "link": "https://n.news.naver.com/mnews/article/366/0001214483",
+      "time": "12/29 07:01",
+      "ts": 1798495271.0
+    },
+    {
+      "market": "KR",
+      "title": "새해 첫주부터 AA급 공모채 러시…대기업·증권사 최대 6조 육박",
+      "source": "네이버·연합뉴스",
+      "link": "https://n.news.naver.com/mnews/article/001/0016524505",
+      "time": "12/29 07:00",
+      "ts": 1798495203.0
+    },
+    {
+      "market": "KR",
+      "title": "실적 우려에 꺾인 현대차…반등 열쇠는 '로봇·SDV'",
+      "source": "네이버·뉴시스",
+      "link": "https://n.news.naver.com/mnews/article/003/0014411144",
+      "time": "12/29 07:00",
+      "ts": 1798495200.0
+    },
+    {
+      "market": "KR",
+      "title": "엔화도 달러도 예금 잔액 '쑥'…환율 '극과 극' 전망 속 코스피 운명은 [분석+]",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005370725",
+      "time": "12/29 06:59",
+      "ts": 1798495154.0
+    },
+    {
+      "market": "KR",
+      "title": "'8000피까지 언제 기다리나'…29조 물린 개미들 '피눈물'",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005370723",
+      "time": "12/29 06:58",
+      "ts": 1798495096.0
+    },
+    {
+      "market": "KR",
+      "title": "中 반도체 규제·쿠바 공습에 뉴욕증시 ↓…AI 투자 불안 확산[월스트리트in]",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006431971",
+      "time": "12/29 06:53",
+      "ts": 1798494788.0
+    },
+    {
+      "market": "KR",
       "title": "“스페이스X, 엔비디아 특별 대우 파트너사”…반도체 우선 공급·가격 할인 - [MUST KNOW5]",
       "source": "네이버·이데일리",
       "link": "https://n.news.naver.com/mnews/article/018/0006431969",
@@ -2428,6 +2532,15 @@
       "time": "12/29 06:28",
       "ts": 1798493280.0,
       "title_en": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks"
+    },
+    {
+      "market": "US",
+      "title": "쿠바 공격으로 위험 선호도가 약화되면서 월가는 하락세로 마감",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+      "time": "12/29 06:26",
+      "ts": 1798493198.0,
+      "title_en": "Wall Street ends lower as Cuba attack dampens risk appetite"
     },
     {
       "market": "US",
@@ -2512,6 +2625,14 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yU0Rqak43Q3BlMVJOR1ZiWGZmWEQ2SGlDbXZ4cFN3MHB3LWd5NFo3OE1aNExQcEhkb0pFRUotSWh4azQxeG9KZXV0MkRvNWdVQS1paFU2S19wZ1nSAWBBVV95cUxQQnRmeEJVWXM2V3J1TWZwdFVTSWRYaHNjQmZicVQ2NHVtUklRY1hQR09hcEFueV96NmtqdEd2d0pIMjItNTkyQTRiVU1BT3VZU1lBeWwxSC1jek5CbWlNVnk?oc=5",
       "time": "12/29 06:00",
       "ts": 1798491604.0
+    },
+    {
+      "market": "KR",
+      "title": "삼성전자·SK하이닉스, 호남 반도체 입주협약 내달 7일 추진",
+      "source": "아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zcjJRT0NSYUtMVl9ZODdVdURwMFplZGZzUmhxNW1CVmFQUmhndF9TczNsY0pwOVdFb2Q2dlozNmNkZnJMZ05DR2Etdw?oc=5",
+      "time": "12/29 06:00",
+      "ts": 1798491600.0
     },
     {
       "market": "KR",
@@ -9773,14 +9894,14 @@
         "o": 28186.5,
         "h": 28211.0,
         "l": 28172.0,
-        "c": 28202.75
+        "c": 28201.0
       },
       {
-        "t": "12/29 06:54",
-        "o": 28202.0,
-        "h": 28202.0,
-        "l": 28202.0,
-        "c": 28202.0
+        "t": "12/29 06:59",
+        "o": 28201.0,
+        "h": 28201.0,
+        "l": 28201.0,
+        "c": 28201.0
       }
     ],
     "ES=F": [
@@ -10027,10 +10148,10 @@
         "o": 7481.5,
         "h": 7484.75,
         "l": 7478.5,
-        "c": 7482.25
+        "c": 7482.0
       },
       {
-        "t": "12/29 06:54",
+        "t": "12/29 06:59",
         "o": 7482.0,
         "h": 7482.0,
         "l": 7482.0,
@@ -11064,5 +11185,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/29 07:04"
+  "updated": "12/29 07:34"
 }
