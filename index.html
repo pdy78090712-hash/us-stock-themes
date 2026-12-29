@@ -432,6 +432,10 @@
   .cl-af-name { font-weight: 800; }
   .cl-af-name small { font-size: 11.5px; color: var(--sub); font-weight: 600; margin-left: 3px; }
   .cl-af-row .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .cl-af-summary { font-size: 15.5px; line-height: 1.65; color: #374151; margin-top: 8px; font-weight: 600; }
+  .cl-af-reason { grid-column: 1 / -1; font-size: 13px; line-height: 1.5; color: #374151; margin-top: 3px; }
+  .cl-go-af { display: block; width: 100%; min-height: 44px; margin-top: 10px; border: none; border-radius: 10px; background: #111827; color: #fff; font-size: 15px; font-weight: 800; padding: 12px 14px; text-align: center; cursor: pointer; }
+  .cl-go-af:active { opacity: 0.8; }
   .cl-note { font-size: 12.5px; color: var(--sub); line-height: 1.55; margin: 8px 2px 0; }
   .cl-alert { padding: 9px 0; border-top: 1px solid var(--line); }
   .cl-alert:first-child { border-top: none; padding-top: 0; }
@@ -440,8 +444,8 @@
   .cl-alert.warn .cl-alert-group { border-left-color: #d97706; color: #92400e; }
   .cl-alert.info .cl-alert-group { border-left-color: #2563eb; color: #1d4ed8; }
   .cl-alert-items { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
-  .cl-alert-items a { text-decoration: none; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; font-size: 13px; font-weight: 700; }
-  .cl-alert-items a small { font-size: 11px; color: var(--sub); font-weight: 600; margin-left: 3px; }
+  .cl-alert-items a, .cl-alert-items span { text-decoration: none; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; font-size: 13px; font-weight: 700; }
+  .cl-alert-items a small, .cl-alert-items span small { font-size: 11px; color: var(--sub); font-weight: 600; margin-left: 3px; }
   @media (max-width: 640px) {
     .cl-idx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .cl-head { padding: 13px 14px; }
@@ -450,6 +454,7 @@
     .cl-summary li { font-size: 13.5px; }
     .cl-card { padding: 12px 12px; }
     .cl-af-row { grid-template-columns: minmax(84px, 1.2fr) 1fr 1fr 0.75fr; font-size: 13px; }
+    .cl-af-summary { font-size: 14px; }
   }
 </style>
 </head>
@@ -473,6 +478,7 @@
     <button class="m-tab" data-m="3GANG" onclick="setMarket('3GANG')">🎯 3강 타점</button>
     <button class="m-tab" data-m="RADAR" onclick="setMarket('RADAR')">📡 증시 레이더</button>
     <button class="m-tab" data-m="CLOSING" onclick="setMarket('CLOSING')">📋 시황정리</button>
+    <button class="m-tab" data-m="AFTER" onclick="setMarket('AFTER')">🌙 애프터마켓</button>
   </div>
 
   <div id="indices" class="indices"></div>
@@ -501,8 +507,10 @@ let activeChart = "KOSPI_FUT";
 let viewMode = "board";
 const CLOSING_URL = "./closing-reports.json";
 let closingDate = null;
+let aftermarketDate = null;
 let closingBusy = false, closingLoadedAt = 0;
 function setClosingDate(d) { closingDate = d; render(); }
+function setAftermarketDate(d) { aftermarketDate = d; render(); }
 function loadClosing(force) {
   if (closingBusy) return;
   const cur = state.closingReports;
@@ -514,7 +522,7 @@ function loadClosing(force) {
       if (d && Array.isArray(d.reports) && d.reports.length) {
         state.closingReports = d;
         closingLoadedAt = Date.now();
-        if (activeMarket === "CLOSING") render();
+        if (activeMarket === "CLOSING" || activeMarket === "AFTER") render();
       }
     })
     .catch(() => {})
@@ -596,7 +604,7 @@ function setMarket(m) {
   document.querySelectorAll(".m-tab").forEach(el => {
     el.classList.toggle("active", el.dataset.m === m);
   });
-  if (m === "CLOSING") loadClosing(false);
+  if (m === "CLOSING" || m === "AFTER") loadClosing(false);
   render();
 }
 
@@ -682,7 +690,7 @@ function selectCalDay(ymd) { calSelected = ymd; render(); }
 function renderChart() {
   const box = document.getElementById("chartBox");
   if (!box) return;
-  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "CLOSING") {
+  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") {
     box.style.display = "none";
     return;
   }
@@ -784,7 +792,7 @@ function renderSentBar() {
   const el = document.getElementById("sentBar");
   if (!el) return;
   const s = state.sentiment || {};
-  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "CLOSING") {
+  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") {
     el.innerHTML = "";
     return;
   }
@@ -883,18 +891,9 @@ function renderClosing(el) {
       <div class="cl-mover-reason">${m.reason}</div>
     </a>`;
 
-  const af = rep.aftermarket || {};
-  const afRows = (af.stocks || []).map(s => `<div class="cl-af-row">
-      <span class="cl-af-name">${s.name}<small>${s.code}</small></span>
-      <span class="num">${clFmt(s.close, 0)}원</span>
-      <span class="num">${clFmt(s.nxt, 0)}원</span>
-      <span class="num cl-chg ${cls(s.chg)}">${fmtPct(s.chg)}</span>
-    </div>`).join("");
-
-  const alerts = (rep.alerts || []).map(g => `<div class="cl-alert ${g.tone || ""}">
-      <div class="cl-alert-group">${g.group}</div>
-      <div class="cl-alert-items">${(g.items || []).map(it => `<a href="https://finance.naver.com/item/main.naver?code=${it.code}" target="_blank" rel="noopener">${it.name}<small>${it.code}</small></a>`).join("")}</div>
-    </div>`).join("");
+  const af = clAfObj(rep);
+  const hasAf = clHasAftermarket(rep);
+  const alerts = clAlertHtml(rep.alerts);
 
   const sources = (rep.sources || []).map(s => `<li>${s}</li>`).join("");
 
@@ -933,11 +932,9 @@ function renderClosing(el) {
       ${(rep.movers_down || []).map(moverRow).join("")}
     </div>
     <div class="cl-card">
-      <div class="cl-sec">🌙 NXT 애프터마켓 특징주 <small>${af.as_of || "17:00"} 기준 · KRX 종가 대비</small></div>
-      <div class="cl-note" style="margin-top:0;">${af.summary || ""}</div>
-      <div class="cl-af-row cl-af-head"><span>종목</span><span class="num">KRX 종가</span><span class="num">NXT</span><span class="num">대비</span></div>
-      ${afRows}
-      <div class="cl-note">${af.note || ""}</div>
+      <div class="cl-sec">🌙 애프터마켓 시황정리 <small>${hasAf && af.as_of ? af.as_of + " 기준" : ""}</small></div>
+      <div class="cl-note" style="margin-top:0;">${hasAf ? "NXT 애프터마켓(15:40~20:00) 거래 현황과 특징주는 🌙 애프터마켓 탭에 따로 정리했어요." : "이 날짜에는 아직 애프터마켓 시황정리가 없어요. NXT 애프터마켓(20:00 마감)이 끝나면 🌙 애프터마켓 탭에 올라와요."}</div>
+      <button class="cl-go-af" onclick="setMarket('AFTER')">🌙 애프터마켓 탭에서 보기 →</button>
     </div>
     <div class="cl-card">
       <div class="cl-sec">🚨 한국거래소 시장경보 <small>${rep.alerts_note || ""}</small></div>
@@ -947,6 +944,126 @@ function renderClosing(el) {
       <div class="cl-sec">📚 출처</div>
       <ul class="cl-summary" style="margin-top:0;">${sources}</ul>
     </div>`;
+}
+
+function clAfObj(rep) {
+  const a = rep && rep.aftermarket;
+  if (!a) return {};
+  if (typeof a === "string") return { summary: a };
+  return a;
+}
+function clHasAftermarket(rep) {
+  const a = clAfObj(rep);
+  return !!(a.headline || a.summary || a.note || (Array.isArray(a.stocks) && a.stocks.length) || a.marketAlerts || (Array.isArray(a.highlights) && a.highlights.length) || (Array.isArray(a.issues) && a.issues.length));
+}
+function clAlertHtml(groups) {
+  if (!groups) return "";
+  if (typeof groups === "string") return `<div class="cl-note" style="margin-top:0;">${groups}</div>`;
+  const list = Array.isArray(groups) ? groups : (Array.isArray(groups.groups) ? groups.groups : (Array.isArray(groups.items) ? [groups] : []));
+  const note = (!Array.isArray(groups) && groups.note) ? `<div class="cl-note" style="margin-top:0;">${groups.note}</div>` : "";
+  return note + list.map(g => {
+    if (typeof g === "string") return `<div class="cl-alert"><div class="cl-alert-group">${g}</div></div>`;
+    const items = (g.items || []).map(it => {
+      if (it && typeof it === "object" && it.code) return `<a href="https://finance.naver.com/item/main.naver?code=${it.code}" target="_blank" rel="noopener">${it.name || it.code}<small>${it.code}</small></a>`;
+      if (it && typeof it === "object") return `<span>${it.name || ""}</span>`;
+      return `<span>${it}</span>`;
+    }).join("");
+    return `<div class="cl-alert ${g.tone || ""}">
+      <div class="cl-alert-group">${g.group || g.title || ""}</div>
+      ${items ? `<div class="cl-alert-items">${items}</div>` : ""}
+    </div>`;
+  }).join("");
+}
+function clAfChg(s) {
+  const v = s && s.chg;
+  return (v === null || v === undefined || v === "") ? null : Number(v);
+}
+function clAfStockRow(s) {
+  const chg = clAfChg(s);
+  const close = (s.close === null || s.close === undefined) ? "-" : clFmt(s.close, 0) + "원";
+  const nxt = (s.nxt === null || s.nxt === undefined) ? "-" : clFmt(s.nxt, 0) + "원";
+  return `<div class="cl-af-row">
+      <span class="cl-af-name">${s.name || ""}${s.code ? `<small>${s.code}</small>` : ""}</span>
+      <span class="num">${close}</span>
+      <span class="num">${nxt}</span>
+      <span class="num cl-chg ${cls(chg)}">${fmtPct(chg)}</span>
+      ${s.reason ? `<div class="cl-af-reason">${s.reason}</div>` : ""}
+    </div>`;
+}
+function renderAftermarket(el) {
+  document.getElementById("indices").style.display = "none";
+  renderChart();
+  const wrap = state.closingReports || {};
+  const reports = Array.isArray(wrap.reports) ? wrap.reports : (Array.isArray(wrap) ? wrap : []);
+  const chipsEl = document.getElementById("chips");
+  if (!reports.length) {
+    chipsEl.innerHTML = "";
+    el.innerHTML = `<div class="empty">애프터마켓 시황정리를 불러오는 중이에요.</div>`;
+    if (!closingBusy) loadClosing(false);
+    return;
+  }
+  const afReports = reports.filter(clHasAftermarket);
+  if (!afReports.length) {
+    chipsEl.innerHTML = "";
+    el.innerHTML = `<div class="empty">아직 애프터마켓 시황정리가 없어요.<br>NXT 애프터마켓(20:00 마감)이 끝나면 이 탭에 올라와요.</div>`;
+    return;
+  }
+  const rep = afReports.find(r => r.date === aftermarketDate) || afReports[0];
+  chipsEl.innerHTML = afReports.map(r => `<button class="chip ${r.date === rep.date ? "active" : ""}" onclick="setAftermarketDate('${r.date}')">🌙 ${(r.date || "").slice(5).replace("-", "/")} (${r.weekday || ""})</button>`).join("");
+
+  const af = clAfObj(rep);
+  const afAsOf = af.as_of || (rep.as_of || "").replace(" KST", "") || "";
+  const summaryHtml = Array.isArray(af.summary)
+    ? `<ul class="cl-summary">${af.summary.map(s => `<li>${s}</li>`).join("")}</ul>`
+    : (af.summary ? `<div class="cl-af-summary">${af.summary}</div>` : "");
+
+  const stocks = Array.isArray(af.stocks) ? af.stocks : [];
+  const ups = [], downs = [], flats = [];
+  stocks.forEach(s => { const c = clAfChg(s); if (c > 0) ups.push(s); else if (c < 0) downs.push(s); else flats.push(s); });
+  ups.sort((a, b) => clAfChg(b) - clAfChg(a));
+  downs.sort((a, b) => clAfChg(a) - clAfChg(b));
+  const tableHead = `<div class="cl-af-row cl-af-head"><span>종목</span><span class="num">KRX 종가</span><span class="num">NXT</span><span class="num">대비</span></div>`;
+  const stockBlocks = [];
+  if (ups.length) stockBlocks.push(`<div class="cl-subsec">📈 상승 — NXT가 KRX 종가보다 높음 (${ups.length}종목)</div>${tableHead}${ups.map(clAfStockRow).join("")}`);
+  if (downs.length) stockBlocks.push(`<div class="cl-subsec">📉 하락 — NXT가 KRX 종가보다 낮음 (${downs.length}종목)</div>${tableHead}${downs.map(clAfStockRow).join("")}`);
+  if (flats.length) stockBlocks.push(`<div class="cl-subsec">➖ 보합 (${flats.length}종목)</div>${tableHead}${flats.map(clAfStockRow).join("")}`);
+
+  const highlights = Array.isArray(af.highlights) ? af.highlights : (Array.isArray(af.issues) ? af.issues : []);
+  const highlightsHtml = highlights.length ? `<div class="cl-card">
+      <div class="cl-sec">🔎 애프터마켓 관전 포인트</div>
+      ${highlights.map(h => typeof h === "string" ? `<div class="cl-issue"><div class="cl-issue-body">${h}</div></div>` : `<div class="cl-issue"><div class="cl-issue-title">${h.title || ""}</div><div class="cl-issue-body">${h.body || h.desc || ""}</div></div>`).join("")}
+    </div>` : "";
+
+  const mAlerts = af.marketAlerts || rep.marketAlerts || af.alerts || null;
+  const mAlertsHtml = mAlerts ? `<div class="cl-card">
+      <div class="cl-sec">🚨 애프터마켓 시장경보 <small>${af.alerts_note || rep.marketAlerts_note || ""}</small></div>
+      ${clAlertHtml(mAlerts)}
+    </div>` : "";
+
+  const sources = (rep.sources || []).map(s => `<li>${s}</li>`).join("");
+
+  el.innerHTML = `
+    <div class="cl-head">
+      <div class="cl-title">🌙 NXT 애프터마켓 시황정리<span class="cl-date-tag">${(rep.date || "").slice(5).replace("-", "/")} (${rep.weekday || ""})</span></div>
+      <div class="cl-sub">${afAsOf ? afAsOf + " 기준 · " : ""}NXT(넥스트레이드) 애프터마켓 15:40~20:00 · KRX 정규장 종가 대비</div>
+      ${af.headline ? `<div class="cl-headline">${af.headline}</div>` : ""}
+      ${summaryHtml}
+    </div>
+    ${(stocks.length || af.note) ? `<div class="cl-card">
+      ${stocks.length ? `<div class="cl-sec">🌙 애프터마켓 특징주 <small>${afAsOf ? afAsOf + " 기준 · " : ""}KRX 종가 대비 NXT 체결가 등락률</small></div>
+      ${stockBlocks.join("")}` : ""}
+      ${af.note ? `<div class="cl-note" style="margin-top:${stocks.length ? "10px" : "0"};">${af.note}</div>` : ""}
+    </div>` : ""}
+    ${highlightsHtml}
+    ${mAlertsHtml}
+    <div class="cl-card">
+      <div class="cl-note" style="margin-top:0;">정규장 시황(지수·수급·관전 포인트·테마·당일 특징주·시장경보)은 📋 시황정리 탭에 있어요.</div>
+      <button class="cl-go-af" onclick="setMarket('CLOSING')">📋 정규장 시황정리 보기 →</button>
+    </div>
+    ${sources ? `<div class="cl-card">
+      <div class="cl-sec">📚 출처</div>
+      <ul class="cl-summary" style="margin-top:0;">${sources}</ul>
+    </div>` : ""}`;
 }
 
 function render() {
@@ -960,7 +1077,7 @@ function render() {
   const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
   const themesEl = document.getElementById("themes");
   const swEl = document.querySelector(".search-wrap");
-  if (swEl) swEl.style.display = (activeMarket === "RADAR" || activeMarket === "CLOSING") ? "none" : "";
+  if (swEl) swEl.style.display = (activeMarket === "RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") ? "none" : "";
   renderSentBar();
 
   if (activeMarket === "RADAR") {
@@ -1030,6 +1147,11 @@ function render() {
 
   if (activeMarket === "CLOSING") {
     renderClosing(themesEl);
+    return;
+  }
+
+  if (activeMarket === "AFTER") {
+    renderAftermarket(themesEl);
     return;
   }
 
