@@ -24,9 +24,9 @@
       "symbol": "KOSPI_NIGHT",
       "name": "🌙 코스피200 야간선물",
       "market": "KR",
-      "price": 795.35,
-      "chg_1d": -0.88,
-      "chg_5d": -0.88,
+      "price": 795.7,
+      "chg_1d": -0.84,
+      "chg_5d": -0.84,
       "dd_52w": null
     },
     {
@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1331.18,
-      "chg_1d": -0.16,
-      "chg_5d": -0.39,
+      "price": 1330.86,
+      "chg_1d": -0.18,
+      "chg_5d": -0.41,
       "high_52w": 1587.7,
       "dd_52w": -16.2
     },
@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7470.5,
-      "chg_1d": -0.13,
-      "chg_5d": 0.39,
+      "price": 7474.5,
+      "chg_1d": -0.08,
+      "chg_5d": 0.44,
       "high_52w": 7897.5,
       "dd_52w": -5.4
     },
@@ -92,21 +92,21 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28083.0,
-      "chg_1d": -0.36,
-      "chg_5d": -0.21,
+      "price": 28112.5,
+      "chg_1d": -0.26,
+      "chg_5d": -0.11,
       "high_52w": 31616.5,
-      "dd_52w": -11.2
+      "dd_52w": -11.1
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50785.0,
-      "chg_1d": -0.11,
-      "chg_5d": 0.6,
+      "price": 50806.0,
+      "chg_1d": -0.07,
+      "chg_5d": 0.64,
       "high_52w": 54884.0,
-      "dd_52w": -7.5
+      "dd_52w": -7.4
     }
   ],
   "themes": [
@@ -2395,6 +2395,14 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
       "time": "12/29 20:23",
       "ts": 1798543431.0
+    },
+    {
+      "market": "KR",
+      "title": "삼전 개미들은 속타는데…여전히 '50만전자' 외친 이유는 [분석+]",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005371153",
+      "time": "12/29 20:01",
+      "ts": 1798542072.0
     },
     {
       "market": "KR",
@@ -5037,6 +5045,14 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuU1QwZGFxMlh3VXlGcG9XS2s3Z205TEVFSkVPb2JEdVVnQlVPOXJiMGRTX2RTMWhPWjNZNmplVUpZaHcxRHVzY2dLTXB4OW5Lb1pmRFltSzhwVVnSAWBBVV95cUxNR3U3Z2FBM2ZVckFXZ01yWllEVW1YYUt6bXRDSk44c0tPMW16aE0zSHlvME9ZdGYzdTZvUENFQjlBOENPLVBObFhYa0M1QkVxOEtlYmR6TGFpcEtVSXNSQlo?oc=5",
       "time": "12/28 23:55",
       "ts": 1798469731.0
+    },
+    {
+      "market": "US",
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd29RenY5cHdZVEQyT2xwT2QtR0hpck55TmxyRXhZdUc5bjV5Sy02UFB5OXAtU2p3d0Iyb0o3ZWkzVXZlLUdnXzRPRVUzM1VQS1EteGJfZmU5NWEwV0pvaktMR1U0Q09OUFBhVnFMcDlXcERxcmFFX0M4MVFJUHRCMVBVdk0waDhYSHhYMjI0ZWlWT1U?oc=5",
+      "time": "12/28 23:33",
+      "ts": 1798468411.0
     },
     {
       "market": "US",
@@ -12128,16 +12144,16 @@
       {
         "t": "12/29 21:00",
         "o": 28081.75,
-        "h": 28090.0,
+        "h": 28116.5,
         "l": 28064.5,
-        "c": 28083.75
+        "c": 28114.25
       },
       {
-        "t": "12/29 21:26",
-        "o": 28084.75,
-        "h": 28084.75,
-        "l": 28084.75,
-        "c": 28084.75
+        "t": "12/29 21:33",
+        "o": 28112.75,
+        "h": 28112.75,
+        "l": 28112.75,
+        "c": 28112.75
       }
     ],
     "ES=F": [
@@ -12382,16 +12398,16 @@
       {
         "t": "12/29 21:00",
         "o": 7469.5,
-        "h": 7471.0,
+        "h": 7475.0,
         "l": 7467.25,
-        "c": 7470.75
+        "c": 7474.75
       },
       {
-        "t": "12/29 21:26",
-        "o": 7470.75,
-        "h": 7470.75,
-        "l": 7470.75,
-        "c": 7470.75
+        "t": "12/29 21:33",
+        "o": 7474.25,
+        "h": 7474.25,
+        "l": 7474.25,
+        "c": 7474.25
       }
     ],
     "^KS11": [
@@ -12821,8 +12837,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 28083.5,
-        "chg_1d": -0.36
+        "price": 28113.25,
+        "chg_1d": -0.25
       }
     ],
     "high52": [
@@ -13133,10 +13149,10 @@
         ]
       }
     ],
-    "time": "12.29(화) 21:36"
+    "time": "12.29(화) 21:43"
   },
   "closingReports": {
-    "updated": "2026-12-29T20:06:00+09:00",
+    "updated": "2026-12-29T21:43:00+09:00",
     "reports": [
       {
         "date": "2026-12-29",
@@ -13554,7 +13570,10 @@
             "price": 38600,
             "chg": 29.97,
             "value": "5,919억",
-            "reason": "상한가. 상장(12/24) 3거래일째 급등으로 공모가(8,000원) 대비 약 4.7배. 키페어와 양자내성암호(PQC) 기반 AI 플랫폼 공동 개발 MOU."
+            "reason": "상한가. 상장(12/24) 3거래일째 급등으로 공모가(8,000원) 대비 약 4.7배. 키페어와 양자내성암호(PQC) 기반 AI 플랫폼 공동 개발 MOU.",
+            "theme": "🤖 AI·양자보안",
+            "news_title": "[ET특징주] 제논, 상장 사흘째 상승세 (전자신문)",
+            "news_url": "https://n.news.naver.com/mnews/article/030/0003501859"
           },
           {
             "code": "006400",
@@ -13562,7 +13581,10 @@
             "price": 470500,
             "chg": 11.89,
             "value": "3,960억",
-            "reason": "중국 배터리 수출 환급 폐지·미국 ESS 시장 확대에 따른 ESS 수익성 개선 기대. 쿠바 공습에 니켈·코발트 공급 우려도 부각."
+            "reason": "중국 배터리 수출 환급 폐지·미국 ESS 시장 확대에 따른 ESS 수익성 개선 기대. 쿠바 공습에 니켈·코발트 공급 우려도 부각.",
+            "theme": "🔋 2차전지·ESS",
+            "news_title": "[오늘의 주목주] '중국 배터리 공급과잉 완화 기대' 삼성SDI 주가 11%대 올라 (비즈니스포스트)",
+            "news_url": "https://www.businesspost.co.kr/BP?command=article_view&num=455538"
           },
           {
             "code": "009830",
@@ -13570,7 +13592,10 @@
             "price": 27200,
             "chg": 19.82,
             "value": "3,188억",
-            "reason": "중국 태양광 생산능력 조정 발표 + 정부의 변전소 113곳 확대 계획에 태양광 기대감 확산. 장중 정적 VI 발동."
+            "reason": "중국 태양광 생산능력 조정 발표 + 정부의 변전소 113곳 확대 계획에 태양광 기대감 확산. 장중 정적 VI 발동.",
+            "theme": "☀️ 태양광",
+            "news_title": "[특징주] '태양광 생산량 조정' 中발표에 국내 관련주 급등 (연합뉴스)",
+            "news_url": "https://www.yna.co.kr/view/AKR20261229095651008"
           },
           {
             "code": "480200",
@@ -13578,7 +13603,10 @@
             "price": 14920,
             "chg": 26.55,
             "value": "2,827억",
-            "reason": "제조 AI(산업용 SW) 테마 강세. KETI와 산업AI 데이터 전처리 플랫폼 공개 소식. 당일 별다른 공시는 없음."
+            "reason": "제조 AI(산업용 SW) 테마 강세. KETI와 산업AI 데이터 전처리 플랫폼 공개 소식. 당일 별다른 공시는 없음.",
+            "theme": "🏭 제조 AI",
+            "news_title": "전자기술연구원, 산업 AI 데이터 전처리 플랫폼 무료 공개 (서울경제)",
+            "news_url": "https://n.news.naver.com/mnews/article/011/0004697369"
           },
           {
             "code": "060720",
@@ -13586,7 +13614,10 @@
             "price": 20900,
             "chg": 11.59,
             "value": "2,587억",
-            "reason": "CES 2027을 앞두고 로봇주 강세, 삼성전자와의 로봇 사업 협력 부각. 당일 별다른 공시는 없음."
+            "reason": "CES 2027을 앞두고 로봇주 강세, 삼성전자와의 로봇 사업 협력 부각. 당일 별다른 공시는 없음.",
+            "theme": "🦾 휴머노이드 로봇",
+            "news_title": "삼성전자, 로봇손에 웜기어 구동 기술 제시…KH바텍 공동개발 부각 (데이터투자뉴스)",
+            "news_url": "https://www.datatooza.com/article/202612291023515017afd33d0cda_80"
           },
           {
             "code": "178320",
@@ -13594,7 +13625,10 @@
             "price": 35150,
             "chg": 29.94,
             "value": "2,351억",
-            "reason": "증권가 \"내년 영업이익 4배\" 전망(ESS 사업 정상화·반도체 장비 수요 확대), ESS 선급금 704억 원 주목."
+            "reason": "증권가 \"내년 영업이익 4배\" 전망(ESS 사업 정상화·반도체 장비 수요 확대), ESS 선급금 704억 원 주목.",
+            "theme": "⚡ ESS·전력장비",
+            "news_title": "증권가 \"내년 눈부신 성장 국면\"…서진시스템 26% 급등 (이데일리)",
+            "news_url": "https://n.news.naver.com/mnews/article/018/0006432246"
           },
           {
             "code": "273940",
@@ -13602,7 +13636,10 @@
             "price": 10970,
             "chg": 24.8,
             "value": "2,201억",
-            "reason": "미국 AI 데이터센터용 인버터 공급 확대 기대, 내년 생산능력 98% 가동 전망."
+            "reason": "미국 AI 데이터센터용 인버터 공급 확대 기대, 내년 생산능력 98% 가동 전망.",
+            "theme": "⚡ 전력설비·ESS",
+            "news_title": "[특징주] 전기장비주, 美 중국산 전력기기 규제 추진에 '강세' (글로벌이코노믹)",
+            "news_url": "https://www.g-enews.com/article/Economy/2026/12/20261229094608220844093b5d4e_1"
           },
           {
             "code": "0012G0",
@@ -13610,7 +13647,10 @@
             "price": 16390,
             "chg": 11.12,
             "value": "1,473억",
-            "reason": "12/18 상장한 AI 공간정보·데이터 분석 SW 신규주. 회전율이 높은 수준까지 확대. 당일 별다른 공시는 없음."
+            "reason": "12/18 상장한 AI 공간정보·데이터 분석 SW 신규주. 회전율이 높은 수준까지 확대. 당일 별다른 공시는 없음.",
+            "theme": "🛰️ AI·공간정보",
+            "news_title": "다비오, +9.69% VI 발동 — AI·지능형로봇 테마 강세 속 신규주 순환매 (증권플러스)",
+            "news_url": "https://robonews.stockplus.com/articles/1070205"
           },
           {
             "code": "347700",
@@ -13618,7 +13658,10 @@
             "price": 31250,
             "chg": 22.07,
             "value": "1,298억",
-            "reason": "스페이스X AI 인프라 투자 확대·미 우주군 군사 위성 발사 임무 앞두고 우주항공·특수합금 테마 강세."
+            "reason": "스페이스X AI 인프라 투자 확대·미 우주군 군사 위성 발사 임무 앞두고 우주항공·특수합금 테마 강세.",
+            "theme": "🚀 우주항공·스페이스X",
+            "news_title": "\"우주항공株 들썩인 이유?\"…내년 40조 국민성장펀드까지 가세 (파이낸셜뉴스)",
+            "news_url": "https://n.news.naver.com/mnews/article/014/0005626055"
           },
           {
             "code": "010060",
@@ -13626,7 +13669,10 @@
             "price": 234000,
             "chg": 17.82,
             "value": "1,173억",
-            "reason": "국내외 태양광 정책 훈풍(중국 생산 조정·국내 전력망 확대)으로 이틀 연속 급등."
+            "reason": "국내외 태양광 정책 훈풍(중국 생산 조정·국내 전력망 확대)으로 이틀 연속 급등.",
+            "theme": "☀️ 태양광",
+            "news_title": "중국 생산 조정 반사이익 기대감…태양광·2차전지주 급등 마감 (데일리안)",
+            "news_url": "https://www.dailian.co.kr/news/view/1733393/%EC%A4%91%EA%B5%AD-%EC%83%9D%EC%82%B0-%EC%A1%B0%EC%A0%95-%EB%B0%98%EC%8B%9C%EC%9D%B4%EC%9D%B5-%EA%B8%B0%EB%8C%80%EA%B0%90%ED%83%9C%EC%96%91%EA%B4%91-2026"
           },
           {
             "code": "012450",
@@ -13634,7 +13680,10 @@
             "price": 777000,
             "chg": 5.71,
             "value": "1,139억",
-            "reason": "미국 쿠바 공습 여파로 국내 방산주가 일제히 급등."
+            "reason": "미국 쿠바 공습 여파로 국내 방산주가 일제히 급등.",
+            "theme": "🛡️ 방산",
+            "news_title": "美 쿠바 공습 여파에 방산주 동반 급등…한화에어로 5.71% 상승 (연합뉴스)",
+            "news_url": "https://www.yna.co.kr/view/AKR20261229113451008"
           },
           {
             "code": "322000",
@@ -13642,7 +13691,10 @@
             "price": 109200,
             "chg": 26.98,
             "value": "1,124억",
-            "reason": "중국 태양광 생산 조정 + 2030년까지 154kV 변전소 113곳 구축 계획에 태양광·전력설비 기대감."
+            "reason": "중국 태양광 생산 조정 + 2030년까지 154kV 변전소 113곳 구축 계획에 태양광·전력설비 기대감.",
+            "theme": "☀️ 태양광",
+            "news_title": "[특징주] '태양광 생산량 조정' 中발표에 HD현대엔솔 26.98% 급등 (연합뉴스)",
+            "news_url": "https://www.yna.co.kr/view/AKR20261229095651008"
           },
           {
             "code": "272210",
@@ -13650,7 +13702,10 @@
             "price": 79300,
             "chg": 13.12,
             "value": "1,083억",
-            "reason": "233억 원 규모 'LLM 기반 자율전투체계 AI 에이전트' 기술개발 착수 + 방산 테마 강세."
+            "reason": "233억 원 규모 'LLM 기반 자율전투체계 AI 에이전트' 기술개발 착수 + 방산 테마 강세.",
+            "theme": "🛡️ 방산·국방AI",
+            "news_title": "한화시스템, 유·무인 복합체계 이끌 '자율 전투 AI' 개발 착수 (연합뉴스)",
+            "news_url": "https://www.yna.co.kr/view/AKR20261229035200003"
           },
           {
             "code": "298040",
@@ -13658,7 +13713,10 @@
             "price": 2303000,
             "chg": 6.28,
             "value": "911억",
-            "reason": "전력 인프라 투자 확대 기대에 기관 집중 매수. 청담 오피스 신축공사 수주 공시(12/18)."
+            "reason": "전력 인프라 투자 확대 기대에 기관 집중 매수. 청담 오피스 신축공사 수주 공시(12/18).",
+            "theme": "⚡ 전력기기",
+            "news_title": "AI·전력망 교체 타고 수주 '풀충전'…전력기기 3사, 내년도 달린다 (글로벌이코노믹)",
+            "news_url": "https://www.g-enews.com/article/Economy/2026/12/20261229143306839b90aa72290_1"
           },
           {
             "code": "010120",
@@ -13666,7 +13724,10 @@
             "price": 161600,
             "chg": 5.48,
             "value": "709억",
-            "reason": "미국 블룸에너지향 누적 수주 5억 달러 돌파·AI 전력 수요 부각."
+            "reason": "미국 블룸에너지향 누적 수주 5억 달러 돌파·AI 전력 수요 부각.",
+            "theme": "⚡ 전력기기",
+            "news_title": "LS일렉트릭, 블룸에너지發 누적 수주 5억달러 돌파 (헤럴드경제)",
+            "news_url": "https://n.news.naver.com/mnews/article/016/0002742779"
           },
           {
             "code": "000250",
@@ -13674,7 +13735,10 @@
             "price": 230500,
             "chg": 19.0,
             "value": "666억",
-            "reason": "400억 원 규모 자금조달, 아일리아 바이오시밀러 임상·경구용 인슐린 개발 기대."
+            "reason": "400억 원 규모 자금조달, 아일리아 바이오시밀러 임상·경구용 인슐린 개발 기대.",
+            "theme": "🧬 바이오",
+            "news_title": "삼천당제약 주가 급등 이유…제인스트리트 참여 400억 조달·아일리아 임상 주목 (뉴스매매)",
+            "news_url": "https://newsmeme.co.kr/briefing"
           },
           {
             "code": "486990",
@@ -13682,7 +13746,10 @@
             "price": 23450,
             "chg": 20.32,
             "value": "603억",
-            "reason": "\"AI 메모리 70% 절감\" — 글로벌 AI 학술대회 논문 2편 채택 소식에 AI 경량화 기술 부각."
+            "reason": "\"AI 메모리 70% 절감\" — 글로벌 AI 학술대회 논문 2편 채택 소식에 AI 경량화 기술 부각.",
+            "theme": "🧠 온디바이스 AI",
+            "news_title": "노타, ICLR서 GPU 메모리 절감·AI 모델 경량화 논문 2편 채택 (전자신문)",
+            "news_url": "https://n.news.naver.com/mnews/article/030/0003502014"
           },
           {
             "code": "295310",
@@ -13690,7 +13757,10 @@
             "price": 88400,
             "chg": 17.87,
             "value": "414억",
-            "reason": "글로벌 우주 발사체 시장 확대에 따른 실적 성장 기대(증권가 보고서)."
+            "reason": "글로벌 우주 발사체 시장 확대에 따른 실적 성장 기대(증권가 보고서).",
+            "theme": "🚀 우주항공·스페이스X",
+            "news_title": "에이치브이엠, 스페이스X 스타십 대량 양산시대 활짝…CAPA 5배 확대 (파이낸셜포스트)",
+            "news_url": "https://kr.investing.com/news/stock-market-news/article-2219906"
           }
         ],
         "movers_down": [
@@ -14809,5 +14879,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/29 21:36"
+  "updated": "12/29 21:43"
 }

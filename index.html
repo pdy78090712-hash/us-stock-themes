@@ -426,6 +426,11 @@
   .cl-chg { font-size: 15px; font-weight: 900; }
   .cl-mover-meta { font-size: 12.5px; color: var(--sub); margin-top: 2px; }
   .cl-mover-reason { font-size: 13.5px; line-height: 1.55; color: #374151; margin-top: 3px; }
+  .cl-mover-theme { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: #eef2ff; color: #3730a3; margin-left: 6px; vertical-align: middle; }
+  .cl-mover-link { color: inherit; text-decoration: none; }
+  .cl-mover-link:hover .cl-mover-name { text-decoration: underline; }
+  .cl-mover-news { display: block; margin-top: 5px; padding: 6px 9px; border-radius: 8px; background: #f8fafc; border: 1px solid #e2e8f0; font-size: 12.5px; line-height: 1.4; color: #1e40af; text-decoration: none; font-weight: 600; }
+  .cl-mover-news:hover { background: #eff6ff; text-decoration: underline; }
   .cl-af-row { display: grid; grid-template-columns: minmax(110px, 1.3fr) 1fr 1fr 0.75fr; gap: 6px; align-items: baseline; padding: 7px 2px; border-top: 1px solid #f1f5f9; font-size: 14px; }
   .cl-af-row:first-child { border-top: none; }
   .cl-af-head { color: var(--sub); font-size: 12px; font-weight: 700; border-top: none; }
@@ -882,14 +887,25 @@ function renderClosing(el) {
       <div class="cl-theme-stocks">${(t.stocks || []).map(s => `${s.name} <b class="${cls(s.chg)}">${fmtPct(s.chg)}</b>`).join(" · ")}</div>
     </div>`).join("");
 
-  const moverRow = m => `<a class="cl-mover" href="https://finance.naver.com/item/main.naver?code=${m.code}" target="_blank" rel="noopener">
-      <div class="cl-mover-top">
-        <span class="cl-mover-name">${m.name}<small>${m.code}</small></span>
-        <span class="cl-mover-right"><b>${clFmt(m.price, 0)}원</b><span class="cl-chg ${cls(m.chg)}">${fmtPct(m.chg)}</span></span>
-      </div>
+  const moverRow = m => {
+    const themeBadge = m.theme ? `<span class="cl-mover-theme">${m.theme}</span>` : "";
+    const newsHtml = m.news_title
+      ? (m.news_url
+          ? `<a class="cl-mover-news" href="${m.news_url}" target="_blank" rel="noopener">📰 ${m.news_title}</a>`
+          : `<div class="cl-mover-news">📰 ${m.news_title}</div>`)
+      : "";
+    return `<div class="cl-mover">
+      <a class="cl-mover-link" href="https://finance.naver.com/item/main.naver?code=${m.code}" target="_blank" rel="noopener">
+        <div class="cl-mover-top">
+          <span class="cl-mover-name">${m.name}<small>${m.code}</small>${themeBadge}</span>
+          <span class="cl-mover-right"><b>${clFmt(m.price, 0)}원</b><span class="cl-chg ${cls(m.chg)}">${fmtPct(m.chg)}</span></span>
+        </div>
+      </a>
       <div class="cl-mover-meta">거래대금 ${m.value}</div>
       <div class="cl-mover-reason">${m.reason}</div>
-    </a>`;
+      ${newsHtml}
+    </div>`;
+  };
 
   const af = clAfObj(rep);
   const hasAf = clHasAftermarket(rep);
