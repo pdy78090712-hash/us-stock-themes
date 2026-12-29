@@ -33,9 +33,9 @@
       "symbol": "KOSPI_DAY",
       "name": "☀️ 코스피200 주간선물",
       "market": "KR",
-      "price": 801.55,
-      "chg_1d": 2.93,
-      "chg_5d": 2.93,
+      "price": 802.45,
+      "chg_1d": 3.05,
+      "chg_5d": 3.05,
       "dd_52w": null
     },
     {
@@ -72,19 +72,19 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1331.42,
-      "chg_1d": -0.14,
-      "chg_5d": -0.37,
+      "price": 1330.17,
+      "chg_1d": -0.23,
+      "chg_5d": -0.46,
       "high_52w": 1587.7,
-      "dd_52w": -16.1
+      "dd_52w": -16.2
     },
     {
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7483.5,
-      "chg_1d": 0.04,
-      "chg_5d": 0.56,
+      "price": 7485.25,
+      "chg_1d": 0.07,
+      "chg_5d": 0.59,
       "high_52w": 7897.5,
       "dd_52w": -5.2
     },
@@ -92,9 +92,9 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28220.0,
-      "chg_1d": 0.13,
-      "chg_5d": 0.28,
+      "price": 28247.0,
+      "chg_1d": 0.22,
+      "chg_5d": 0.37,
       "high_52w": 31616.5,
       "dd_52w": -10.7
     },
@@ -102,9 +102,9 @@
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50817.0,
-      "chg_1d": -0.05,
-      "chg_5d": 0.66,
+      "price": 50809.0,
+      "chg_1d": -0.06,
+      "chg_5d": 0.64,
       "high_52w": 54884.0,
       "dd_52w": -7.4
     }
@@ -2365,6 +2365,54 @@
   ],
   "news": [
     {
+      "title": "미국의 캐나다산 자동차·부품 관세 25%→50% 인상 시한 임박",
+      "time": "12/29 16:31",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798529496,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "title": "(카더라) 중국 광모듈 업체들, 800G·1.6T 제품 가격 인상",
+      "time": "12/29 16:24",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798529076,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "개미 '사자' 힘입어 코스피 5200선 회복… 美 쿠바 공습에도 1%대 ↑",
+      "source": "네이버·머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005461541",
+      "time": "12/29 16:21",
+      "ts": 1798528863.0
+    },
+    {
+      "market": "KR",
+      "title": "5만원대에 샀는데 2억 벌었다…삼전 개미 울린 김구라 '한마디'",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001277875",
+      "time": "12/29 16:18",
+      "ts": 1798528682.0
+    },
+    {
+      "market": "KR",
+      "title": "젠슨 황 스캔들에도…'서학개미' 엔비디아 샀다",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006432350",
+      "time": "12/29 16:11",
+      "ts": 1798528266.0
+    },
+    {
+      "market": "KR",
+      "title": "코스피, 1.93% 반등해 하루 만에 5200선 회복…코스닥 3.27% 급등",
+      "source": "포커스타임즈",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5c284dFhfaDA3WVFzT3dfN0JyUjY4NlZfckgzeS1wZVJjaEJkb2Z5VDFwZWFkVk9xcjBaVGpTNVFXQnI4VHJtUS1SUXNTYWxRb3NJWEhNUEU?oc=5",
+      "time": "12/29 16:06",
+      "ts": 1798527967.0
+    },
+    {
       "title": "(카더라) TSMC, 내년 첨단 공정 가격 5~10% 인상 계획",
       "time": "12/29 16:03",
       "market": "US",
@@ -2374,11 +2422,59 @@
     },
     {
       "market": "KR",
+      "title": "코스피 1.93% 오른 5238.44 마감…코스닥도 3%대 동반 상승",
+      "source": "네이버·강원도민일보",
+      "link": "https://n.news.naver.com/mnews/article/654/0000219629",
+      "time": "12/29 16:03",
+      "ts": 1798527791.0
+    },
+    {
+      "market": "KR",
+      "title": "7일 만에 67% 폭등했다…안랩 주가에 무슨 일이",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001277873",
+      "time": "12/29 16:03",
+      "ts": 1798527780.0
+    },
+    {
+      "market": "KR",
+      "title": "삼천당 20%·에코프로 7% '껑충'…코스닥, 하루 최고점서 마감",
+      "source": "네이버·더팩트",
+      "link": "https://n.news.naver.com/mnews/article/629/0000566211",
+      "time": "12/29 16:00",
+      "ts": 1798527610.0
+    },
+    {
+      "market": "KR",
+      "title": "'안철수도 웃겠네'…한 달 만에 코스닥 37위서 9위로 껑충 뛴 회사",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005370968",
+      "time": "12/29 15:59",
+      "ts": 1798527553.0
+    },
+    {
+      "market": "KR",
+      "title": "개인 매수에 5200 회복한 코스피…코스닥도 3%대↑",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005370966",
+      "time": "12/29 15:58",
+      "ts": 1798527490.0
+    },
+    {
+      "market": "KR",
       "title": "\"1억 벌었다가 9100만원 손실\"…FT \"한국 개미들 우울감 호소\"",
       "source": "네이버·한국경제",
       "link": "https://n.news.naver.com/mnews/article/015/0005370958",
       "time": "12/29 15:49",
       "ts": 1798526947.0
+    },
+    {
+      "market": "KR",
+      "title": "코스피, 2% 가까이 반등해 5,200선 회복‥코스닥 3%대 급등",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FX210aUZUTzdUZE1WakJGeTBqQThnMzlOOFR5a1F6VndrRlIwa3E0eE9WaXVEZVNIWmdaalVrNzVVYzBoc2F2Y1FSRDE2MWNNYkxJdG5vcDZXa29uVTBBUzlFNS1wenVtR1hBYURQTTY0SnZKUmfSAXZBVV95cUxNSC1TYnF5azdqQTM1Vm5QcXE0MEQtTm1zanFJY3VXQ3dQeVBTVzNHcWlybWRMQVNidlZoVGFTNWVWWktXSW5uYmptYWp0bGhIUTc5Y1p4djBvRVFZcjI5XzFGYmxoUXJfRTJWbFVhZFVyUFo0VkFn?oc=5",
+      "time": "12/29 15:46",
+      "ts": 1798526786.0
     },
     {
       "title": "(카더라) 한국, 미국과 핵추진 잠수함 연료 확보 협정 조기 체결 추진",
@@ -2427,6 +2523,14 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005784135",
       "time": "12/29 15:16",
       "ts": 1798524969.0
+    },
+    {
+      "market": "KR",
+      "title": "코스피 5000 지키기? 기관의 수상한 7조원 매수",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MOW5LVjBDNm5KYmVuZzdobU9VbEMyNHA0NmVYdHhwUnF6cHIwbkdHNmx0cUhCV2owY3NRQnQ1N0xfMHp6VFNLcjNQWEgtb1djMnRlTUhBYmxKcUt6QUtfTHVmNjl3a1ZIbDFMOURlczd4Z9IBdkFVX3lxTE55VzlXVmQ4aEYtQmptdkZxbnQtUzlYdVFkMUw1SGI3Y1k3Q3pPdDZiY1FpQW1XNzFRSk9DUGpyRjM3ajdGTzQ1amlrc0NROG10eTl3NFREdC11ZXJmaFFqWXRjeFRLQmNUejBoRk94WUFHeDluaEE?oc=5",
+      "time": "12/29 15:14",
+      "ts": 1798524841.0
     },
     {
       "market": "KR",
@@ -2555,6 +2659,14 @@
       "link": "https://n.news.naver.com/mnews/article/215/0001277850",
       "time": "12/29 14:22",
       "ts": 1798521751.0
+    },
+    {
+      "market": "KR",
+      "title": "[글로벌 이슈K] 美 칩통제법 역설…삼성·SK하이닉스, 中 주문 감소 변수",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiVE42cWFiTFRtc0Y5MVlBa0tZTGFlUHJYeGxrY2NUYm4yckxGWE5UblM1cnpkUkNLV0FSekpDS3J4U1BkLXV1RHJsd3ZaY1diWkt1NHM1YmlIVFRt?oc=5",
+      "time": "12/29 14:21",
+      "ts": 1798521660.0
     },
     {
       "market": "KR",
@@ -3174,6 +3286,14 @@
       "link": "https://n.news.naver.com/mnews/article/018/0006432121",
       "time": "12/29 10:47",
       "ts": 1798508830.0
+    },
+    {
+      "market": "US",
+      "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+      "time": "12/29 10:46",
+      "ts": 1798508769.0
     },
     {
       "market": "US",
@@ -3907,6 +4027,14 @@
     },
     {
       "market": "US",
+      "title": "US stock bull market under pressure as 2027 kicks off",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+      "time": "12/29 07:43",
+      "ts": 1798497791.0
+    },
+    {
+      "market": "US",
       "title": "2027년이 시작되면서 미국 주식 강세장이 압박을 받고 있습니다.",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
@@ -4134,6 +4262,14 @@
     },
     {
       "market": "US",
+      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
+      "source": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
+      "time": "12/29 06:28",
+      "ts": 1798493280.0
+    },
+    {
+      "market": "US",
       "title": "미국 주식은 쿠바에 대한 미국의 공격과 빅테크 주식의 하락으로 하락했습니다.",
       "source": "AP News",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
@@ -4159,12 +4295,28 @@
     },
     {
       "market": "US",
+      "title": "Stocks End Lower After US Attacks Cuba: Stock Market Today",
+      "source": "Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVhfLUNHTUJPNFBma3RTSjZvWlpyckl4M3RDZnlibkRCUWVOWWRnX3ZRRTBSVWdEMGxTblF4UWJTeTIxaURJT1pIcXlTeWF6dWloN3pJanJYWW1JVGM4R1N3Ui15d1R3Qk03aHZ0bkpScGJSTVJqVktjQTdNaDJmZy1NS0ZZVm95ZkxMN3FSc2F5R09FMVBEb2JnTlBCdnpjVEE?oc=5",
+      "time": "12/29 06:11",
+      "ts": 1798492280.0
+    },
+    {
+      "market": "US",
       "title": "미국의 쿠바 공격 이후 주가 하락 마감: 오늘의 주식 시장",
       "source": "Kiplinger",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVhfLUNHTUJPNFBma3RTSjZvWlpyckl4M3RDZnlibkRCUWVOWWRnX3ZRRTBSVWdEMGxTblF4UWJTeTIxaURJT1pIcXlTeWF6dWloN3pJanJYWW1JVGM4R1N3Ui15d1R3Qk03aHZ0bkpScGJSTVJqVktjQTdNaDJmZy1NS0ZZVm95ZkxMN3FSc2F5R09FMVBEb2JnTlBCdnpjVEE?oc=5",
       "time": "12/29 06:11",
       "ts": 1798492280.0,
       "title_en": "Stocks End Lower After US Attacks Cuba: Stock Market Today"
+    },
+    {
+      "market": "US",
+      "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+      "time": "12/29 06:10",
+      "ts": 1798492236.0
     },
     {
       "market": "US",
@@ -4291,6 +4443,14 @@
       "title_en": "Nasdaq Sent Lower By Cuba Strike, Chip Bill"
     },
     {
+      "market": "US",
+      "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
+      "time": "12/29 04:49",
+      "ts": 1798487340.0
+    },
+    {
       "market": "KR",
       "title": "삼전·닉스 한 번 더 떨어진다?……\"오히려 싸게 살 기회\"",
       "source": "네이버·파이낸셜뉴스",
@@ -4390,6 +4550,14 @@
     },
     {
       "market": "US",
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd29RenY5cHdZVEQyT2xwT2QtR0hpck55TmxyRXhZdUc5bjV5Sy02UFB5OXAtU2p3d0Iyb0o3ZWkzVXZlLUdnXzRPRVUzM1VQS1EteGJfZmU5NWEwV0pvaktMR1U0Q09OUFBhVnFMcDlXcERxcmFFX0M4MVFJUHRCMVBVdk0waDhYSHhYMjI0ZWlWT1U?oc=5",
+      "time": "12/28 23:33",
+      "ts": 1798468411.0
+    },
+    {
+      "market": "US",
       "title": "오늘의 주식 시장: 오프닝 벨에서 다우, S&P 500, 나스닥에 초점을 맞췄습니다.",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd29RenY5cHdZVEQyT2xwT2QtR0hpck55TmxyRXhZdUc5bjV5Sy02UFB5OXAtU2p3d0Iyb0o3ZWkzVXZlLUdnXzRPRVUzM1VQS1EteGJfZmU5NWEwV0pvaktMR1U0Q09OUFBhVnFMcDlXcERxcmFFX0M4MVFJUHRCMVBVdk0waDhYSHhYMjI0ZWlWT1U?oc=5",
@@ -4429,6 +4597,14 @@
       "source": "세이브티커·SAVE PICK",
       "ts": 1798465860,
       "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "US",
+      "title": "Stock market sinks after U.S. airstrikes against Cuba",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
+      "time": "12/28 22:50",
+      "ts": 1798465800.0
     },
     {
       "market": "KR",
@@ -11242,13 +11418,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/24 23:30",
-        "o": 28227.5,
-        "h": 28360.5,
-        "l": 28185.25,
-        "c": 28337.75
-      },
-      {
         "t": "12/25 00:30",
         "o": 28337.5,
         "h": 28383.5,
@@ -11484,24 +11653,24 @@
         "o": 28210.5,
         "h": 28249.0,
         "l": 28209.5,
-        "c": 28221.5
+        "c": 28217.25
       },
       {
-        "t": "12/29 15:53",
-        "o": 28221.25,
-        "h": 28221.25,
-        "l": 28221.25,
-        "c": 28221.25
+        "t": "12/29 16:00",
+        "o": 28216.75,
+        "h": 28255.25,
+        "l": 28211.0,
+        "c": 28245.75
+      },
+      {
+        "t": "12/29 16:23",
+        "o": 28245.75,
+        "h": 28245.75,
+        "l": 28245.75,
+        "c": 28245.75
       }
     ],
     "ES=F": [
-      {
-        "t": "12/24 23:30",
-        "o": 7464.0,
-        "h": 7485.0,
-        "l": 7457.75,
-        "c": 7482.0
-      },
       {
         "t": "12/25 00:30",
         "o": 7482.0,
@@ -11738,14 +11907,21 @@
         "o": 7480.75,
         "h": 7487.5,
         "l": 7480.0,
-        "c": 7483.5
+        "c": 7482.5
       },
       {
-        "t": "12/29 15:53",
-        "o": 7483.5,
-        "h": 7483.5,
-        "l": 7483.5,
-        "c": 7483.5
+        "t": "12/29 16:00",
+        "o": 7483.0,
+        "h": 7487.0,
+        "l": 7480.75,
+        "c": 7485.5
+      },
+      {
+        "t": "12/29 16:23",
+        "o": 7485.5,
+        "h": 7485.5,
+        "l": 7485.5,
+        "c": 7485.5
       }
     ],
     "^KS11": [
@@ -12175,8 +12351,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 28220.25,
-        "chg_1d": 0.13
+        "price": 28247.0,
+        "chg_1d": 0.22
       }
     ],
     "high52": [
@@ -12184,8 +12360,8 @@
         "code": "0091L0",
         "name": "엔키화이트햇",
         "tag": "신규상장",
-        "price": 108900,
-        "chg_1d": 3.52,
+        "price": 109000,
+        "chg_1d": 3.61,
         "market": "KOSDAQ"
       },
       {
@@ -12208,8 +12384,8 @@
         "code": "060720",
         "name": "KH바텍",
         "tag": "",
-        "price": 20750,
-        "chg_1d": 10.78,
+        "price": 20650,
+        "chg_1d": 10.25,
         "market": "KOSDAQ"
       },
       {
@@ -12224,8 +12400,8 @@
         "code": "468530",
         "name": "프로티나",
         "tag": "",
-        "price": 108300,
-        "chg_1d": 0.28,
+        "price": 107700,
+        "chg_1d": -0.28,
         "market": "KOSDAQ"
       },
       {
@@ -12250,10 +12426,10 @@
         "rank": 1,
         "no": 559,
         "name": "고체산화물 연료전지(SOFC)",
-        "avg": 8.7,
-        "rise": 16,
+        "avg": 8.67,
+        "rise": 15,
         "fall": 0,
-        "steady": 1,
+        "steady": 2,
         "total": 17,
         "stocks": [
           {
@@ -12265,14 +12441,14 @@
           {
             "code": "273940",
             "name": "데스틴파워",
-            "price": 10910,
-            "chg_1d": 24.12
+            "price": 10950,
+            "chg_1d": 24.57
           },
           {
-            "code": "475150",
-            "name": "SK이터닉스",
-            "price": 37100,
-            "chg_1d": 12.59
+            "code": "282720",
+            "name": "금양그린파워",
+            "price": 9990,
+            "chg_1d": 14.56
           }
         ]
       },
@@ -12280,10 +12456,10 @@
         "rank": 2,
         "no": 329,
         "name": "전력저장장치(ESS)",
-        "avg": 7.77,
+        "avg": 7.81,
         "rise": 40,
-        "fall": 1,
-        "steady": 1,
+        "fall": 0,
+        "steady": 2,
         "total": 42,
         "stocks": [
           {
@@ -12310,7 +12486,7 @@
         "rank": 3,
         "no": 579,
         "name": "2차전지(나트륨이온)",
-        "avg": 7.77,
+        "avg": 7.62,
         "rise": 8,
         "fall": 0,
         "steady": 0,
@@ -12319,8 +12495,8 @@
           {
             "code": "393890",
             "name": "더블유씨피",
-            "price": 3755,
-            "chg_1d": 15.18
+            "price": 3780,
+            "chg_1d": 15.95
           },
           {
             "code": "006400",
@@ -12331,8 +12507,8 @@
           {
             "code": "247540",
             "name": "에코프로비엠",
-            "price": 103800,
-            "chg_1d": 7.23
+            "price": 104200,
+            "chg_1d": 7.64
           }
         ]
       },
@@ -12340,9 +12516,9 @@
         "rank": 4,
         "no": 595,
         "name": "우주태양광(페로브스카이트 등)",
-        "avg": 7.37,
-        "rise": 10,
-        "fall": 0,
+        "avg": 7.43,
+        "rise": 9,
+        "fall": 1,
         "steady": 0,
         "total": 10,
         "stocks": [
@@ -12355,14 +12531,14 @@
           {
             "code": "009830",
             "name": "한화솔루션",
-            "price": 27350,
-            "chg_1d": 20.48
+            "price": 27550,
+            "chg_1d": 21.37
           },
           {
             "code": "078600",
             "name": "대주전자재료",
-            "price": 114400,
-            "chg_1d": 8.03
+            "price": 114600,
+            "chg_1d": 8.22
           }
         ]
       },
@@ -12370,7 +12546,7 @@
         "rank": 5,
         "no": 584,
         "name": "스페이스X(SpaceX)",
-        "avg": 7.2,
+        "avg": 7.11,
         "rise": 14,
         "fall": 0,
         "steady": 0,
@@ -12379,20 +12555,20 @@
           {
             "code": "347700",
             "name": "스피어",
-            "price": 31350,
-            "chg_1d": 22.46
+            "price": 31200,
+            "chg_1d": 21.88
           },
           {
             "code": "295310",
             "name": "에이치브이엠",
-            "price": 88400,
-            "chg_1d": 17.87
+            "price": 88800,
+            "chg_1d": 18.4
           },
           {
             "code": "321370",
             "name": "센서뷰",
-            "price": 1367,
-            "chg_1d": 12.98
+            "price": 1353,
+            "chg_1d": 11.82
           }
         ]
       },
@@ -12400,7 +12576,7 @@
         "rank": 6,
         "no": 467,
         "name": "모더나(MODERNA)",
-        "avg": 7.03,
+        "avg": 6.82,
         "rise": 5,
         "fall": 1,
         "steady": 0,
@@ -12415,8 +12591,8 @@
           {
             "code": "005690",
             "name": "파미셀",
-            "price": 10080,
-            "chg_1d": 6.44
+            "price": 10050,
+            "chg_1d": 6.12
           },
           {
             "code": "227950",
@@ -12430,7 +12606,7 @@
         "rank": 7,
         "no": 449,
         "name": "2차전지(생산)",
-        "avg": 6.6,
+        "avg": 6.42,
         "rise": 3,
         "fall": 0,
         "steady": 0,
@@ -12445,8 +12621,8 @@
           {
             "code": "096770",
             "name": "SK이노베이션",
-            "price": 96700,
-            "chg_1d": 5.22
+            "price": 96500,
+            "chg_1d": 5.01
           },
           {
             "code": "373220",
@@ -12460,10 +12636,10 @@
         "rank": 8,
         "no": 615,
         "name": "2026 하반기 신규상장",
-        "avg": 6.34,
-        "rise": 42,
-        "fall": 7,
-        "steady": 1,
+        "avg": 6.37,
+        "rise": 45,
+        "fall": 5,
+        "steady": 0,
         "total": 50,
         "stocks": [
           {
@@ -12475,19 +12651,19 @@
           {
             "code": "480200",
             "name": "인터엑스",
-            "price": 14920,
-            "chg_1d": 26.55
+            "price": 15050,
+            "chg_1d": 27.65
           },
           {
             "code": "273940",
             "name": "데스틴파워",
-            "price": 10910,
-            "chg_1d": 24.12
+            "price": 10950,
+            "chg_1d": 24.57
           }
         ]
       }
     ],
-    "time": "12.29(화) 16:03"
+    "time": "12.29(화) 16:33"
   },
   "briefings": [
     {
@@ -13126,5 +13302,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/29 16:03"
+  "updated": "12/29 16:33"
 }
