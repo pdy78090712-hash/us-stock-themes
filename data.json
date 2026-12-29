@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1329.46,
-      "chg_1d": -0.28,
-      "chg_5d": -0.51,
+      "price": 1329.27,
+      "chg_1d": -0.3,
+      "chg_5d": -0.53,
       "high_52w": 1587.7,
       "dd_52w": -16.3
     },
@@ -82,29 +82,29 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7481.0,
-      "chg_1d": 0.01,
-      "chg_5d": 0.53,
+      "price": 7486.25,
+      "chg_1d": 0.08,
+      "chg_5d": 0.6,
       "high_52w": 7897.5,
-      "dd_52w": -5.3
+      "dd_52w": -5.2
     },
     {
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28215.75,
-      "chg_1d": 0.11,
-      "chg_5d": 0.26,
+      "price": 28243.0,
+      "chg_1d": 0.21,
+      "chg_5d": 0.36,
       "high_52w": 31616.5,
-      "dd_52w": -10.8
+      "dd_52w": -10.7
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50773.0,
-      "chg_1d": -0.13,
-      "chg_5d": 0.57,
+      "price": 50793.0,
+      "chg_1d": -0.09,
+      "chg_5d": 0.61,
       "high_52w": 54884.0,
       "dd_52w": -7.5
     }
@@ -2365,12 +2365,52 @@
   ],
   "news": [
     {
+      "title": "미 반도체 수출통제법, 미·중 관계 파장은 실제 집행 수위에 달려..",
+      "time": "12/29 17:25",
+      "market": "US",
+      "source": "세이브티커·SAVE PICK",
+      "ts": 1798532734,
+      "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "SFA반도체, 834억원 투입해 생산능력 확대",
+      "source": "디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rMXNUVDhXblpsT3kzb1VKbDlLN1FYemtUc3F6cXB1cTV0V21sNmQ1UWxtQV9PcURYQm5oTnRXWG51ZWdnajhOU0hWSnBVS0JuaUVIQmFZczdGMWRNQi1Qb3dwV2dtQQ?oc=5",
+      "time": "12/29 17:05",
+      "ts": 1798531557.0
+    },
+    {
+      "market": "KR",
+      "title": "빚내서 빚 갚는다…연말 코스닥 풋옵션 ‘한파’ [시그널]",
+      "source": "네이버·서울경제",
+      "link": "https://n.news.naver.com/mnews/article/011/0004697674",
+      "time": "12/29 17:04",
+      "ts": 1798531449.0
+    },
+    {
+      "market": "KR",
+      "title": "고용시장에도 반도체 훈풍…SK하이닉스, LG전자 국민연금 가입자 수 추월·격차 확대",
+      "source": "스트레이트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlOWtQWXItSlZlVnplN3BXNzFvMmhSdmtjTmE0NjljdExzbWpranFDQ05BTzJQTDh2a0Y2aHlGMzJURW1ZX2tFMTNNYkZyUjVCVldxazdUMjI0dXZmLVNnTE80LVpBc2pfMTNnMDE3SnlVVWvSAXdBVV95cUxNTzB2bTQzWk9LdUxfT3psQWlILXhuWGcxZE40SGZmVGo5MjRZamNGSm11czBjTzV1ekhiNHFTekp4NDlEcUVfcV9pcTNjNGNXRkg0UUN5Qkx5ZXUwUi03UnVtV2pZYUUzQ2haQ05XUTJYNURqZ3RXSQ?oc=5",
+      "time": "12/29 17:03",
+      "ts": 1798531428.0
+    },
+    {
       "title": "(카더라) 중국, AI 칩 법안 우려에도 미국산 대두 대거 매입",
       "time": "12/29 17:01",
       "market": "US",
       "source": "세이브티커·SAVE PICK",
       "ts": 1798531296,
       "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "공개매수 재도전하는 포스터전기… 에스텍 상폐 비용 더 늘어날 수도",
+      "source": "네이버·조선비즈",
+      "link": "https://n.news.naver.com/mnews/article/366/0001214686",
+      "time": "12/29 17:01",
+      "ts": 1798531271.0
     },
     {
       "market": "KR",
@@ -11761,16 +11801,16 @@
       {
         "t": "12/29 17:00",
         "o": 28207.25,
-        "h": 28224.0,
+        "h": 28243.75,
         "l": 28203.0,
-        "c": 28221.75
+        "c": 28242.25
       },
       {
-        "t": "12/29 17:01",
-        "o": 28213.0,
-        "h": 28213.0,
-        "l": 28213.0,
-        "c": 28213.0
+        "t": "12/29 17:23",
+        "o": 28242.25,
+        "h": 28242.25,
+        "l": 28242.25,
+        "c": 28242.25
       }
     ],
     "ES=F": [
@@ -12015,16 +12055,16 @@
       {
         "t": "12/29 17:00",
         "o": 7480.0,
-        "h": 7482.75,
+        "h": 7486.75,
         "l": 7479.25,
-        "c": 7482.5
+        "c": 7486.0
       },
       {
-        "t": "12/29 17:01",
-        "o": 7480.75,
-        "h": 7480.75,
-        "l": 7480.75,
-        "c": 7480.75
+        "t": "12/29 17:23",
+        "o": 7486.25,
+        "h": 7486.25,
+        "l": 7486.25,
+        "c": 7486.25
       }
     ],
     "^KS11": [
@@ -12454,8 +12494,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 28215.25,
-        "chg_1d": 0.11
+        "price": 28243.0,
+        "chg_1d": 0.21
       }
     ],
     "high52": [
@@ -12463,8 +12503,8 @@
         "code": "0091L0",
         "name": "엔키화이트햇",
         "tag": "신규상장",
-        "price": 109000,
-        "chg_1d": 3.61,
+        "price": 109100,
+        "chg_1d": 3.71,
         "market": "KOSDAQ"
       },
       {
@@ -12487,8 +12527,8 @@
         "code": "060720",
         "name": "KH바텍",
         "tag": "",
-        "price": 20900,
-        "chg_1d": 11.59,
+        "price": 20850,
+        "chg_1d": 11.32,
         "market": "KOSDAQ"
       },
       {
@@ -12503,8 +12543,8 @@
         "code": "468530",
         "name": "프로티나",
         "tag": "",
-        "price": 107500,
-        "chg_1d": -0.46,
+        "price": 107900,
+        "chg_1d": -0.09,
         "market": "KOSDAQ"
       },
       {
@@ -12529,10 +12569,10 @@
         "rank": 1,
         "no": 559,
         "name": "고체산화물 연료전지(SOFC)",
-        "avg": 8.75,
-        "rise": 17,
+        "avg": 8.82,
+        "rise": 16,
         "fall": 0,
-        "steady": 0,
+        "steady": 1,
         "total": 17,
         "stocks": [
           {
@@ -12544,25 +12584,55 @@
           {
             "code": "273940",
             "name": "데스틴파워",
-            "price": 10950,
-            "chg_1d": 24.57
+            "price": 11010,
+            "chg_1d": 25.26
           },
           {
-            "code": "282720",
-            "name": "금양그린파워",
-            "price": 9980,
-            "chg_1d": 14.45
+            "code": "475150",
+            "name": "SK이터닉스",
+            "price": 38000,
+            "chg_1d": 15.33
           }
         ]
       },
       {
         "rank": 2,
+        "no": 595,
+        "name": "우주태양광(페로브스카이트 등)",
+        "avg": 7.91,
+        "rise": 10,
+        "fall": 0,
+        "steady": 0,
+        "total": 10,
+        "stocks": [
+          {
+            "code": "322000",
+            "name": "HD현대에너지솔루션",
+            "price": 111500,
+            "chg_1d": 29.65
+          },
+          {
+            "code": "009830",
+            "name": "한화솔루션",
+            "price": 27750,
+            "chg_1d": 22.25
+          },
+          {
+            "code": "078600",
+            "name": "대주전자재료",
+            "price": 114300,
+            "chg_1d": 7.93
+          }
+        ]
+      },
+      {
+        "rank": 3,
         "no": 329,
         "name": "전력저장장치(ESS)",
-        "avg": 7.81,
-        "rise": 40,
-        "fall": 1,
-        "steady": 1,
+        "avg": 7.9,
+        "rise": 42,
+        "fall": 0,
+        "steady": 0,
         "total": 42,
         "stocks": [
           {
@@ -12580,16 +12650,16 @@
           {
             "code": "322000",
             "name": "HD현대에너지솔루션",
-            "price": 110300,
-            "chg_1d": 28.26
+            "price": 111500,
+            "chg_1d": 29.65
           }
         ]
       },
       {
-        "rank": 3,
+        "rank": 4,
         "no": 579,
         "name": "2차전지(나트륨이온)",
-        "avg": 7.67,
+        "avg": 7.7,
         "rise": 8,
         "fall": 0,
         "steady": 0,
@@ -12604,8 +12674,8 @@
           {
             "code": "006400",
             "name": "삼성SDI",
-            "price": 467000,
-            "chg_1d": 11.06
+            "price": 467500,
+            "chg_1d": 11.18
           },
           {
             "code": "247540",
@@ -12616,43 +12686,13 @@
         ]
       },
       {
-        "rank": 4,
-        "no": 595,
-        "name": "우주태양광(페로브스카이트 등)",
-        "avg": 7.63,
-        "rise": 10,
-        "fall": 0,
-        "steady": 0,
-        "total": 10,
-        "stocks": [
-          {
-            "code": "322000",
-            "name": "HD현대에너지솔루션",
-            "price": 110300,
-            "chg_1d": 28.26
-          },
-          {
-            "code": "009830",
-            "name": "한화솔루션",
-            "price": 27700,
-            "chg_1d": 22.03
-          },
-          {
-            "code": "078600",
-            "name": "대주전자재료",
-            "price": 114300,
-            "chg_1d": 7.93
-          }
-        ]
-      },
-      {
         "rank": 5,
         "no": 584,
         "name": "스페이스X(SpaceX)",
-        "avg": 7.17,
-        "rise": 14,
+        "avg": 7.09,
+        "rise": 13,
         "fall": 0,
-        "steady": 0,
+        "steady": 1,
         "total": 14,
         "stocks": [
           {
@@ -12664,14 +12704,14 @@
           {
             "code": "295310",
             "name": "에이치브이엠",
-            "price": 89200,
-            "chg_1d": 18.93
+            "price": 88700,
+            "chg_1d": 18.27
           },
           {
             "code": "321370",
             "name": "센서뷰",
-            "price": 1357,
-            "chg_1d": 12.15
+            "price": 1361,
+            "chg_1d": 12.48
           }
         ]
       },
@@ -12679,9 +12719,9 @@
         "rank": 6,
         "no": 467,
         "name": "모더나(MODERNA)",
-        "avg": 6.93,
-        "rise": 6,
-        "fall": 0,
+        "avg": 6.81,
+        "rise": 5,
+        "fall": 1,
         "steady": 0,
         "total": 6,
         "stocks": [
@@ -12694,8 +12734,8 @@
           {
             "code": "005690",
             "name": "파미셀",
-            "price": 10100,
-            "chg_1d": 6.65
+            "price": 10070,
+            "chg_1d": 6.34
           },
           {
             "code": "227950",
@@ -12709,7 +12749,7 @@
         "rank": 7,
         "no": 449,
         "name": "2차전지(생산)",
-        "avg": 6.46,
+        "avg": 6.41,
         "rise": 3,
         "fall": 0,
         "steady": 0,
@@ -12718,8 +12758,8 @@
           {
             "code": "006400",
             "name": "삼성SDI",
-            "price": 467000,
-            "chg_1d": 11.06
+            "price": 467500,
+            "chg_1d": 11.18
           },
           {
             "code": "096770",
@@ -12730,8 +12770,8 @@
           {
             "code": "373220",
             "name": "LG에너지솔루션",
-            "price": 353000,
-            "chg_1d": 3.22
+            "price": 352500,
+            "chg_1d": 3.07
           }
         ]
       },
@@ -12748,8 +12788,8 @@
           {
             "code": "354320",
             "name": "알멕",
-            "price": 70400,
-            "chg_1d": 25.49
+            "price": 71300,
+            "chg_1d": 27.09
           },
           {
             "code": "347700",
@@ -12760,13 +12800,13 @@
           {
             "code": "295310",
             "name": "에이치브이엠",
-            "price": 89200,
-            "chg_1d": 18.93
+            "price": 88700,
+            "chg_1d": 18.27
           }
         ]
       }
     ],
-    "time": "12.29(화) 17:11"
+    "time": "12.29(화) 17:33"
   },
   "closingReports": {
     "updated": "2026-12-29T17:05:00+09:00",
@@ -14373,5 +14413,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/29 17:11"
+  "updated": "12/29 17:33"
 }
