@@ -24,9 +24,9 @@
       "symbol": "KOSPI_NIGHT",
       "name": "🌙 코스피200 야간선물",
       "market": "KR",
-      "price": 795.7,
-      "chg_1d": -0.84,
-      "chg_5d": -0.84,
+      "price": 795.5,
+      "chg_1d": -0.87,
+      "chg_5d": -0.87,
       "dd_52w": null
     },
     {
@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1329.78,
-      "chg_1d": -0.26,
-      "chg_5d": -0.49,
+      "price": 1331.05,
+      "chg_1d": -0.17,
+      "chg_5d": -0.4,
       "high_52w": 1587.7,
       "dd_52w": -16.2
     },
@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7475.75,
-      "chg_1d": -0.06,
-      "chg_5d": 0.46,
+      "price": 7478.25,
+      "chg_1d": -0.03,
+      "chg_5d": 0.49,
       "high_52w": 7897.5,
       "dd_52w": -5.3
     },
@@ -92,19 +92,19 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28119.25,
-      "chg_1d": -0.23,
-      "chg_5d": -0.08,
+      "price": 28140.0,
+      "chg_1d": -0.16,
+      "chg_5d": -0.01,
       "high_52w": 31616.5,
-      "dd_52w": -11.1
+      "dd_52w": -11.0
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50807.0,
-      "chg_1d": -0.06,
-      "chg_5d": 0.64,
+      "price": 50816.0,
+      "chg_1d": -0.05,
+      "chg_5d": 0.66,
       "high_52w": 54884.0,
       "dd_52w": -7.4
     }
@@ -2364,6 +2364,14 @@
     }
   ],
   "news": [
+    {
+      "market": "US",
+      "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXNLZ3hyTG9NZnRFZ2xiUzVxTlpHYl9zUHktcHotY2ZLS0ZEQ3F2WWpMb3A2RTYtanBaQTYzSkpCeFBrMVZ5UTl2STJoRkN1UDEzdXY0RWFReXQxWUNiV2ZEZDFZSjFYcXZIT3Q3RktkSXI0TFdyX296TUFvYVNiMW5oRnQ5UWg1a0tSbTBHaDdmZw?oc=5",
+      "time": "12/29 22:07",
+      "ts": 1798549646.0
+    },
     {
       "market": "US",
       "title": "European stocks steady, US futures weaken as AI fears linger",
@@ -11912,13 +11920,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/28 10:00",
-        "o": 28130.5,
-        "h": 28207.25,
-        "l": 27996.5,
-        "c": 28061.0
-      },
-      {
         "t": "12/28 11:00",
         "o": 28061.5,
         "h": 28145.5,
@@ -12152,26 +12153,26 @@
       {
         "t": "12/29 21:00",
         "o": 28081.75,
-        "h": 28124.75,
+        "h": 28129.0,
         "l": 28064.5,
-        "c": 28121.0
+        "c": 28125.25
       },
       {
-        "t": "12/29 21:54",
-        "o": 28121.5,
-        "h": 28121.5,
-        "l": 28121.5,
-        "c": 28121.5
+        "t": "12/29 22:00",
+        "o": 28126.25,
+        "h": 28151.75,
+        "l": 28118.0,
+        "c": 28142.75
+      },
+      {
+        "t": "12/29 22:24",
+        "o": 28142.0,
+        "h": 28142.0,
+        "l": 28142.0,
+        "c": 28142.0
       }
     ],
     "ES=F": [
-      {
-        "t": "12/28 10:00",
-        "o": 7474.25,
-        "h": 7482.0,
-        "l": 7463.25,
-        "c": 7469.0
-      },
       {
         "t": "12/28 11:00",
         "o": 7469.0,
@@ -12411,11 +12412,18 @@
         "c": 7476.25
       },
       {
-        "t": "12/29 21:54",
-        "o": 7475.75,
-        "h": 7475.75,
-        "l": 7475.75,
-        "c": 7475.75
+        "t": "12/29 22:00",
+        "o": 7476.25,
+        "h": 7479.5,
+        "l": 7475.25,
+        "c": 7478.5
+      },
+      {
+        "t": "12/29 22:24",
+        "o": 7478.5,
+        "h": 7478.5,
+        "l": 7478.5,
+        "c": 7478.5
       }
     ],
     "^KS11": [
@@ -12845,8 +12853,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 28119.25,
-        "chg_1d": -0.23
+        "price": 28141.25,
+        "chg_1d": -0.15
       }
     ],
     "high52": [
@@ -13157,7 +13165,7 @@
         ]
       }
     ],
-    "time": "12.29(화) 22:03"
+    "time": "12.29(화) 22:34"
   },
   "closingReports": {
     "updated": "2026-12-29T21:43:00+09:00",
@@ -14887,5 +14895,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/29 22:04"
+  "updated": "12/29 22:34"
 }
