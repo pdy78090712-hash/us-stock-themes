@@ -82,6 +82,7 @@ KR_THEMES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kr_th
 with open(KR_THEMES_PATH, "r", encoding="utf-8") as _f:
     THEMES = US_THEMES + json.load(_f)
 
+CLOSING_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "closing-reports.json")
 AUDIO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "audio")
 DOWNLOADS_DIR = "/workspace/downloads"
 BRIEFING_RE = re.compile(r"^(morning|closing)-briefing-(\d{4}-\d{2}-\d{2})\.mp3$")
@@ -135,6 +136,21 @@ def load_briefings():
             })
     items.sort(key=lambda x: (x["date"], 1 if x["kind"] == "closing" else 0), reverse=True)
     return items
+
+
+def load_closing_reports():
+    """날짜별 장마감 시황정리 리포트(closing-reports.json)를 data.json에 실어 보낸다."""
+    try:
+        if os.path.isfile(CLOSING_PATH):
+            with open(CLOSING_PATH, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data, dict) and isinstance(data.get("reports"), list):
+                return data
+            if isinstance(data, list):
+                return {"updated": "", "reports": data}
+    except Exception:
+        pass
+    return {"updated": "", "reports": []}
 
 
 def fetch_yahoo(symbol):
@@ -688,6 +704,7 @@ def main():
         "kr_3gang": kr_3gang,
         "charts": fetch_charts(),
         "radar": radar,
+        "closingReports": load_closing_reports(),
         "briefings": load_briefings(),
         "sentiment": sentiment,
         "najuda_cal": najuda_cal,
