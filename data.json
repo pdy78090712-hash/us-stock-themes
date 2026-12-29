@@ -24,9 +24,9 @@
       "symbol": "KOSPI_NIGHT",
       "name": "🌙 코스피200 야간선물",
       "market": "KR",
-      "price": 796.75,
-      "chg_1d": -0.71,
-      "chg_5d": -0.71,
+      "price": 794.55,
+      "chg_1d": -0.98,
+      "chg_5d": -0.98,
       "dd_52w": null
     },
     {
@@ -72,41 +72,41 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1331.18,
-      "chg_1d": -0.16,
-      "chg_5d": -0.39,
+      "price": 1331.45,
+      "chg_1d": -0.14,
+      "chg_5d": -0.37,
       "high_52w": 1587.7,
-      "dd_52w": -16.2
+      "dd_52w": -16.1
     },
     {
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7475.25,
-      "chg_1d": -0.07,
-      "chg_5d": 0.45,
+      "price": 7468.25,
+      "chg_1d": -0.16,
+      "chg_5d": 0.36,
       "high_52w": 7897.5,
-      "dd_52w": -5.3
+      "dd_52w": -5.4
     },
     {
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28133.0,
-      "chg_1d": -0.18,
-      "chg_5d": -0.03,
+      "price": 28083.0,
+      "chg_1d": -0.36,
+      "chg_5d": -0.21,
       "high_52w": 31616.5,
-      "dd_52w": -11.0
+      "dd_52w": -11.2
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50754.0,
-      "chg_1d": -0.17,
-      "chg_5d": 0.53,
+      "price": 50740.0,
+      "chg_1d": -0.2,
+      "chg_5d": 0.51,
       "high_52w": 54884.0,
-      "dd_52w": -7.5
+      "dd_52w": -7.6
     }
   ],
   "themes": [
@@ -2269,8 +2269,8 @@
           "price": 385.83,
           "chg_1d": -1.95,
           "chg_5d": -1.91,
-          "high_52w": 469.4,
-          "dd_52w": -17.8,
+          "high_52w": 463.12,
+          "dd_52w": -16.7,
           "market": "US"
         },
         {
@@ -2365,12 +2365,20 @@
   ],
   "news": [
     {
+      "market": "KR",
+      "title": "은행→반도체→IT…내년 돈 버는 투자는 또 어디로?  [투자360]",
+      "source": "네이버·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002743083",
+      "time": "12/29 20:40",
+      "ts": 1798544418.0
+    },
+    {
       "market": "US",
       "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
       "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
-      "time": "12/29 19:44",
-      "ts": 1798541067.0
+      "time": "12/29 20:23",
+      "ts": 1798543431.0
     },
     {
       "market": "KR",
@@ -2468,6 +2476,14 @@
       "source": "세이브티커·SAVE PICK",
       "ts": 1798535630,
       "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "올해도 반복된 ‘부동산 불패’…코스피 7할, 전국 집값 상승률 하회",
+      "source": "아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DbEZ5LUJjazdOaEN0M2tyMU9hZEdNWFVnYzA1ZmJhNWtrcjZqaDdxdjF0aVNrY1pMWGxMcDFLMFJlOE9WS3k4QXZjd2ZWMjFuaXVSd1VOTmVkb25hYXROdVFzZ01WSFNfWm9uT0tR?oc=5",
+      "time": "12/29 18:13",
+      "ts": 1798535601.0
     },
     {
       "title": "유가, 미·이란 협상 교착·중동 선박 피격에 상승",
@@ -2703,6 +2719,14 @@
     },
     {
       "market": "US",
+      "title": "Goldman Sachs (GS.US) Warns of US Stock Market Volatility in 2027: Four Pillars Weakening, AI Bubble Bursting?",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFBjZ09xeldEQXRQZGpLcTUzbWZKb1kyMk14dEp3NGRsVGdvNThNRkxfOHh5NGs1MldDbktfaUFQR1VvSjVYUUJadUF0SjhYRHMxZENqM0N4RGxTRTZnb3NGaXI1R0U2TnZZYWlCakFaWjV3ekV5NXJIcXlPN2xjWEFpak5mZm50bG5nM0tzNzB0dDJONjVTS3k1ZkJxcGNhaGdJ?oc=5",
+      "time": "12/29 16:53",
+      "ts": 1798530783.0
+    },
+    {
+      "market": "US",
       "title": "Goldman Sachs (GS.US), 2027년 미국 주식 시장 변동성 경고: 네 가지 기둥 약화, AI 버블 붕괴?",
       "source": "Moomoo",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFBjZ09xeldEQXRQZGpLcTUzbWZKb1kyMk14dEp3NGRsVGdvNThNRkxfOHh5NGs1MldDbktfaUFQR1VvSjVYUUJadUF0SjhYRHMxZENqM0N4RGxTRTZnb3NGaXI1R0U2TnZZYWlCakFaWjV3ekV5NXJIcXlPN2xjWEFpak5mZm50bG5nM0tzNzB0dDJONjVTS3k1ZkJxcGNhaGdJ?oc=5",
@@ -2711,12 +2735,28 @@
       "title_en": "Goldman Sachs (GS.US) Warns of US Stock Market Volatility in 2027: Four Pillars Weakening, AI Bubble Bursting?"
     },
     {
+      "market": "KR",
+      "title": "[마감시황] 코스피, 개인 매수세에 1.93% 상승...5200선 회복",
+      "source": "한양경제",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02UV9uRGZKckQ1Z3c1TTBPM1hlbUJrN2l0VHlMSmdLZkF1bksxMlNqZ2hxYXNNUXhYbEZVS3RXS2hyYW5wQ2QtQ2d5WEFJaHB0Ui16dlNrMEpuOG51MjE0QkdPUWVGaTVOSW8zNU1MQWhZQQ?oc=5",
+      "time": "12/29 16:48",
+      "ts": 1798530486.0
+    },
+    {
       "title": "트럼프·미 의회, 쿠바 공습 놓고 정면충돌 예고",
       "time": "12/29 16:43",
       "market": "US",
       "source": "세이브티커·SAVE PICK",
       "ts": 1798530216,
       "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "KR",
+      "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uZk9hMWdReEtDTzJQaEJISk9uN1RuUl82M3FhMFpnaUs5RW5XY2FwNTh2THpGUFphSXJKSGF6ZXo5a29DdzExdUxFSW1ycUNPZ3d0VkVnOUtsam_SAWBBVV95cUxOSDNVbE9HNnZkZExyeW9XX0p1RXV1VVFzaGotSUNWR0hkNE01VjlOdFY5aXZWdVo3RGlIV1ZadEk0ZjFsVGxReVp5bWhDanowTnF0TTRHSGNSQ3oxNTF1NFU?oc=5",
+      "time": "12/29 16:34",
+      "ts": 1798529660.0
     },
     {
       "title": "미국의 캐나다산 자동차·부품 관세 25%→50% 인상 시한 임박",
@@ -4607,6 +4647,14 @@
     },
     {
       "market": "US",
+      "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "time": "12/29 06:58",
+      "ts": 1798495105.0
+    },
+    {
+      "market": "US",
       "title": "압박을 받고 있는 세계 주식, 미국의 쿠바 공격 이후 달러 상승",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
@@ -4932,6 +4980,14 @@
       "source": "세이브티커·SAVE PICK",
       "ts": 1798473600,
       "link": "https://www.saveticker.com/news?label_group=2"
+    },
+    {
+      "market": "US",
+      "title": "How Did the US Stock Market React to Trump’s Attack on Cuba?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNC1sUkc0djIxS3RaTFFkZnJDbmhaOGQ4MVJmUkpHUTBjZ0ZlR1VpVUREZXhMVXRXdjl2ZTIxaDktcWlSOU5MbGthbXNNdjVKZUlmNE1PYkNDd1otNEM2cXVEOU80Um1uaU1Nc3BDRGVlbC10ZC0wV3gtcDdpdVRRWXY3bHpadUtMQ19Kemd1UlIxN3pi?oc=5",
+      "time": "12/29 00:35",
+      "ts": 1798472137.0
     },
     {
       "market": "US",
@@ -11816,13 +11872,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/28 08:00",
-        "o": 28230.0,
-        "h": 28283.0,
-        "l": 28053.5,
-        "c": 28109.5
-      },
-      {
         "t": "12/28 09:00",
         "o": 28106.75,
         "h": 28143.25,
@@ -12058,24 +12107,24 @@
         "o": 28115.5,
         "h": 28136.75,
         "l": 28097.25,
-        "c": 28127.25
+        "c": 28117.5
       },
       {
-        "t": "12/29 19:58",
-        "o": 28132.25,
-        "h": 28132.25,
-        "l": 28132.25,
-        "c": 28132.25
+        "t": "12/29 20:00",
+        "o": 28116.75,
+        "h": 28123.25,
+        "l": 28077.5,
+        "c": 28081.5
+      },
+      {
+        "t": "12/29 20:53",
+        "o": 28079.75,
+        "h": 28079.75,
+        "l": 28079.75,
+        "c": 28079.75
       }
     ],
     "ES=F": [
-      {
-        "t": "12/28 08:00",
-        "o": 7493.0,
-        "h": 7498.0,
-        "l": 7467.0,
-        "c": 7469.5
-      },
       {
         "t": "12/28 09:00",
         "o": 7469.25,
@@ -12312,14 +12361,21 @@
         "o": 7470.0,
         "h": 7475.5,
         "l": 7467.5,
-        "c": 7474.0
+        "c": 7472.0
       },
       {
-        "t": "12/29 19:58",
-        "o": 7475.25,
-        "h": 7475.25,
-        "l": 7475.25,
-        "c": 7475.25
+        "t": "12/29 20:00",
+        "o": 7472.25,
+        "h": 7473.5,
+        "l": 7467.25,
+        "c": 7467.75
+      },
+      {
+        "t": "12/29 20:53",
+        "o": 7467.75,
+        "h": 7467.75,
+        "l": 7467.75,
+        "c": 7467.75
       }
     ],
     "^KS11": [
@@ -12749,8 +12805,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 28132.5,
-        "chg_1d": -0.19
+        "price": 28082.0,
+        "chg_1d": -0.36
       }
     ],
     "high52": [
@@ -13061,7 +13117,7 @@
         ]
       }
     ],
-    "time": "12.29(화) 20:08"
+    "time": "12.29(화) 21:03"
   },
   "closingReports": {
     "updated": "2026-12-29T20:06:00+09:00",
@@ -14737,5 +14793,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/29 20:08"
+  "updated": "12/29 21:03"
 }
