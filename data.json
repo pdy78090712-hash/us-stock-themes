@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1331.38,
-      "chg_1d": -0.14,
-      "chg_5d": -0.37,
+      "price": 1331.8,
+      "chg_1d": -0.11,
+      "chg_5d": -0.34,
       "high_52w": 1587.7,
       "dd_52w": -16.1
     },
@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7453.75,
-      "chg_1d": -0.35,
-      "chg_5d": 0.16,
+      "price": 7452.25,
+      "chg_1d": -0.37,
+      "chg_5d": 0.14,
       "high_52w": 7897.5,
       "dd_52w": -5.6
     },
@@ -92,7 +92,7 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28006.25,
+      "price": 28008.25,
       "chg_1d": -0.63,
       "chg_5d": -0.48,
       "high_52w": 31616.5,
@@ -102,9 +102,9 @@
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50827.0,
-      "chg_1d": -0.03,
-      "chg_5d": 0.68,
+      "price": 50820.0,
+      "chg_1d": -0.04,
+      "chg_5d": 0.67,
       "high_52w": 54884.0,
       "dd_52w": -7.4
     }
@@ -2366,6 +2366,62 @@
   "news": [
     {
       "market": "KR",
+      "title": "AI 가 진짜 지구를 지배 할거 같어..",
+      "source": "텔레그램·여의도스토리",
+      "link": "https://t.me/YeouidoStory2/121802",
+      "time": "12/30 07:01",
+      "ts": 1798581673.0
+    },
+    {
+      "market": "KR",
+      "title": "노망난 전쟁광 늙은이 한대 맞아봐야...잘못 했다고 할거 같은데 이런 소리 했다고...누군간 미국 대통령 욕한다고 빨갱이 라고 댓글 달겟지...",
+      "source": "텔레그램·여의도스토리",
+      "link": "https://t.me/YeouidoStory2/121801",
+      "time": "12/30 07:00",
+      "ts": 1798581622.0
+    },
+    {
+      "market": "KR",
+      "title": "반도체가 이끈 '수출 1조달러' 시대…K산업 성적표",
+      "source": "연합뉴스 한민족센터",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xaklVaTl5aGdJSTA0czY3NV9KWkNuNmgzTmsxd2xtUUsxNy0zWWppWDV6R2FkVU0zVkZ4LS00WmZOVngxV0lDZ3FSUTlYbjFySU05aGF3aE9valYwbVJhNGRjbGVlWjlrZ3FmU2FjbUlHeDFF?oc=5",
+      "time": "12/30 06:52",
+      "ts": 1798581156.0
+    },
+    {
+      "market": "KR",
+      "title": "AI 우려·국채금리 상승…뉴욕증시 연말 투심 위축 [월스트리트in]",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006432532",
+      "time": "12/30 06:47",
+      "ts": 1798580830.0
+    },
+    {
+      "market": "KR",
+      "title": "월가, 유가 눈높이 하향…종전 뒤 원유 쏟아진다 [글로벌 머니플로우]",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001277934",
+      "time": "12/30 06:46",
+      "ts": 1798580794.0
+    },
+    {
+      "market": "KR",
+      "title": "고래 싸움에 신난 개미들…주가 74% 폭등에 \"흐뭇한 연말\" [종목+]",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005371217",
+      "time": "12/30 06:31",
+      "ts": 1798579880.0
+    },
+    {
+      "market": "KR",
+      "title": "'주식 사자니 겁나고 현금 놀리자니 아깝고'…4조 몰린 곳 [분석+]",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005371215",
+      "time": "12/30 06:31",
+      "ts": 1798579875.0
+    },
+    {
+      "market": "KR",
       "title": "모닝 브리핑. 미 증시 하락시킨 돌발 악재들. AI 해킹, 청문회 파장 분석. 주요 특징주와 뉴스. 블룸버그 한국 증시 특집 기사 분석. 연초 장세 가늠할 신호 …",
       "source": "텔레그램·시황맨",
       "link": "https://t.me/shmstory/9379",
@@ -2379,6 +2435,15 @@
       "link": "https://t.me/YeouidoStory2/121799",
       "time": "12/30 06:24",
       "ts": 1798579473.0
+    },
+    {
+      "market": "US",
+      "title": "AI 우려로 주식 하락 마감, 수익률 상승으로 주의 환기",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+      "time": "12/30 06:23",
+      "ts": 1798579439.0,
+      "title_en": "Equities end lower as AI worries, rising yields stir caution"
     },
     {
       "market": "KR",
@@ -12308,14 +12373,14 @@
         "o": 28020.75,
         "h": 28026.25,
         "l": 27988.5,
-        "c": 28005.5
+        "c": 28008.75
       },
       {
-        "t": "12/30 06:23",
-        "o": 28005.5,
-        "h": 28005.5,
-        "l": 28005.5,
-        "c": 28005.5
+        "t": "12/30 06:53",
+        "o": 28008.25,
+        "h": 28008.25,
+        "l": 28008.25,
+        "c": 28008.25
       }
     ],
     "ES=F": [
@@ -12562,14 +12627,14 @@
         "o": 7455.25,
         "h": 7456.0,
         "l": 7450.5,
-        "c": 7453.5
+        "c": 7452.5
       },
       {
-        "t": "12/30 06:23",
-        "o": 7453.5,
-        "h": 7453.5,
-        "l": 7453.5,
-        "c": 7453.5
+        "t": "12/30 06:53",
+        "o": 7452.5,
+        "h": 7452.5,
+        "l": 7452.5,
+        "c": 7452.5
       }
     ],
     "^KS11": [
@@ -12992,7 +13057,7 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 28006.0,
+        "price": 28008.25,
         "chg_1d": -0.63
       }
     ],
@@ -13304,7 +13369,7 @@
         ]
       }
     ],
-    "time": "12.30(수) 06:33"
+    "time": "12.30(수) 07:03"
   },
   "closingReports": {
     "updated": "2026-12-29T21:43:00+09:00",
@@ -15034,5 +15099,5 @@
       "tag": "보호예수"
     }
   ],
-  "updated": "12/30 06:33"
+  "updated": "12/30 07:03"
 }
