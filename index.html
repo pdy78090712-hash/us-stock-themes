@@ -335,6 +335,43 @@
     color: var(--sub);
     font-size: 14px;
   }
+
+  .radar-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 2px 2px 10px; }
+  .radar-title { font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
+  .radar-sub { font-size: 14px; color: var(--sub); font-weight: 700; white-space: nowrap; }
+  .radar-idx-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
+  .radar-idx { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+  .radar-idx-top { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
+  .radar-idx-name { font-size: 15px; color: var(--sub); font-weight: 700; }
+  .radar-idx-chg { font-size: 16px; font-weight: 900; }
+  .radar-idx-val { font-size: 24px; font-weight: 900; margin-top: 2px; letter-spacing: -0.3px; }
+  .radar-sec { font-size: 18px; font-weight: 900; margin: 16px 2px 8px; }
+  .radar-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 10px; }
+  .radar-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 13px; text-decoration: none; color: inherit; }
+  .radar-row-name { font-size: 17px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .radar-tag { font-size: 13px; color: var(--sub); font-weight: 600; margin-left: 5px; }
+  .radar-row-right { display: flex; align-items: baseline; gap: 10px; flex-shrink: 0; }
+  .radar-row-price { font-size: 15px; font-weight: 700; color: #374151; }
+  .radar-row-chg { font-size: 17px; font-weight: 900; min-width: 68px; text-align: right; }
+  .radar-theme { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 13px 8px; }
+  .radar-theme-head { display: flex; align-items: baseline; gap: 6px; }
+  .radar-rank { font-size: 15px; font-weight: 800; color: var(--sub); }
+  .radar-theme-name { font-size: 17px; font-weight: 900; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .radar-theme-cnt { font-size: 13px; font-weight: 800; white-space: nowrap; }
+  .radar-theme-cnt .u { color: var(--up); }
+  .radar-theme-cnt .d { color: var(--down); }
+  .radar-theme-avg { font-size: 18px; font-weight: 900; margin-left: 6px; white-space: nowrap; }
+  .radar-bar { height: 3px; border-radius: 2px; background: #dbeafe; overflow: hidden; margin: 6px 0 7px; }
+  .radar-bar > div { height: 100%; background: #dc2626; }
+  .radar-stock { display: flex; align-items: baseline; gap: 8px; padding: 5px 0; border-top: 1px solid #f1f5f9; text-decoration: none; color: inherit; }
+  .radar-stock:first-of-type { border-top: none; }
+  .radar-stock-name { font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .radar-stock-price { font-size: 14px; font-weight: 600; color: #374151; margin-left: auto; white-space: nowrap; }
+  .radar-stock-chg { font-size: 15.5px; font-weight: 800; min-width: 66px; text-align: right; white-space: nowrap; }
+  @media (max-width: 640px) {
+    .radar-idx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .radar-grid { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
@@ -355,6 +392,7 @@
     <button class="m-tab" data-m="CAL" onclick="setMarket('CAL')">📅 일정</button>
     <button class="m-tab" data-m="BRIEF" onclick="setMarket('BRIEF')">🎙️ 브리핑</button>
     <button class="m-tab" data-m="3GANG" onclick="setMarket('3GANG')">🎯 3강 타점</button>
+    <button class="m-tab" data-m="RADAR" onclick="setMarket('RADAR')">📡 증시 레이더</button>
   </div>
 
   <div id="indices" class="indices"></div>
@@ -542,7 +580,7 @@ function selectCalDay(ymd) { calSelected = ymd; render(); }
 function renderChart() {
   const box = document.getElementById("chartBox");
   if (!box) return;
-  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG") {
+  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR") {
     box.style.display = "none";
     return;
   }
@@ -644,7 +682,7 @@ function renderSentBar() {
   const el = document.getElementById("sentBar");
   if (!el) return;
   const s = state.sentiment || {};
-  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG") {
+  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR") {
     el.innerHTML = "";
     return;
   }
@@ -677,7 +715,74 @@ function render() {
 
   const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
   const themesEl = document.getElementById("themes");
+  const swEl = document.querySelector(".search-wrap");
+  if (swEl) swEl.style.display = activeMarket === "RADAR" ? "none" : "";
   renderSentBar();
+
+  if (activeMarket === "RADAR") {
+    document.getElementById("indices").style.display = "none";
+    document.getElementById("chips").innerHTML = "";
+    renderChart();
+    const r = state.radar || {};
+    const rIdx = r.indices || [];
+    const rThemes = r.top_themes || [];
+    const rHigh = r.high52 || [];
+    if (!rIdx.length && !rThemes.length && !rHigh.length) {
+      themesEl.innerHTML = `<div class="empty">증시 레이더 데이터를 불러오는 중이에요.</div>`;
+      return;
+    }
+    const fmtIdx = v => (v === null || v === undefined) ? "-" : Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const fmtWon = v => (v === null || v === undefined) ? "-" : Math.round(v).toLocaleString("ko-KR") + "원";
+    const idxHtml = rIdx.map(i => `
+      <div class="radar-idx">
+        <div class="radar-idx-top">
+          <span class="radar-idx-name">${i.name}</span>
+          <span class="radar-idx-chg ${cls(i.chg_1d)}">${fmtPct(i.chg_1d)}</span>
+        </div>
+        <div class="radar-idx-val">${fmtIdx(i.price)}</div>
+      </div>`).join("");
+    const highHtml = rHigh.map(h => `
+      <a class="radar-row" href="https://finance.naver.com/item/main.naver?code=${h.code}" target="_blank" rel="noopener">
+        <span class="radar-row-name">${h.name}${h.tag ? `<span class="radar-tag">${h.tag}</span>` : ""}</span>
+        <span class="radar-row-right">
+          <span class="radar-row-price">${fmtWon(h.price)}</span>
+          <span class="radar-row-chg ${cls(h.chg_1d)}">${fmtPct(h.chg_1d)}</span>
+        </span>
+      </a>`).join("");
+    const themeHtml = rThemes.map(t => {
+      const total = (t.rise || 0) + (t.fall || 0);
+      const upPct = total ? Math.round((t.rise || 0) / total * 100) : 0;
+      const stHtml = (t.stocks || []).map(s => `
+        <a class="radar-stock" href="https://finance.naver.com/item/main.naver?code=${s.code}" target="_blank" rel="noopener">
+          <span class="radar-stock-name">${s.name}</span>
+          <span class="radar-stock-price">${fmtWon(s.price)}</span>
+          <span class="radar-stock-chg ${cls(s.chg_1d)}">${fmtPct(s.chg_1d)}</span>
+        </a>`).join("");
+      return `
+        <div class="radar-theme">
+          <div class="radar-theme-head">
+            <span class="radar-rank">${String(t.rank).padStart(2, "0")}</span>
+            <span class="radar-theme-name">${t.name}</span>
+            <span class="radar-theme-cnt"><span class="u">▲${t.rise}</span> <span class="d">▼${t.fall}</span></span>
+            <span class="radar-theme-avg ${cls(t.avg)}">${(t.avg > 0 ? "+" : "") + Number(t.avg).toFixed(2)}%</span>
+          </div>
+          <div class="radar-bar"><div style="width:${upPct}%"></div></div>
+          ${stHtml}
+        </div>`;
+    }).join("");
+    themesEl.innerHTML = `
+      <div class="radar-head">
+        <div class="radar-title">📡 증시 레이더 · 오늘의 강세 테마</div>
+        <div class="radar-sub">${r.time || state.updated || ""} 기준</div>
+      </div>
+      <div class="radar-idx-grid">${idxHtml}</div>
+      <div class="radar-sec">오늘 52주 신고가</div>
+      <div class="radar-grid">${highHtml || `<div class="empty" style="padding:14px;">52주 신고가 종목이 없어요.</div>`}</div>
+      <div class="radar-sec">강세 테마 TOP 8</div>
+      <div class="radar-grid">${themeHtml || `<div class="empty" style="padding:14px;">강세 테마 데이터가 없어요.</div>`}</div>
+    `;
+    return;
+  }
 
   if (activeMarket === "SENT") {
     document.getElementById("indices").style.display = "none";

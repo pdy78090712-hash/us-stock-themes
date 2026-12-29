@@ -355,6 +355,155 @@ def fetch_krx_futures():
     return out
 
 
+def _radar_num(v):
+    try:
+        return float(str(v).replace(",", ""))
+    except Exception:
+        return None
+
+
+def _radar_json(url, timeout=5):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def fetch_radar_indices(quotes=None):
+    out = []
+    for code, name in [("KOSPI", "코스피"), ("KOSDAQ", "코스닥"), ("KPI200", "코스피200")]:
+        px = pct = None
+        try:
+            d = _radar_json(f"https://polling.finance.naver.com/api/realtime/domestic/index/{code}", timeout=4)["datas"][0]
+            px = _radar_num(d.get("closePrice"))
+            pct = _radar_num(d.get("fluctuationsRatio"))
+        except Exception:
+            pass
+        if px is None:
+            try:
+                d = _radar_json(f"https://m.stock.naver.com/api/index/{code}/basic", timeout=4)
+                px = _radar_num(d.get("closePrice"))
+                pct = _radar_num(d.get("fluctuationsRatio"))
+            except Exception:
+                pass
+        if px is not None:
+            out.append({"key": code, "name": name, "price": round(px, 2), "chg_1d": round(pct or 0.0, 2)})
+    nq = None
+    try:
+        res = _radar_json("https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?range=1d&interval=5m", timeout=5)["chart"]["result"][0]
+        meta = res["meta"]
+        px = meta.get("regularMarketPrice")
+        prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+        if px is None:
+            closes = [c for c in res.get("indicators", {}).get("quote", [{}])[0].get("close", []) if c is not None]
+            px = closes[-1] if closes else None
+        if px is not None:
+            nq = {"key": "NQ=F", "name": "나스닥 선물", "price": round(float(px), 2),
+                  "chg_1d": round((float(px) - float(prev)) / float(prev) * 100, 2) if prev else 0.0}
+    except Exception:
+        pass
+    if nq is None and quotes and quotes.get("NQ=F") and quotes["NQ=F"].get("price") is not None:
+        q = quotes["NQ=F"]
+        nq = {"key": "NQ=F", "name": "나스닥 선물", "price": q["price"], "chg_1d": q.get("chg_1d", 0.0)}
+    if nq:
+        out.append(nq)
+    return out
+
+
+def fetch_top_themes(n=8):
+    try:
+        groups = _radar_json("https://m.stock.naver.com/api/stocks/theme?page=1&pageSize=100", timeout=6).get("groups") or []
+    except Exception:
+        return []
+    groups = sorted(groups, key=lambda g: _radar_num(g.get("changeRate")) or 0.0, reverse=True)[:n]
+
+    def _detail(g):
+        stocks = []
+        try:
+            dd = _radar_json(f"https://m.stock.naver.com/api/stocks/theme/{g.get('no')}?page=1&pageSize=50", timeout=5)
+            for s in dd.get("stocks") or []:
+                if s.get("stockEndType") not in (None, "stock"):
+                    continue
+                px = _radar_num(s.get("closePrice"))
+                pct = _radar_num(s.get("fluctuationsRatio"))
+                if px is None or pct is None:
+                    continue
+                stocks.append({"code": s.get("itemCode"), "name": s.get("stockName"), "price": round(px), "chg_1d": round(pct, 2)})
+        except Exception:
+            pass
+        stocks.sort(key=lambda x: x["chg_1d"], reverse=True)
+        return stocks[:3]
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        details = list(ex.map(_detail, groups))
+    out = []
+    for i, (g, stocks) in enumerate(zip(groups, details)):
+        out.append({
+            "rank": i + 1, "no": g.get("no"), "name": g.get("name"),
+            "avg": round(_radar_num(g.get("changeRate")) or 0.0, 2),
+            "rise": int(g.get("riseCount") or 0), "fall": int(g.get("fallCount") or 0),
+            "steady": int(g.get("steadyCount") or 0), "total": int(g.get("totalCount") or 0),
+            "stocks": stocks,
+        })
+    return out
+
+
+def fetch_high52(top_themes, limit=8):
+    items, seen = [], set()
+    for mkt in ("KOSPI", "KOSDAQ"):
+        for start in (0, 100):
+            try:
+                d = _radar_json(f"https://m.stock.naver.com/api/stocks/high52week/{mkt}?startIdx={start}&pageSize=100", timeout=6)
+            except Exception:
+                break
+            rows = d.get("stocks") or []
+            for s in rows:
+                if s.get("stockEndType") != "stock":
+                    continue
+                code = str(s.get("itemCode") or "")
+                name = str(s.get("stockName") or "").strip()
+                if not code or not name or code in seen or "클래스" in name:
+                    continue
+                px = _radar_num(s.get("closePrice"))
+                pct = _radar_num(s.get("fluctuationsRatio"))
+                vol = _radar_num(s.get("accumulatedTradingVolumeRaw")) or _radar_num(s.get("accumulatedTradingVolume")) or 0
+                if px is None or pct is None or vol <= 0:
+                    continue
+                seen.add(code)
+                items.append({
+                    "code": code, "name": name, "price": round(px), "chg_1d": round(pct, 2),
+                    "market": mkt, "tv": _radar_num(s.get("accumulatedTradingValueRaw")) or 0.0,
+                })
+            if len(rows) < 100:
+                break
+    theme_of = {}
+    for t in top_themes:
+        for st in t.get("stocks") or []:
+            theme_of.setdefault(st["code"], t["name"])
+    items.sort(key=lambda x: x["tv"], reverse=True)
+    out = []
+    for it in items[:limit]:
+        tag = "신규상장" if re.search(r"[A-Za-z]", it["code"]) else theme_of.get(it["code"], "")
+        out.append({"code": it["code"], "name": it["name"], "tag": tag, "price": it["price"],
+                    "chg_1d": it["chg_1d"], "market": it["market"]})
+    return out
+
+
+def fetch_radar(quotes=None):
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+        f_themes = ex.submit(fetch_top_themes, 8)
+        f_idx = ex.submit(fetch_radar_indices, quotes)
+        themes = f_themes.result()
+        indices = f_idx.result()
+    high52 = fetch_high52(themes, 8)
+    wd = ["월", "화", "수", "목", "금", "토", "일"][datetime.now(KST).weekday()]
+    return {
+        "indices": indices,
+        "high52": high52,
+        "top_themes": themes,
+        "time": datetime.now(KST).strftime("%m.%d") + f"({wd}) " + datetime.now(KST).strftime("%H:%M"),
+    }
+
+
 def fetch_charts():
     charts = {}
     for key, sym, rng, itv in [
@@ -505,6 +654,7 @@ def main():
             except Exception:
                 quotes[sym] = {"symbol": sym, "price": None, "chg_1d": 0.0, "chg_5d": 0.0, "dd_52w": None}
     quotes.update(fetch_krx_futures())
+    radar = fetch_radar(quotes)
 
     sentiment, najuda_cal = fetch_najuda()
     cafe_digest = {}
@@ -537,6 +687,7 @@ def main():
         "cafe_digest": cafe_digest,
         "kr_3gang": kr_3gang,
         "charts": fetch_charts(),
+        "radar": radar,
         "briefings": load_briefings(),
         "sentiment": sentiment,
         "najuda_cal": najuda_cal,
