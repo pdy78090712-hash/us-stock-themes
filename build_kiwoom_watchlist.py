@@ -205,10 +205,29 @@ def _yahoo_one(sym):
     j = _get_json(url, timeout=6)
     res = j["chart"]["result"][0]
     meta = res["meta"]
-    closes = [c for c in (res.get("indicators", {}).get("quote", [{}])[0].get("close") or []) if c is not None]
-    price = meta.get("regularMarketPrice") or (closes[-1] if closes else None)
-    prev = closes[-2] if len(closes) >= 2 else (meta.get("chartPreviousClose") or meta.get("previousClose"))
-    chg = ((float(price) - float(prev)) / float(prev) * 100.0) if (price is not None and prev) else 0.0
+    timestamps = res.get("timestamp") or []
+    closes = (res.get("indicators", {}).get("quote", [{}])[0].get("close") or [])
+    valid = [(t, float(c)) for t, c in zip(timestamps, closes) if c is not None]
+    price = meta.get("regularMarketPrice") or (valid[-1][1] if valid else None)
+    prev = None
+    rmt = meta.get("regularMarketTime")
+    off = meta.get("gmtoffset") or 0
+    if valid and rmt is not None:
+        try:
+            rmt_date = datetime.fromtimestamp(rmt + off, tz=timezone.utc).date()
+            last_date = datetime.fromtimestamp(valid[-1][0] + off, tz=timezone.utc).date()
+            prev = valid[-1][1] if last_date < rmt_date else (valid[-2][1] if len(valid) >= 2 else None)
+        except Exception:
+            prev = None
+    if prev is None and len(valid) >= 2:
+        prev = valid[-2][1]
+    if prev:
+        chg = ((float(price) - float(prev)) / float(prev) * 100.0) if price is not None else 0.0
+    elif meta.get("regularMarketChangePercent") is not None:
+        chg = float(meta["regularMarketChangePercent"])
+    else:
+        prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+        chg = ((float(price) - float(prev)) / float(prev) * 100.0) if (price is not None and prev) else 0.0
     return {
         "price": round(float(price), 2) if price is not None else None,
         "chg": round(chg, 2),

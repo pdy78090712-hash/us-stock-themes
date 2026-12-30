@@ -183,7 +183,29 @@ def fetch_chart(symbol):
             last_ts, last_close, last_vol, _ = valid[-1]
             price = meta.get("regularMarketPrice")
             price = float(price) if price is not None else last_close
-            prev = valid[-2][1] if len(valid) >= 2 else meta.get("chartPreviousClose")
+            gmtoffset = meta.get("gmtoffset")
+            if gmtoffset is None:
+                gmtoffset = -18000
+            # 최신 거래일 봉이 아직 없으면(None) 마지막 봉 종가가 직전 거래일 종가다.
+            prev = None
+            rmt = meta.get("regularMarketTime")
+            if rmt is not None and last_ts is not None:
+                try:
+                    rmt_date = datetime.fromtimestamp(rmt + gmtoffset, tz=timezone.utc).date()
+                    last_date = datetime.fromtimestamp(last_ts + gmtoffset, tz=timezone.utc).date()
+                    if last_date < rmt_date:
+                        prev = last_close
+                    elif len(valid) >= 2:
+                        prev = valid[-2][1]
+                except Exception:
+                    prev = None
+            if prev is None:
+                if len(valid) >= 2:
+                    prev = valid[-2][1]
+                elif meta.get("regularMarketChangePercent") is not None:
+                    prev = price / (1.0 + float(meta["regularMarketChangePercent"]) / 100.0) if price else None
+                else:
+                    prev = meta.get("chartPreviousClose")
             chg_1d = ((price - prev) / prev * 100.0) if (price and prev) else 0.0
             high52 = meta.get("fiftyTwoWeekHigh")
             if not high52:
@@ -191,9 +213,6 @@ def fetch_chart(symbol):
                 high52 = max(hs) if hs else None
             high52 = float(high52) if high52 else None
             dd52 = ((price - high52) / high52 * 100.0) if (price and high52) else None
-            gmtoffset = meta.get("gmtoffset")
-            if gmtoffset is None:
-                gmtoffset = -18000
             session_date = None
             if last_ts:
                 session_date = datetime.fromtimestamp(last_ts + gmtoffset, tz=timezone.utc).date().isoformat()

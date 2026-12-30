@@ -153,6 +153,44 @@ def load_closing_reports():
     return {"updated": "", "reports": []}
 
 
+def _yahoo_chg_1d(meta, valid_bars, price):
+    """야후 일봉에서 '직전 거래일 종가' 대비 1거래일 등락률(%)을 계산한다.
+
+    range=5d 일봉은 최신 거래일 봉이 None이거나 아예 없을 때가 있다
+    (예: ^KS11·^KQ11은 장 마감 뒤에도 최신 봉이 None, 국내 개별주는 봉 반영이 늦음).
+    그 상태에서 closes[-2]를 쓰면 이틀 전 종가와 비교한 2거래일 등락률이 나온다.
+    봉 날짜와 meta.regularMarketTime(거래소 시간대) 날짜를 비교해 직전 종가를 고른다.
+    """
+    if price is None:
+        return 0.0
+    prev = None
+    rmt = meta.get("regularMarketTime")
+    off = meta.get("gmtoffset") or 0
+    if valid_bars and rmt is not None:
+        try:
+            rmt_date = datetime.fromtimestamp(rmt + off, tz=timezone.utc).date()
+            last_date = datetime.fromtimestamp(valid_bars[-1][0] + off, tz=timezone.utc).date()
+            if last_date < rmt_date:
+                # 오늘 봉이 아직 없음 → 마지막 봉의 종가가 직전 거래일 종가
+                prev = valid_bars[-1][1]
+            elif len(valid_bars) >= 2:
+                prev = valid_bars[-2][1]
+        except Exception:
+            prev = None
+    if prev is None and len(valid_bars) >= 2:
+        prev = valid_bars[-2][1]
+    if prev:
+        return round((float(price) - prev) / prev * 100.0, 2)
+    # 일봉이 아예 없는 선물(ES=F 등) → 야후가 주는 당일 등락률
+    pct = meta.get("regularMarketChangePercent")
+    if pct is not None:
+        return round(float(pct), 2)
+    prev_c = meta.get("chartPreviousClose")
+    if prev_c:
+        return round((float(price) - float(prev_c)) / float(prev_c) * 100.0, 2)
+    return 0.0
+
+
 def fetch_yahoo(symbol):
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?interval=1d&range=5d"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -160,15 +198,16 @@ def fetch_yahoo(symbol):
         payload = json.loads(resp.read().decode("utf-8"))
     res = payload["chart"]["result"][0]
     meta = res["meta"]
-    closes = [c for c in res.get("indicators", {}).get("quote", [{}])[0].get("close", []) if c is not None]
-    price = meta.get("regularMarketPrice") or (closes[-1] if closes else None)
-    prev_1d = closes[-2] if len(closes) >= 2 else meta.get("chartPreviousClose")
-    prev_5d = meta.get("chartPreviousClose") or (closes[0] if closes else price)
+    timestamps = res.get("timestamp") or []
+    closes = res.get("indicators", {}).get("quote", [{}])[0].get("close", [])
+    valid = [(t, float(c)) for t, c in zip(timestamps, closes) if c is not None]
+    price = meta.get("regularMarketPrice") or (valid[-1][1] if valid else None)
+    prev_5d = meta.get("chartPreviousClose") or (valid[0][1] if valid else price)
     high_52w = meta.get("fiftyTwoWeekHigh")
     return {
         "symbol": symbol,
         "price": round(float(price), 2) if price is not None else None,
-        "chg_1d": round(float(((price - prev_1d) / prev_1d * 100) if (price and prev_1d) else 0.0), 2),
+        "chg_1d": _yahoo_chg_1d(meta, valid, price),
         "chg_5d": round(float(((price - prev_5d) / prev_5d * 100) if (price and prev_5d) else 0.0), 2),
         "high_52w": round(float(high_52w), 2) if high_52w else None,
         "dd_52w": round(float(((price - high_52w) / high_52w * 100)), 1) if (price and high_52w) else None,
