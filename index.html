@@ -372,6 +372,31 @@
     .radar-idx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .radar-grid { grid-template-columns: 1fr; }
   }
+  /* ── 🚨 시장경보 종목(투자경고·투자위험·단기과열) ── */
+  .ma-block { margin-top: 4px; }
+  .ma-sec-head { display: flex; align-items: baseline; gap: 8px; margin: 16px 2px 6px; flex-wrap: wrap; }
+  .ma-sec-title { font-size: 18px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
+  .ma-sec-title::before { content: ""; width: 4px; height: 16px; border-radius: 2px; background: #f59e0b; }
+  .ma-sec-title.danger::before { background: #dc2626; }
+  .ma-sec-title.hot::before { background: #ea580c; }
+  .ma-sec-sub { font-size: 13px; color: var(--sub); font-weight: 700; }
+  .ma-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+  .ma-table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 600px; }
+  .ma-table th { font-size: 12.5px; color: var(--sub); font-weight: 700; text-align: right; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; background: #f8fafc; }
+  .ma-table th:first-child, .ma-table td:first-child { text-align: left; }
+  .ma-table td { padding: 8px 10px; border-top: 1px solid #f1f5f9; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ma-table tr:first-child td { border-top: none; }
+  .ma-name { font-weight: 800; color: inherit; text-decoration: none; }
+  .ma-name:hover { text-decoration: underline; }
+  .ma-tag { font-size: 11.5px; color: var(--sub); font-weight: 600; margin-left: 5px; }
+  .ma-sub { font-size: 11px; color: var(--sub); font-weight: 600; margin-left: 5px; }
+  .ma-badge { display: inline-block; font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .ma-badge.ok { background: #ccfbf1; color: #0f766e; }
+  .ma-badge.bad { background: #fee2e2; color: #b91c1c; }
+  .ma-badge.na { background: #f1f5f9; color: #64748b; }
+  .ma-note { font-size: 12.5px; color: var(--sub); line-height: 1.55; margin: 8px 2px 2px; }
+  .ma-other { font-size: 12.5px; color: var(--sub); margin: 6px 2px 0; line-height: 1.5; }
+  .ma-empty { font-size: 13px; color: var(--sub); padding: 10px 12px; }
 
   /* ── 📋 시황정리(CLOSING) 탭 ── */
   .cl-head { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
@@ -1771,6 +1796,61 @@ function rpLightboxClick(e) {
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeRpLightbox(); });
 
 
+function maStatusBadge(st) {
+  const s = st || "확인 필요";
+  const ok = (s === "충족" || s === "기준 미만");
+  const bad = (s === "미충족" || s === "연장 우려");
+  return `<span class="ma-badge ${ok ? "ok" : bad ? "bad" : "na"}">${usEsc(s)}</span>`;
+}
+function maTable(rows, mode) {
+  const isHot = mode === "hot";
+  const dateHead = isHot ? "해제 예정" : "빠르면 해제";
+  const limitHead = isHot ? "연장 기준가" : "해제 기준가";
+  const won = v => (v === null || v === undefined) ? "-" : Math.round(v).toLocaleString("ko-KR") + "원";
+  const body = (rows || []).map(it => {
+    const tag = it.theme ? `<span class="ma-tag">${usEsc(it.theme)}</span>` : "";
+    const subParts = [];
+    if (!isHot && it.stage) subParts.push(it.stage);
+    if (it.note) subParts.push(it.note);
+    const sub = subParts.length ? `<span class="ma-sub">${usEsc(subParts.join(" · "))}</span>` : "";
+    const dateLabel = isHot ? it.release_label : it.judge_label;
+    const chg = (it.chg_1d === null || it.chg_1d === undefined) ? "-" : fmtPct(it.chg_1d);
+    return `<tr>
+      <td><a class="ma-name" href="https://finance.naver.com/item/main.naver?code=${encodeURIComponent(it.code || "")}" target="_blank" rel="noopener">${usEsc(it.name)}</a>${tag}${sub}</td>
+      <td>${won(it.price)}</td>
+      <td class="${cls(it.chg_1d)}">${chg}</td>
+      <td><b>${usEsc(dateLabel || "-")}</b></td>
+      <td>${won(it.limit_price)}</td>
+      <td>${maStatusBadge(it.status)}</td>
+    </tr>`;
+  }).join("");
+  return `<div class="ma-scroll"><table class="ma-table">
+    <thead><tr><th>종목</th><th>현재가</th><th>등락률</th><th>${dateHead}</th><th>${limitHead}</th><th>현재가 상태</th></tr></thead>
+    <tbody>${body}</tbody></table></div>`;
+}
+function renderMarketAlerts(ma) {
+  if (!ma || typeof ma !== "object") return "";
+  const danger = ma.danger || [], warning = ma.warning || [], hot = ma.short_term || [], other = ma.short_term_other || [];
+  if (!danger.length && !warning.length && !hot.length) return "";
+  let h = `<div class="ma-block">`;
+  if (danger.length) {
+    h += `<div class="ma-sec-head"><span class="ma-sec-title danger">투자위험</span><span class="ma-sec-sub">${danger.length}종목 · 해제되면 투자경고로 내려감</span></div>${maTable(danger, "warning")}`;
+  }
+  if (warning.length) {
+    h += `<div class="ma-sec-head"><span class="ma-sec-title">투자경고</span><span class="ma-sec-sub">${warning.length}종목 중 해제 가까운 순</span></div>${maTable(warning, "warning")}`;
+  }
+  if (hot.length) {
+    h += `<div class="ma-sec-head"><span class="ma-sec-title hot">단기과열</span><span class="ma-sec-sub">${hot.length}종목</span></div>${maTable(hot, "hot")}`;
+  }
+  if (other.length) {
+    h += `<div class="ma-other">+ 종류주식(우선주) 단기과열 ${other.length}종목은 괴리율 요건으로 관리되어 연장 기준가를 따로 산출하지 않아요: ${other.map(o => `${usEsc(o.name)}(${usEsc(o.release_label || "-")})`).join(", ")}</div>`;
+  }
+  const note = ma.note || "";
+  const asOf = ma.as_of ? ` · KRX 기준 ${usEsc(ma.as_of)}` : "";
+  h += `<div class="ma-note">${usEsc(note)}${asOf}</div></div>`;
+  return h;
+}
+
 function render() {
   const updatedEl = document.getElementById("updated");
   if (state.updated) {
@@ -1801,7 +1881,7 @@ function render() {
     const rIdx = r.indices || [];
     const rThemes = r.top_themes || [];
     const rHigh = r.high52 || [];
-    if (!rIdx.length && !rThemes.length && !rHigh.length) {
+    if (!rIdx.length && !rThemes.length && !rHigh.length && !(r.market_alerts && ((r.market_alerts.warning || []).length || (r.market_alerts.danger || []).length || (r.market_alerts.short_term || []).length))) {
       themesEl.innerHTML = `<div class="empty">증시 레이더 데이터를 불러오는 중이에요.</div>`;
       return;
     }
@@ -1850,6 +1930,7 @@ function render() {
         <div class="radar-sub">${r.time || state.updated || ""} 기준</div>
       </div>
       <div class="radar-idx-grid">${idxHtml}</div>
+      ${renderMarketAlerts(r.market_alerts)}
       <div class="radar-sec">오늘 52주 신고가</div>
       <div class="radar-grid">${highHtml || `<div class="empty" style="padding:14px;">52주 신고가 종목이 없어요.</div>`}</div>
       <div class="radar-sec">강세 테마 TOP 8</div>

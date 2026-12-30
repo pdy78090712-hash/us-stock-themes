@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+market-alerts-cache.json
+market-alerts-bars.json

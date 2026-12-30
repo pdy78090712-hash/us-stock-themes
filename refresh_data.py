@@ -504,6 +504,21 @@ def fetch_high52(top_themes, limit=8):
     return out
 
 
+def fetch_market_alerts(quotes=None):
+    """📡 증시 레이더 — 시장경보 종목(투자경고·투자위험·단기과열).
+    KRX 목록은 하루 단위 캐시(build_market_alerts.py), 현재가·상태는 이번 quotes 기준으로 재계산."""
+    try:
+        import build_market_alerts
+        return build_market_alerts.build(quotes=quotes, themes=THEMES)
+    except Exception as e:  # noqa: BLE001
+        print("market_alerts build failed:", e)
+        try:
+            with open(OUT_PATH, "r", encoding="utf-8") as f:
+                return (json.load(f).get("radar") or {}).get("market_alerts") or {}
+        except Exception:
+            return {}
+
+
 def fetch_radar(quotes=None):
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
         f_themes = ex.submit(fetch_top_themes, 8)
@@ -511,11 +526,13 @@ def fetch_radar(quotes=None):
         themes = f_themes.result()
         indices = f_idx.result()
     high52 = fetch_high52(themes, 8)
+    market_alerts = fetch_market_alerts(quotes)
     wd = ["월", "화", "수", "목", "금", "토", "일"][datetime.now(KST).weekday()]
     return {
         "indices": indices,
         "high52": high52,
         "top_themes": themes,
+        "market_alerts": market_alerts,
         "time": datetime.now(KST).strftime("%m.%d") + f"({wd}) " + datetime.now(KST).strftime("%H:%M"),
     }
 
