@@ -599,6 +599,52 @@
   .sector-chip .sector-cnt { font-size: 11px; font-weight: 800; color: var(--sub); background: var(--chip-bg); border-radius: 999px; padding: 1px 6px; font-variant-numeric: tabular-nums; }
   .sector-chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
   .sector-chip.active .sector-cnt { background: rgba(255,255,255,0.25); color: #fff; }
+
+  /* ── 🎯 RP 탭 ── */
+  .rp-wrap { grid-column: 1 / -1; min-width: 0; }
+  .rp-head { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
+  .rp-title { font-size: 21px; font-weight: 900; letter-spacing: -0.3px; line-height: 1.35; }
+  .rp-date-tag { font-size: 14px; font-weight: 800; color: #fff; background: #111827; border-radius: 999px; padding: 3px 10px; margin-left: 6px; vertical-align: middle; white-space: nowrap; }
+  .rp-sub { font-size: 14px; color: var(--sub); margin-top: 6px; line-height: 1.55; }
+  .rp-sub b { color: var(--text); font-weight: 800; }
+  .rp-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
+  .rp-sec { font-size: 18px; font-weight: 900; margin-bottom: 10px; }
+  .rp-sec small { font-size: 12.5px; font-weight: 600; color: var(--sub); margin-left: 6px; }
+  .rp-chart-box { position: relative; cursor: zoom-in; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #0d1830; }
+  .rp-chart-img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  .rp-zoom-hint { position: absolute; right: 10px; bottom: 10px; background: rgba(17,24,39,0.88); color: #fff; font-size: 12.5px; font-weight: 800; padding: 6px 11px; border-radius: 999px; pointer-events: none; }
+  .rp-chart-cap { font-size: 13px; color: var(--sub); margin-top: 8px; line-height: 1.5; }
+  .rp-cases { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  .rp-case { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: var(--bg); }
+  .rp-case-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 6px; }
+  .rp-case-badge { font-size: 12.5px; font-weight: 900; border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+  .rp-case.c1 .rp-case-badge { background: #fef3c7; color: #92400e; }
+  .rp-case.c2 .rp-case-badge { background: #cffafe; color: #155e75; }
+  .rp-case.c3 .rp-case-badge { background: #ede9fe; color: #5b21b6; }
+  .rp-case-title { font-size: 16.5px; font-weight: 900; }
+  .rp-case-amt { margin-left: auto; font-size: 14px; font-weight: 800; color: var(--sub); white-space: nowrap; }
+  .rp-case-list { margin: 0; padding-left: 18px; }
+  .rp-case-list li { font-size: 14.5px; line-height: 1.6; color: #374151; margin: 3px 0; }
+  .rp-case-list li b { color: var(--text); font-weight: 800; }
+  .rp-stock-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin: 16px 0 6px; }
+  .rp-stock-head:first-of-type { margin-top: 0; }
+  .rp-stock-name { font-size: 17px; font-weight: 900; }
+  .rp-stock-tag { font-size: 13px; font-weight: 800; color: #92400e; background: #fef3c7; border-radius: 999px; padding: 2px 9px; }
+  .rp-price-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; padding: 8px 12px; margin-top: 6px; border: 1px solid var(--line); border-radius: 10px; }
+  .rp-price-row.t1 { background: #fffbeb; border-color: #fde68a; }
+  .rp-price-row.t2 { background: #ecfeff; border-color: #a5f3fc; }
+  .rp-price-row.t3 { background: #f5f3ff; border-color: #ddd6fe; }
+  .rp-price-row.tp { background: #ecfdf5; border-color: #a7f3d0; }
+  .rp-price-row.avg { background: var(--bg); }
+  .rp-price-label { font-size: 14.5px; font-weight: 800; }
+  .rp-price-label small { display: block; font-size: 12.5px; font-weight: 600; color: var(--sub); margin-top: 1px; }
+  .rp-price-val { font-size: 16px; font-weight: 900; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .rp-note { font-size: 13px; color: var(--sub); line-height: 1.55; margin-top: 10px; }
+  .rp-lightbox { position: fixed; inset: 0; z-index: 9999; background: rgba(8,12,24,0.95); display: none; }
+  .rp-lightbox.open { display: block; }
+  .rp-lightbox-scroll { position: absolute; inset: 0; overflow: auto; -webkit-overflow-scrolling: touch; padding: 56px 8px 24px; }
+  .rp-lightbox-scroll img { display: block; width: clamp(1200px, 100vw - 24px, 1890px); max-width: none; height: auto; margin: 0 auto; border-radius: 8px; }
+  .rp-lightbox-close { position: fixed; z-index: 2; top: 10px; right: 10px; min-height: 44px; border: 1px solid rgba(255,255,255,0.35); background: rgba(17,24,39,0.9); color: #fff; font-size: 14px; font-weight: 800; border-radius: 999px; padding: 0 16px; cursor: pointer; }
 </style>
 </head>
 <body>
@@ -621,6 +667,7 @@
     <button class="m-tab" data-m="RADAR" onclick="setMarket('RADAR')">📡 증시 레이더</button>
     <button class="m-tab" data-m="CLOSING" onclick="setMarket('CLOSING')">📋 시황정리</button>
     <button class="m-tab" data-m="AFTER" onclick="setMarket('AFTER')">🌙 애프터마켓</button>
+    <button class="m-tab" data-m="RP" onclick="setMarket('RP')">🎯 RP</button>
   </div>
 
   <div id="indices" class="indices"></div>
@@ -633,6 +680,13 @@
 
   <div id="chips" class="chips"></div>
   <div id="themes"></div>
+
+  <div id="rpLightbox" class="rp-lightbox" onclick="rpLightboxClick(event)">
+    <div class="rp-lightbox-scroll">
+      <img src="rp-chart.png" alt="RP라인 기준 1,000만 원 매수/매도 루틴 차트 — 삼성전자 · SK하이닉스 (2026-12-30 기준)">
+    </div>
+    <button type="button" class="rp-lightbox-close" onclick="closeRpLightbox()">✕ 닫기</button>
+  </div>
 
 <script>
 const PIN_KEY = "usThemesPins_v1";
@@ -692,7 +746,7 @@ function loadClosing(force) {
       if (d && Array.isArray(d.reports) && d.reports.length) {
         state.closingReports = d;
         closingLoadedAt = Date.now();
-        if (activeMarket === "CLOSING" || activeMarket === "AFTER") render();
+        if (activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP") render();
       }
     })
     .catch(() => {})
@@ -1230,7 +1284,7 @@ function selectCalDay(ymd) { calSelected = ymd; render(); }
 function renderChart() {
   const box = document.getElementById("chartBox");
   if (!box) return;
-  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") {
+  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP") {
     box.style.display = "none";
     return;
   }
@@ -1332,7 +1386,7 @@ function renderSentBar() {
   const el = document.getElementById("sentBar");
   if (!el) return;
   const s = state.sentiment || {};
-  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") {
+  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP") {
     el.innerHTML = "";
     return;
   }
@@ -1617,6 +1671,106 @@ function renderAftermarket(el) {
     </div>` : ""}`;
 }
 
+const RP_CASES = [
+  { cls: "c1", badge: "1차만", title: "1차 매수만 됐을 경우", amt: "최대 100만 원", items: [
+    "<b>1차 100만(1/10)</b> 매수",
+    "<b>+4~5% 이상</b> 수익 시 전량 매도",
+    "평단 대비 <b>-4% 이상</b> 하락 후 반등 시 <b>본전~+3% 이내</b> 전량 매도",
+  ]},
+  { cls: "c2", badge: "2차까지", title: "2차 매수까지 됐을 경우", amt: "누적 300만 원", items: [
+    "1차 100만 → <b>-5~-7%</b>에서 2차 200만 추가 (누적 300만, 현금 700만)",
+    "본전 반등 시 <b>절반(150만) 매도</b>, <b>+4~5% 이상</b> 잔여 150만 전량 매도",
+    "1차 매도 후 평단 대비 <b>-5~-7%</b> 하락 시 150만 재매수 (다시 누적 300만)",
+  ]},
+  { cls: "c3", badge: "3차까지", title: "3차 매수까지 됐을 경우", amt: "누적 700만 원", items: [
+    "1차 100만 → -5~-7%에서 2차 200만 → 직전 매수가 대비 <b>-5~-7%</b>에서 3차 400만 (누적 700만, 현금 300만)",
+    "본전 반등 시 <b>300만 매도</b>(잔여 400만) → <b>+4~5% 이상</b> 200만 매도(잔여 200만) → <b>+7~10% 이상</b> 잔여 200만 전량 매도",
+    "1·2차 매도 후 <b>-5~-7%</b> 폭으로 <b>150만~200만 재매수</b> (최대 누적 700만 한도)",
+    "재매수 간격: 1차 평단 대비 -5~-7%, 2·3차 직전 재매수가 대비 -5~-7%",
+  ]},
+];
+
+function rpRow(cls, label, sub, val) {
+  return `<div class="rp-price-row ${cls}">
+        <div class="rp-price-label">${label}${sub ? `<small>${sub}</small>` : ""}</div>
+        <div class="rp-price-val">${val}</div>
+      </div>`;
+}
+
+function renderRP(el) {
+  const casesHtml = RP_CASES.map(c => `
+      <div class="rp-case ${c.cls}">
+        <div class="rp-case-head">
+          <span class="rp-case-badge">${c.badge}</span>
+          <span class="rp-case-title">${c.title}</span>
+          <span class="rp-case-amt">${c.amt}</span>
+        </div>
+        <ul class="rp-case-list">${c.items.map(t => `<li>${t}</li>`).join("")}</ul>
+      </div>`).join("");
+
+  el.innerHTML = `<div class="rp-wrap">
+    <div class="rp-head">
+      <div class="rp-title">🎯 RP라인 1,000만 원 매수·매도 루틴<span class="rp-date-tag">2026-12-30 기준</span></div>
+      <div class="rp-sub">나인뷰 <b>드림로드_1.5기_1강</b> RP 매수·매도 원칙 · 총 투자금 1,000만 원(1/10 = 100만 원) · 추가 매수 간격 -5~-7% · 예비 현금 300만 원</div>
+    </div>
+
+    <div class="rp-card">
+      <div class="rp-sec">📈 RP라인 차트 <small>삼성전자 · SK하이닉스 · 2026-12-30 기준</small></div>
+      <div class="rp-chart-box" onclick="openRpLightbox()">
+        <img class="rp-chart-img" src="rp-chart.png" alt="RP라인 기준 1,000만 원 매수/매도 루틴 차트 — 삼성전자 · SK하이닉스 (2026-12-30 기준)">
+        <span class="rp-zoom-hint">🔍 탭해서 크게 보기</span>
+      </div>
+      <div class="rp-chart-cap">차트를 누르면 크게 볼 수 있어요. 노란선 1차 RP · 하늘색 밴드 2차 · 보라 밴드 3차 · 초록 밴드 1차 익절 구간입니다.</div>
+    </div>
+
+    <div class="rp-card">
+      <div class="rp-sec">💰 1,000만 원 기준 매수/매도 루틴 <small>1/10 = 100만 원 · 간격 -5~-7%</small></div>
+      <div class="rp-cases">${casesHtml}
+      </div>
+    </div>
+
+    <div class="rp-card">
+      <div class="rp-sec">📊 종목별 RP 기준 가격 <small>2026-12-30 기준</small></div>
+      <div class="rp-stock-head"><span class="rp-stock-name">SK하이닉스 (000660)</span><span class="rp-stock-tag">1차 RP 1,100,000원 · 리셋 RPS · 전략 A</span></div>
+      ${rpRow("t1", "1차 매수", "100만 · 1주 · 전략 A", "1,100,000원")}
+      ${rpRow("t2", "2차 매수", "200만 · 2주 · 나인뷰 RP 전략 B·S 1,000,000원", "1,023,000 ~ 1,045,000원")}
+      ${rpRow("t3", "3차 매수", "400만 · 4주 · 나인뷰 RP 전략 C 950,000원", "951,390 ~ 992,750원")}
+      ${rpRow("tp", "1차만 익절 (+4~5%)", "1차 100만 전량 매도", "1,144,000 ~ 1,155,000원")}
+      ${rpRow("avg", "2차 평단", "1차 100만 + 2차 200만 · 누적 300만 원", "약 1,047,440 ~ 1,062,712원")}
+      ${rpRow("avg", "3차 평단", "1차 + 2차 + 3차 · 누적 700만 원", "약 990,309 ~ 1,021,573원")}
+
+      <div class="rp-stock-head"><span class="rp-stock-name">삼성전자 (005930)</span><span class="rp-stock-tag">1차 RP 175,000원 · RP 지지선</span></div>
+      ${rpRow("t1", "1차 매수", "100만 · 5~6주 · 기존 알림1", "175,000원")}
+      ${rpRow("t2", "2차 매수", "200만 · 약 12주 · 나인뷰 RP 162,500원 · 기존 알림2", "162,750 ~ 166,250원")}
+      ${rpRow("t3", "3차 매수", "400만 · 약 25주 · 나인뷰 RP 지지3 150,000원", "151,358 ~ 157,938원")}
+      ${rpRow("tp", "1차만 익절 (+4~5%)", "1차 100만 전량 매도", "182,000 ~ 183,750원")}
+      ${rpRow("avg", "2차 평단", "1차 100만 + 2차 200만 · 누적 300만 원", "약 166,638 ~ 169,068원")}
+      ${rpRow("avg", "3차 평단", "1차 + 2차 + 3차 · 누적 700만 원", "약 157,549 ~ 162,523원")}
+      <div class="rp-note">※ 2026-12-30 기준 RP라인(전저점)으로 계산한 참고 가격입니다. 실제 주문 전 호가·수량을 확인하세요. 2차·3차 평단은 각 차수까지 매수했을 때의 평균 단가입니다.</div>
+    </div>
+  </div>`;
+}
+
+function openRpLightbox() {
+  const lb = document.getElementById("rpLightbox");
+  if (!lb) return;
+  lb.classList.add("open");
+  const sc = lb.querySelector(".rp-lightbox-scroll");
+  if (sc) sc.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+}
+function closeRpLightbox() {
+  const lb = document.getElementById("rpLightbox");
+  if (!lb) return;
+  lb.classList.remove("open");
+  document.body.style.overflow = "";
+}
+function rpLightboxClick(e) {
+  if (e.target === e.currentTarget) closeRpLightbox();
+}
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeRpLightbox(); });
+
+
 function render() {
   const updatedEl = document.getElementById("updated");
   if (state.updated) {
@@ -1628,7 +1782,7 @@ function render() {
   const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
   const themesEl = document.getElementById("themes");
   const swEl = document.querySelector(".search-wrap");
-  if (swEl) swEl.style.display = (activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") ? "none" : "";
+  if (swEl) swEl.style.display = (activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP") ? "none" : "";
   renderSentBar();
 
   if (activeMarket === "US_RADAR") {
@@ -1713,6 +1867,15 @@ function render() {
     renderAftermarket(themesEl);
     return;
   }
+
+  if (activeMarket === "RP") {
+    document.getElementById("indices").style.display = "none";
+    document.getElementById("chips").innerHTML = "";
+    renderChart();
+    renderRP(themesEl);
+    return;
+  }
+
 
   if (activeMarket === "SENT") {
     document.getElementById("indices").style.display = "none";
