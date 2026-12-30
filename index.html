@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>한·미 주식 테마별 시세판</title>
+<title>국내 주식 테마별 시세판</title>
 <style>
   :root {
     --bg: #f6f7f9;
@@ -473,9 +473,7 @@
   </div>
 
   <div class="market-tabs">
-    <button class="m-tab active" data-m="ALL" onclick="setMarket('ALL')">🌐 전체</button>
-    <button class="m-tab" data-m="KR" onclick="setMarket('KR')">🇰🇷 국내</button>
-    <button class="m-tab" data-m="US" onclick="setMarket('US')">🇺🇸 미국</button>
+    <button class="m-tab active" data-m="ALL" onclick="setMarket('ALL')">🇰🇷 국내 테마</button>
     <button class="m-tab" data-m="NEWS" onclick="setMarket('NEWS')">📰 주요 뉴스</button>
     <button class="m-tab" data-m="SENT" onclick="setMarket('SENT')">🧭 심리·ADR</button>
     <button class="m-tab" data-m="CAL" onclick="setMarket('CAL')">📅 일정</button>
@@ -553,7 +551,7 @@ function getOrderedThemes(list) {
 }
 function moveTheme(id, dir) {
   const allIds = getOrderedThemes(state.themes || []).map(t => t.id);
-  const visIds = getOrderedThemes((state.themes || []).filter(t => activeMarket === "ALL" || t.market === activeMarket)).map(t => t.id);
+  const visIds = getOrderedThemes((state.themes || []).filter(t => t.market === "KR")).map(t => t.id);
   const vi = visIds.indexOf(id);
   const ti = vi + dir;
   if (vi < 0 || ti < 0 || ti >= visIds.length) return;
@@ -1483,7 +1481,7 @@ function render() {
       </div>`;
   }).join("");
 
-  const visibleThemes = getOrderedThemes((state.themes || []).filter(t => activeMarket === "ALL" || t.market === activeMarket));
+  const visibleThemes = getOrderedThemes((state.themes || []).filter(t => t.market === "KR"));
   const chipItems = [{ id: "all", label: "전체" }, { id: "pinned", label: `⭐ 관심 (${pins.length})` }];
   visibleThemes.forEach(t => chipItems.push({ id: t.id, label: `${t.emoji} ${t.name.replace("국내 ", "").split(" · ")[0]}` }));
   const modeBar = `<div style="display:flex;flex-shrink:0;white-space:nowrap;gap:6px;margin-right:6px;padding-right:8px;border-right:1px solid var(--line);">
