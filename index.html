@@ -823,7 +823,8 @@ function renderUsRadar(el) {
   };
   const viewMap = {};
   universe.forEach(s => {
-    const v = effOf(s), f = flagOf(s, v.price);
+    const v = effOf(s);
+    const f = (isExt && v.ext) ? flagOf(s, v.price) : { high: !!s.is_high52, near: !!s.is_near52 };
     viewMap[s.ticker] = Object.assign({}, s, {
       vPrice: v.price, vChg: v.chg, vExt: v.ext, vSession: v.session, vHigh: f.high, vNear: f.near,
       theme: themeOf[s.ticker] || s.theme || ""
