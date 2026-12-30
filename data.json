@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7458.75,
-      "chg_1d": 0.05,
-      "chg_5d": 0.23,
+      "price": 7455.5,
+      "chg_1d": 0.01,
+      "chg_5d": 0.19,
       "high_52w": 7897.5,
       "dd_52w": -5.6
     },
@@ -92,9 +92,9 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 28084.25,
-      "chg_1d": 0.23,
-      "chg_5d": -0.21,
+      "price": 28060.25,
+      "chg_1d": 0.14,
+      "chg_5d": -0.29,
       "high_52w": 31616.5,
       "dd_52w": -11.2
     },
@@ -102,9 +102,9 @@
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50813.0,
-      "chg_1d": 0.0,
-      "chg_5d": 0.65,
+      "price": 50817.0,
+      "chg_1d": 0.01,
+      "chg_5d": 0.66,
       "high_52w": 54884.0,
       "dd_52w": -7.4
     }
@@ -2382,6 +2382,22 @@
     },
     {
       "market": "KR",
+      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 30일)",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005371488",
+      "time": "12/30 16:49",
+      "ts": 1798616961.0
+    },
+    {
+      "market": "KR",
+      "title": "반도체 열풍에 9672조원 오갔는데… 연말 코스피는 '거래 가뭄'",
+      "source": "네이버·머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005462090",
+      "time": "12/30 16:48",
+      "ts": 1798616931.0
+    },
+    {
+      "market": "KR",
       "title": "외국인 역대 최대 순매도에 ATM 된 코스피…삼전닉스 샀다가 200조원 '팔자'",
       "source": "네이버·이데일리",
       "link": "https://n.news.naver.com/mnews/article/018/0006432913",
@@ -2503,8 +2519,8 @@
     {
       "market": "KR",
       "title": "'9천' 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%(종합)",
-      "source": "네이버·연합뉴스",
-      "link": "https://n.news.naver.com/mnews/article/001/0016528524",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mRDBkeW1CY3VTNDJOcUVKT0JkSHVyTHpDVFFudkFwQXRnRzdNY2h3YUVrRWZkcWl6NHZDNzVjM1lnbTdwZTFyVFJOaDFqckFnSl96aGh5WUp1SFnSAWBBVV95cUxQZEdXMkl2NDJMNURITFEzZVlYbU1EUXh1YjdsZjd0T3VwWlFXZTF3Z213QklnbmZ2STk3dV9wajd6c1NCRG5MdEpXTWNVc0d5U21WZlV2bEE2OU56SVFETGE?oc=5",
       "time": "12/30 16:07",
       "ts": 1798614429.0
     },
@@ -2622,6 +2638,14 @@
     },
     {
       "market": "KR",
+      "title": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략",
+      "source": "기후에너지데이터뱅크",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43UnpPa0RLY3g0ZEhRbWpuZjk5c2tjaldhWlFFSDBlU0hRcHpjdmVxc2RWWGxpZVVyVUFrX3d2YzRqYUl5SVFZeXRYaHBIUy01N2tiNGxSSjZWQ2paUXc?oc=5",
+      "time": "12/30 15:10",
+      "ts": 1798611003.0
+    },
+    {
+      "market": "KR",
       "title": "엔비디아, 여러 로봇이 하나의 '두뇌' 공유...협업 성공률 37.7%→86.8%",
       "source": "텔레그램·여의도스토리",
       "link": "https://t.me/YeouidoStory2/121880",
@@ -2654,11 +2678,12 @@
     },
     {
       "market": "US",
-      "title": "U.S. stock futures tick higher ahead of Fed minutes",
+      "title": "미국 주식 선물은 연준 의사록을 앞두고 상승세를 보이고 있습니다.",
       "source": "Investing.com",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
       "time": "12/30 14:51",
-      "ts": 1798609870.0
+      "ts": 1798609870.0,
+      "title_en": "U.S. stock futures tick higher ahead of Fed minutes"
     },
     {
       "market": "KR",
@@ -3199,14 +3224,6 @@
     },
     {
       "market": "US",
-      "title": "Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba",
-      "source": "GV Wire",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5",
-      "time": "12/30 11:13",
-      "ts": 1798596816.0
-    },
-    {
-      "market": "US",
       "title": "트럼프, 미국의 쿠바 공습 이후 주식시장 15% 상승 가능성 주장",
       "source": "GV Wire",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5",
@@ -3537,14 +3554,6 @@
     },
     {
       "market": "US",
-      "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
-      "time": "12/30 09:45",
-      "ts": 1798591500.0
-    },
-    {
-      "market": "US",
       "title": "월스트리트가 하락세로 마감한 후 미국 주식 선물은 음소거되었습니다. 연준 대기 시간",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
@@ -3583,14 +3592,6 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGpsbWtVNzNEeEoyTklFSFR5dXpKdDgwQXBhYS0zQ3FGbXcxQklpN0U1NWxWMVQwUVhEWVFWUElncTVGc3hIWlFHbk9LOFd0RDJUbHZNNy0xMXdBQk95aFN4OFZ1WkNmLUR5TDFvUi1yR2ZwQjd2OGN5TjkwdzBHOTlCNUg?oc=5",
       "time": "12/30 09:37",
       "ts": 1798591037.0
-    },
-    {
-      "market": "US",
-      "title": "Equities end lower as AI worries, rising yields stir caution",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-      "time": "12/30 09:36",
-      "ts": 1798590975.0
     },
     {
       "market": "US",
@@ -4219,14 +4220,6 @@
     },
     {
       "market": "US",
-      "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
-      "time": "12/30 06:35",
-      "ts": 1798580100.0
-    },
-    {
-      "market": "US",
       "title": "미국 주식은 국채 수익률 상승과 가벼운 거래로 하락",
       "source": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
@@ -4393,14 +4386,6 @@
     },
     {
       "market": "US",
-      "title": "Stocks little changed in US, Europe a day after Cuba strike",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-      "time": "12/30 03:55",
-      "ts": 1798570530.0
-    },
-    {
-      "market": "US",
       "title": "쿠바 공격 하루 만에 미국·유럽 증시 거의 변동 없어",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
@@ -4424,14 +4409,6 @@
       "time": "12/30 03:40",
       "ts": 1798569654.0,
       "title_en": "Big Tech and travel stock declines drag market for a second day"
-    },
-    {
-      "market": "US",
-      "title": "Will the stock market crash at last in 2027?",
-      "source": "The Economist",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
-      "time": "12/30 02:53",
-      "ts": 1798566785.0
     },
     {
       "market": "US",
@@ -6689,14 +6666,6 @@
     },
     {
       "market": "US",
-      "title": "US stock bull market under pressure as 2027 kicks off",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-      "time": "12/29 07:43",
-      "ts": 1798497791.0
-    },
-    {
-      "market": "US",
       "title": "2027년이 시작되면서 미국 주식 강세장이 압박을 받고 있습니다.",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
@@ -7219,14 +7188,6 @@
       "source": "세이브티커·SAVE PICK",
       "ts": 1798465860,
       "link": "https://www.saveticker.com/news?label_group=2"
-    },
-    {
-      "market": "US",
-      "title": "Stock market sinks after U.S. airstrikes against Cuba",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
-      "time": "12/28 22:50",
-      "ts": 1798465800.0
     },
     {
       "market": "KR",
@@ -14028,13 +13989,6 @@
   "charts": {
     "NQ=F": [
       {
-        "t": "12/29 04:00",
-        "o": 28135.75,
-        "h": 28180.5,
-        "l": 28106.75,
-        "c": 28141.0
-      },
-      {
         "t": "12/29 05:00",
         "o": 28140.0,
         "h": 28216.75,
@@ -14273,21 +14227,21 @@
         "c": 28091.25
       },
       {
-        "t": "12/30 16:59",
-        "o": 28085.0,
-        "h": 28085.0,
-        "l": 28085.0,
-        "c": 28085.0
+        "t": "12/30 17:00",
+        "o": 28092.0,
+        "h": 28094.75,
+        "l": 28044.75,
+        "c": 28061.25
+      },
+      {
+        "t": "12/30 17:12",
+        "o": 28066.0,
+        "h": 28066.0,
+        "l": 28066.0,
+        "c": 28066.0
       }
     ],
     "ES=F": [
-      {
-        "t": "12/29 04:00",
-        "o": 7475.0,
-        "h": 7484.25,
-        "l": 7469.5,
-        "c": 7478.25
-      },
       {
         "t": "12/29 05:00",
         "o": 7478.0,
@@ -14527,11 +14481,18 @@
         "c": 7459.75
       },
       {
-        "t": "12/30 16:59",
-        "o": 7458.75,
-        "h": 7458.75,
-        "l": 7458.75,
-        "c": 7458.75
+        "t": "12/30 17:00",
+        "o": 7459.75,
+        "h": 7460.25,
+        "l": 7453.5,
+        "c": 7455.75
+      },
+      {
+        "t": "12/30 17:12",
+        "o": 7456.25,
+        "h": 7456.25,
+        "l": 7456.25,
+        "c": 7456.25
       }
     ],
     "^KS11": [
@@ -14968,8 +14929,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 28087.0,
-        "chg_1d": 0.24
+        "price": 28062.0,
+        "chg_1d": 0.15
       }
     ],
     "high52": [
@@ -14977,8 +14938,8 @@
         "code": "263860",
         "name": "지니언스",
         "tag": "",
-        "price": 93200,
-        "chg_1d": 20.26,
+        "price": 92900,
+        "chg_1d": 19.87,
         "market": "KOSDAQ"
       },
       {
@@ -15025,16 +14986,16 @@
         "code": "067920",
         "name": "이글루",
         "tag": "",
-        "price": 15590,
-        "chg_1d": 2.36,
+        "price": 15580,
+        "chg_1d": 2.3,
         "market": "KOSDAQ"
       },
       {
         "code": "150900",
         "name": "파수AI",
         "tag": "",
-        "price": 13300,
-        "chg_1d": 9.29,
+        "price": 13310,
+        "chg_1d": 9.37,
         "market": "KOSDAQ"
       }
     ],
@@ -15043,7 +15004,7 @@
         "rank": 1,
         "no": 467,
         "name": "모더나(MODERNA)",
-        "avg": 8.88,
+        "avg": 8.91,
         "rise": 6,
         "fall": 0,
         "steady": 0,
@@ -15058,8 +15019,8 @@
           {
             "code": "207940",
             "name": "삼성바이오로직스",
-            "price": 1590000,
-            "chg_1d": 8.38
+            "price": 1589000,
+            "chg_1d": 8.32
           },
           {
             "code": "237690",
@@ -15073,7 +15034,7 @@
         "rank": 2,
         "no": 55,
         "name": "보안주(정보)",
-        "avg": 6.58,
+        "avg": 6.62,
         "rise": 49,
         "fall": 3,
         "steady": 0,
@@ -15088,14 +15049,14 @@
           {
             "code": "054920",
             "name": "한컴위드",
-            "price": 8640,
-            "chg_1d": 26.5
+            "price": 8630,
+            "chg_1d": 26.35
           },
           {
             "code": "0015S0",
             "name": "페스카로",
-            "price": 15800,
-            "chg_1d": 22.39
+            "price": 15860,
+            "chg_1d": 22.85
           }
         ]
       },
@@ -15103,7 +15064,7 @@
         "rank": 3,
         "no": 543,
         "name": "의료AI",
-        "avg": 6.23,
+        "avg": 6.35,
         "rise": 23,
         "fall": 4,
         "steady": 1,
@@ -15118,14 +15079,14 @@
           {
             "code": "0007C0",
             "name": "아크릴",
-            "price": 19490,
-            "chg_1d": 15.87
+            "price": 19450,
+            "chg_1d": 15.64
           },
           {
             "code": "315640",
             "name": "딥노이드",
-            "price": 2030,
-            "chg_1d": 15.47
+            "price": 2015,
+            "chg_1d": 14.62
           }
         ]
       },
@@ -15133,7 +15094,7 @@
         "rank": 4,
         "no": 597,
         "name": "오가노이드",
-        "avg": 5.53,
+        "avg": 5.51,
         "rise": 10,
         "fall": 0,
         "steady": 0,
@@ -15142,8 +15103,8 @@
           {
             "code": "223250",
             "name": "드림씨아이에스",
-            "price": 6000,
-            "chg_1d": 11.11
+            "price": 6010,
+            "chg_1d": 11.3
           },
           {
             "code": "476040",
@@ -15163,10 +15124,10 @@
         "rank": 5,
         "no": 241,
         "name": "바이오시밀러(복제 바이오의약품)",
-        "avg": 5.44,
-        "rise": 21,
+        "avg": 5.39,
+        "rise": 20,
         "fall": 0,
-        "steady": 0,
+        "steady": 1,
         "total": 21,
         "stocks": [
           {
@@ -15184,8 +15145,8 @@
           {
             "code": "334970",
             "name": "프레스티지바이오로직스",
-            "price": 1171,
-            "chg_1d": 9.85
+            "price": 1170,
+            "chg_1d": 9.76
           }
         ]
       },
@@ -15202,20 +15163,20 @@
           {
             "code": "052400",
             "name": "코나아이",
-            "price": 34650,
-            "chg_1d": 10.7
+            "price": 34800,
+            "chg_1d": 11.18
           },
           {
             "code": "088340",
             "name": "유라클",
-            "price": 6520,
-            "chg_1d": 9.58
+            "price": 6510,
+            "chg_1d": 9.41
           },
           {
             "code": "294570",
             "name": "쿠콘",
-            "price": 35300,
-            "chg_1d": 3.37
+            "price": 35200,
+            "chg_1d": 3.07
           }
         ]
       },
@@ -15223,10 +15184,10 @@
         "rank": 7,
         "no": 523,
         "name": "리튬",
-        "avg": 5.24,
-        "rise": 18,
+        "avg": 5.34,
+        "rise": 19,
         "fall": 1,
-        "steady": 2,
+        "steady": 1,
         "total": 21,
         "stocks": [
           {
@@ -15244,8 +15205,8 @@
           {
             "code": "107600",
             "name": "새빗켐",
-            "price": 8490,
-            "chg_1d": 10.55
+            "price": 8620,
+            "chg_1d": 12.24
           }
         ]
       },
@@ -15253,10 +15214,10 @@
         "rank": 8,
         "no": 376,
         "name": "유전자 치료제/분석",
-        "avg": 4.85,
-        "rise": 34,
+        "avg": 4.84,
+        "rise": 35,
         "fall": 5,
-        "steady": 2,
+        "steady": 1,
         "total": 41,
         "stocks": [
           {
@@ -15268,8 +15229,8 @@
           {
             "code": "476830",
             "name": "알지노믹스",
-            "price": 37300,
-            "chg_1d": 14.77
+            "price": 37350,
+            "chg_1d": 14.92
           },
           {
             "code": "389030",
@@ -15280,7 +15241,7 @@
         ]
       }
     ],
-    "time": "12.30(수) 17:09"
+    "time": "12.30(수) 17:22"
   },
   "closingReports": {
     "updated": "2026-12-30T16:48:31+09:00",
@@ -17683,5 +17644,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/30 17:09"
+  "updated": "12/30 17:22"
 }
