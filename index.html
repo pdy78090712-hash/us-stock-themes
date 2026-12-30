@@ -1978,7 +1978,7 @@ function render() {
     if (q) {
       list = list.filter(r => (r.name || "").toLowerCase().includes(q) || (r.code || "").includes(q) || (r.themes || "").toLowerCase().includes(q));
     }
-    const orderMap = { "2번 가유포 도달": 0, "1번 가유포 진입": 1, "1번 전저점 터치·이탈": 2, "1번 가유포 코앞": 3, "대기": 4 };
+    const orderMap = { "2번 가유포 도달": 0, "2번 전저점 터치·이탈": 1, "1번 가유포 도달": 2, "1번 전저점 터치·이탈": 3, "대기": 4 };
     list.sort((a, b) => (orderMap[a.status] ?? 9) - (orderMap[b.status] ?? 9) || (a.dist_g1 ?? 999) - (b.dist_g1 ?? 999));
     const fmtWon = v => (v !== null && v !== undefined) ? Number(v).toLocaleString("ko-KR") + "원" : "-";
     themesEl.innerHTML = `
