@@ -112,6 +112,14 @@ EXT_SESSION_KR = {
     "REGULAR": "정규장",
 }
 
+# 세션별 스냅샷 슬롯(정규장은 본문 데이터 자체가 정규장 스냅샷)
+SESSION_KEYS = ["OVERNIGHT", "PRE_MARKET", "AFTER_MARKET"]
+SESSION_META = {
+    "OVERNIGHT": {"name": "주간거래", "hours_kst": "10:00~18:00"},
+    "PRE_MARKET": {"name": "프리마켓", "hours_kst": "18:00~23:30"},
+    "AFTER_MARKET": {"name": "애프터마켓", "hours_kst": "06:00~10:00"},
+}
+
 THEMES = [
     {"no": "01", "name": "보안", "kr": ["보안"],
      "stocks": ["S", "OKTA", "FTNT", "PANW", "CRWD", "ZS", "NET"]},
@@ -350,6 +358,183 @@ def _summarize_ext(ext_by_sym, trade_date_str):
     }
 
 
+def _load_prev_snapshots():
+    """기존 us-radar.json의 session_snapshots를 읽어 온다(없으면 빈 dict)."""
+    try:
+        with open(OUT_PATH, encoding="utf-8") as f:
+            d = json.load(f)
+        s = d.get("session_snapshots")
+        return s if isinstance(s, dict) else {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _merge_snapshots(prev, ext_map, ext_summary, stock_tickers, trade_date):
+    """이전 session_snapshots를 이어받아 이번 실행의 신선한 시간외 시세로 해당 세션 슬롯을 갱신."""
+    snaps = {}
+    for sid in SESSION_KEYS:
+        old = prev.get(sid) if isinstance(prev.get(sid), dict) else None
+        if old and isinstance(old.get("stocks"), dict) and old["stocks"]:
+            snaps[sid] = {
+                "label": SESSION_META[sid]["name"],
+                "hours_kst": SESSION_META[sid]["hours_kst"],
+                "session_date": old.get("session_date"),
+                "base_date": old.get("base_date"),
+                "as_of": old.get("as_of"),
+                "status": old.get("status") or "CLOSE",
+                "source": old.get("source"),
+                "seeded": bool(old.get("seeded")),
+                "stocks": {k: dict(v) for k, v in old["stocks"].items()},
+            }
+    live_sid = ext_summary.get("ext_session_type")
+    if ext_summary.get("ext_status") != "OPEN" or live_sid not in SESSION_KEYS:
+        live_sid = None
+    latest_time = {}
+    for sym in stock_tickers:
+        e = ext_map.get(sym)
+        if not e or not e.get("ext_fresh"):
+            continue
+        sid = e.get("ext_session")
+        if sid not in SESSION_KEYS:
+            continue
+        slot = snaps.get(sid)
+        if slot is None:
+            slot = {
+                "label": SESSION_META[sid]["name"],
+                "hours_kst": SESSION_META[sid]["hours_kst"],
+                "session_date": None, "base_date": None, "as_of": None,
+                "status": "OPEN", "source": "naver", "seeded": False, "stocks": {},
+            }
+            snaps[sid] = slot
+        slot["stocks"][sym] = {
+            "price": e.get("ext_price"),
+            "chg": e.get("ext_chg"),
+            "time": e.get("ext_time"),
+            "status": "OPEN" if sid == live_sid else "CLOSE",
+        }
+        slot["source"] = "naver"
+        slot["seeded"] = False
+        edt = e.get("_ext_dt")
+        if edt is not None:
+            # 주간거래(오버나이트)는 한국 날짜, 프리·애프터는 미국 날짜 기준
+            slot["session_date"] = edt.astimezone(KST if sid == "OVERNIGHT" else ET).date().isoformat()
+        if sid == "OVERNIGHT" and trade_date:
+            slot["base_date"] = trade_date
+        elif sid == "AFTER_MARKET" and slot.get("session_date"):
+            slot["base_date"] = slot["session_date"]
+        tm = e.get("ext_time")
+        if tm and (not latest_time.get(sid) or tm > latest_time[sid]):
+            latest_time[sid] = tm
+    for sid, slot in snaps.items():
+        if sid == live_sid:
+            slot["status"] = "OPEN"
+            if latest_time.get(sid):
+                slot["as_of"] = latest_time[sid]
+            for v in slot["stocks"].values():
+                v["status"] = "OPEN"
+        else:
+            slot["status"] = "CLOSE"
+            for v in slot["stocks"].values():
+                v["status"] = "CLOSE"
+    return snaps
+
+
+def fetch_yahoo_session_bars(symbol):
+    """Yahoo 5분봉(프리·애프터 포함, 5일)에서 날짜별 PRE/REG/AFTER 마지막 체결가를 뽑는다."""
+    url = (
+        "https://query1.finance.yahoo.com/v8/finance/chart/"
+        f"{urllib.parse.quote(symbol)}?range=5d&interval=5m&includePrePost=true"
+    )
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    for _ in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            res = payload["chart"]["result"][0]
+            ts = res.get("timestamp") or []
+            q = (res.get("indicators", {}).get("quote") or [{}])[0]
+            closes = q.get("close") or []
+            days = {}
+            for i, t in enumerate(ts):
+                c = closes[i] if i < len(closes) else None
+                if c is None:
+                    continue
+                dt = datetime.fromtimestamp(t, ET)
+                minutes = dt.hour * 60 + dt.minute
+                if minutes < 570:
+                    s = "PRE"
+                elif minutes < 960:
+                    s = "REG"
+                else:
+                    s = "AFTER"
+                d = days.setdefault(dt.date().isoformat(), {})
+                prev_bar = d.get(s)
+                if prev_bar is None or dt > prev_bar[0]:
+                    d[s] = (dt, float(c))
+            return days
+        except Exception:  # noqa: BLE001
+            time.sleep(0.5)
+    return {}
+
+
+def _seed_snapshots(snaps, stock_tickers, reg_prices):
+    """PRE_MARKET / AFTER_MARKET 슬롯이 비어 있으면 직전 거래일 Yahoo 5분봉으로 한 번 시드한다."""
+    need = [sid for sid in ("PRE_MARKET", "AFTER_MARKET")
+            if not (snaps.get(sid) and snaps[sid].get("stocks"))]
+    if not need:
+        return snaps, 0
+    bars_by_sym = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
+        futs = {ex.submit(fetch_yahoo_session_bars, t): t for t in stock_tickers}
+        for fut in concurrent.futures.as_completed(futs):
+            sym = futs[fut]
+            try:
+                bars_by_sym[sym] = fut.result() or {}
+            except Exception:  # noqa: BLE001
+                bars_by_sym[sym] = {}
+    dates = sorted({d for b in bars_by_sym.values() for d, v in b.items() if v.get("REG")})
+    if len(dates) < 2:
+        return snaps, 0
+    last_date, prev_date = dates[-1], dates[-2]
+    seeded = 0
+    for sid in need:
+        src = "AFTER" if sid == "AFTER_MARKET" else "PRE"
+        slot = {
+            "label": SESSION_META[sid]["name"],
+            "hours_kst": SESSION_META[sid]["hours_kst"],
+            "session_date": last_date,
+            "base_date": last_date if sid == "AFTER_MARKET" else prev_date,
+            "as_of": None, "status": "CLOSE", "source": "yahoo", "seeded": True, "stocks": {},
+        }
+        for sym in stock_tickers:
+            days = bars_by_sym.get(sym) or {}
+            cur = (days.get(last_date) or {}).get(src)
+            if not cur:
+                continue
+            if sid == "AFTER_MARKET":
+                base = reg_prices.get(sym)
+                if not base:
+                    rb = (days.get(last_date) or {}).get("REG")
+                    base = rb[1] if rb else None
+            else:
+                rb = (days.get(prev_date) or {}).get("REG")
+                base = rb[1] if rb else None
+            if not base:
+                continue
+            dt, price = cur
+            chg = (price - base) / base * 100.0
+            tm = dt.astimezone(KST).strftime("%m/%d %H:%M")
+            slot["stocks"][sym] = {
+                "price": round(price, 2), "chg": round(chg, 2), "time": tm, "status": "CLOSE",
+            }
+            if not slot["as_of"] or tm > slot["as_of"]:
+                slot["as_of"] = tm
+        if slot["stocks"]:
+            snaps[sid] = slot
+            seeded += len(slot["stocks"])
+    return snaps, seeded
+
+
 def build(top_n=15, high_limit=40):
     all_symbols = [sym for _, sym in INDICES] + [sym for _, sym in FUTURES] + list(BIGTECH)
     for t in THEMES:
@@ -399,6 +584,13 @@ def build(top_n=15, high_limit=40):
     market_label, trade_date, weekday, regular_status = _market_label(session_date)
 
     ext_summary = _summarize_ext(ext_map, session_date)
+
+    now_kst = datetime.now(KST)
+    prev_snaps = _load_prev_snapshots()
+    session_snapshots = _merge_snapshots(prev_snaps, ext_map, ext_summary, stock_tickers, session_date)
+    session_snapshots, seeded_count = _seed_snapshots(
+        session_snapshots, stock_tickers, {sym: q.get("price") for sym, q in quotes.items()}
+    )
 
     def ext_fields(sym):
         e = ext_map.get(sym)
@@ -510,8 +702,6 @@ def build(top_n=15, high_limit=40):
     high52_count = sum(1 for s in unique.values() if s["is_high52"])
     near52_count = sum(1 for s in unique.values() if s["is_near52"])
 
-    now_kst = datetime.now(KST)
-
     payload = {
         "as_of": now_kst.strftime("%m/%d %H:%M"),
         "generated_at": now_kst.isoformat(timespec="seconds"),
@@ -537,15 +727,25 @@ def build(top_n=15, high_limit=40):
         "high52_list": high_list,
         "high52_count": high52_count,
         "near52_count": near52_count,
+        "session_snapshots": session_snapshots,
     }
+    payload["_seeded_count"] = seeded_count
     return payload, errors
 
 
 def main():
     payload, errors = build()
+    seeded_count = payload.pop("_seeded_count", 0)
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
     size = os.path.getsize(OUT_PATH)
+    snaps = payload.get("session_snapshots") or {}
+    snap_txt = " · ".join(
+        f"{sid} {len((snaps.get(sid) or {}).get('stocks') or {})}종목/{(snaps.get(sid) or {}).get('status', '-')}"
+        + (f"@{snaps[sid].get('as_of')}" if snaps.get(sid) and snaps[sid].get("as_of") else "")
+        for sid in SESSION_KEYS
+    )
+    print(f"session_snapshots: {snap_txt} · seeded {seeded_count}종목")
     print(
         f"Updated {OUT_PATH} ({size:,} bytes) at {payload['as_of']} · {payload['market_label']} · "
         f"{payload['ext_session_label']} (활성 {payload['ext_active_count']}/{payload['ext_stock_count']}종목, "

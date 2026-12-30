@@ -462,108 +462,58 @@
     .cl-af-summary { font-size: 14px; }
   }
 
-  /* ── 🇺🇸 미증시 레이더(US_RADAR) 탭 ── */
-  .usr-wrap { grid-column: 1 / -1; min-width: 0; }
-  .usr-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin: 2px 2px 10px; }
-  .usr-top-left { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
-  .usr-title { font-size: 20px; font-weight: 900; letter-spacing: -0.3px; }
-  .usr-meta { font-size: 13.5px; color: var(--sub); font-weight: 700; white-space: nowrap; }
-  .usr-controls { display: flex; align-items: center; gap: 6px; }
-  .usr-seg { display: flex; background: var(--chip-bg); border-radius: 10px; padding: 3px; gap: 2px; }
-  .usr-seg button { border: none; background: transparent; color: var(--sub); font-size: 13px; font-weight: 800; padding: 6px 10px; border-radius: 8px; cursor: pointer; }
-  .usr-seg button.active { background: var(--card); color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,0.08); }
-  .usr-expand-all { border: 1px solid var(--line); background: var(--card); color: var(--text); font-size: 13px; font-weight: 800; padding: 7px 10px; border-radius: 9px; cursor: pointer; }
-  .usr-idx-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 7px; margin-bottom: 8px; }
-  .usr-idx { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 7px 12px 8px; min-width: 0; }
-  .usr-idx-name { display: block; font-size: 13px; font-weight: 700; color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .usr-idx-right { display: flex; align-items: baseline; gap: 5px; white-space: nowrap; margin-top: 1px; }
-  .usr-idx-val { font-size: 15.5px; font-weight: 900; font-variant-numeric: tabular-nums; }
-  .usr-idx-chg { font-size: 13.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
-  .usr-big { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 7px; margin-bottom: 12px; }
-  .usr-big-card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; min-width: 0; text-decoration: none; color: inherit; display: block; }
-  .usr-big-name { font-size: 13px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .usr-big-name small { font-size: 11px; font-weight: 700; color: var(--sub); margin-left: 3px; }
-  .usr-big-chg { font-size: 16.5px; font-weight: 900; margin-top: 2px; font-variant-numeric: tabular-nums; }
-  .usr-big-price { font-size: 12px; font-weight: 700; color: var(--sub); margin-top: 1px; }
-  .usr-body { display: grid; grid-template-columns: minmax(0, 1fr) 292px; gap: 12px; align-items: start; }
-  .usr-themes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-items: start; min-width: 0; }
-  .usr-side { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-  .usr-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px 8px; min-width: 0; }
-  .usr-card-head { display: flex; align-items: center; gap: 6px; }
-  .usr-no { font-size: 14px; font-weight: 800; color: var(--sub); font-variant-numeric: tabular-nums; }
-  .usr-card-name { font-size: 16px; font-weight: 900; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .usr-card-avg { font-size: 15.5px; font-weight: 900; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .usr-bar { height: 3px; border-radius: 2px; background: #dbeafe; overflow: hidden; margin: 6px 0 5px; }
-  .usr-bar > div { height: 100%; background: #dc2626; }
-  .usr-kr { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 3px 0 4px; }
-  .usr-kr-label { font-size: 11px; font-weight: 800; color: var(--sub); background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
-  .usr-kr-chip { font-size: 11.5px; font-weight: 700; color: #3730a3; background: #eef2ff; border-radius: 5px; padding: 1px 6px; }
-  .usr-stock { display: flex; align-items: center; gap: 5px; padding: 5px 0; border-top: 1px solid #f1f5f9; text-decoration: none; color: inherit; min-height: 32px; }
-  .usr-stock:first-of-type { border-top: none; }
-  .usr-stock-name { font-size: 14px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-  .usr-tk { font-size: 11.5px; font-weight: 700; color: var(--sub); flex-shrink: 0; }
-  .usr-dot { font-size: 12px; line-height: 1; flex-shrink: 0; }
-  .usr-dot.high { color: #16a34a; }
-  .usr-dot.near { color: #16a34a; opacity: 0.5; }
-  .usr-pill { margin-left: auto; flex-shrink: 0; font-size: 13px; font-weight: 800; padding: 2px 7px; border-radius: 5px; min-width: 64px; text-align: right; font-variant-numeric: tabular-nums; }
-  .usr-pill.up { background: var(--up-bg); color: var(--up); }
-  .usr-pill.down { background: var(--down-bg); color: var(--down); }
-  .usr-pill.flat { background: var(--bg); color: var(--sub); }
-  .usr-more { display: block; width: 100%; margin-top: 4px; border: none; background: var(--chip-bg); color: var(--text); font-size: 12.5px; font-weight: 800; padding: 8px 8px; border-radius: 8px; cursor: pointer; }
-  .usr-panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px 6px; min-width: 0; }
-  .usr-panel-title { font-size: 15px; font-weight: 900; }
-  .usr-panel-sub { font-size: 11.5px; color: var(--sub); margin-top: 2px; line-height: 1.4; }
-  .usr-gainer { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-top: 1px solid #f1f5f9; text-decoration: none; color: inherit; }
-  .usr-gainer:first-of-type { border-top: none; }
-  .usr-gainer-main { flex: 1; min-width: 0; }
-  .usr-gainer-name { font-size: 14px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .usr-gainer-name small { font-size: 11.5px; font-weight: 700; color: var(--sub); margin-left: 4px; }
-  .usr-gainer-theme { font-size: 11px; color: var(--sub); font-weight: 600; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .usr-gainer-right { text-align: right; flex-shrink: 0; }
-  .usr-gainer-chg { font-size: 14.5px; font-weight: 900; font-variant-numeric: tabular-nums; }
-  .usr-gainer-price { font-size: 11px; color: var(--sub); font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  @media (max-width: 960px) {
-    .usr-body { grid-template-columns: 1fr; }
-    .usr-themes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .usr-big { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-  }
-  @media (max-width: 640px) {
-    .usr-title { font-size: 17px; }
-    .usr-idx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .usr-idx:last-child { grid-column: 1 / -1; }
-    .usr-big { display: flex; overflow-x: auto; gap: 6px; padding-bottom: 2px; scrollbar-width: none; }
-    .usr-big::-webkit-scrollbar { display: none; }
-    .usr-big-card { flex: 0 0 104px; }
-    .usr-themes { grid-template-columns: 1fr; }
-  }
-  /* ── 🇺🇸 미증시 24시간(시간외) 표시 + 주요 뉴스 섹터 필터 ── */
+  /* ── 🇺🇸 미증시 세션 분리(정규장·애프터·프리·주간) ── */
   .usr-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 2px 8px; }
   .usr-sess { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--chip-bg); color: var(--sub); white-space: nowrap; }
   .usr-sess.live { background: #ecfdf5; color: #047857; }
   .usr-sess.live i { width: 7px; height: 7px; border-radius: 50%; background: #10b981; display: inline-block; }
   .usr-sess small { font-size: 11px; font-weight: 700; opacity: 0.85; }
+  .usr-sess-note { font-size: 11px; color: var(--sub); font-weight: 600; }
+  .usr-title-sub { font-size: 11.5px; font-weight: 700; color: var(--sub); margin-left: 4px; }
+  .usr-sessions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 0 0 8px; }
+  .usr-sessbtn { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 11px; padding: 7px 10px; cursor: pointer; min-width: 0; text-align: left; }
+  .usr-sessbtn-top { display: inline-flex; align-items: center; gap: 4px; font-size: 13.5px; font-weight: 900; white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .usr-sessbtn-sub { font-size: 11px; font-weight: 700; color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; font-variant-numeric: tabular-nums; }
+  .usr-sdot { width: 7px; height: 7px; border-radius: 50%; background: #10b981; display: none; flex-shrink: 0; }
+  .usr-sessbtn.live .usr-sdot { display: inline-block; }
+  .usr-sessbtn.live .usr-sessbtn-sub { color: #047857; }
+  .usr-sessbtn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .usr-sessbtn.active .usr-sessbtn-sub { color: rgba(255,255,255,0.88); }
+  .usr-sessbtn.active.live .usr-sdot { background: #34d399; box-shadow: 0 0 0 2px rgba(52,211,153,0.35); }
+  .usr-sessbtn.active.live .usr-sessbtn-sub { color: #d1fae5; }
+  .usr-hl { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 7px; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 11px; padding: 8px 11px; margin: 0 0 10px; font-size: 12.5px; font-weight: 700; }
+  .usr-hl.overnight { background: #eff6ff; border-color: #bfdbfe; }
+  .usr-hl-title { font-weight: 900; color: #065f46; white-space: nowrap; }
+  .usr-hl.overnight .usr-hl-title { color: #1d4ed8; }
+  .usr-hl-item { display: inline-flex; align-items: baseline; gap: 3px; white-space: nowrap; background: var(--card); border: 1px solid #d1fae5; border-radius: 999px; padding: 2px 8px; }
+  .usr-hl.overnight .usr-hl-item { border-color: #dbeafe; }
+  .usr-hl-rank { font-size: 11px; color: var(--sub); font-weight: 800; }
+  .usr-hl-name { font-weight: 900; }
+  .usr-hl-kr { font-size: 10.5px; font-weight: 700; color: #3730a3; background: #eef2ff; border-radius: 4px; padding: 0 4px; }
+  .usr-hl-none { color: var(--sub); font-weight: 700; }
   .usr-fut { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: -2px 2px 10px; font-size: 12.5px; color: var(--sub); font-weight: 700; }
   .usr-fut-label { font-size: 11.5px; font-weight: 800; color: var(--sub); background: var(--chip-bg); border-radius: 6px; padding: 2px 7px; }
   .usr-fut-item { display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap; }
   .usr-fut-item b { color: var(--text); font-weight: 800; }
+  .usr-fut-note { font-size: 11.5px; font-weight: 600; opacity: 0.85; }
   .usr-controls { flex-wrap: wrap; }
-  .usr-basis button { white-space: nowrap; }
-  .usr-basis button small { font-size: 11px; font-weight: 700; opacity: 0.8; margin-left: 2px; }
   .usr-vals { margin-left: auto; flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
   .usr-vals .usr-pill { margin-left: 0; }
   .usr-main { display: inline-flex; align-items: center; gap: 4px; }
-  .usr-ext-tag { font-size: 10.5px; font-weight: 800; color: #065f46; background: #d1fae5; border-radius: 4px; padding: 1px 4px; line-height: 1.35; flex-shrink: 0; }
-  .usr-ext-tag.pre { color: #92400e; background: #fef3c7; }
-  .usr-ext-tag.after { color: #3730a3; background: #e0e7ff; }
-  .usr-ext-tag.reg { color: var(--sub); background: var(--chip-bg); }
-  .usr-sub { font-size: 11px; font-weight: 700; color: var(--sub); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .usr-price { font-size: 13px; font-weight: 800; color: var(--text); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .usr-none { color: var(--sub); font-weight: 800; font-size: 13px; }
+  .usr-sub { font-size: 10.5px; font-weight: 700; color: var(--sub); white-space: nowrap; font-variant-numeric: tabular-nums; }
   .usr-sub.up { color: var(--up); }
   .usr-sub.down { color: var(--down); }
   .usr-gainer-right .usr-sub, .usr-big-card .usr-sub { display: block; }
-  .usr-gainer-chg .usr-ext-tag, .usr-big-chg .usr-ext-tag { margin-right: 3px; vertical-align: 1px; }
   .usr-big-card .usr-sub { font-size: 10px; }
+  .usr-big-card.dim, .usr-stock.dim { opacity: 0.5; }
   .usr-meta small { font-size: 11.5px; font-weight: 700; }
   .usr-stock .usr-vals { gap: 0; }
+  .usr-notice { background: var(--card); border: 1px dashed var(--line); border-radius: 12px; padding: 22px 14px; text-align: center; color: var(--sub); font-size: 14px; font-weight: 700; line-height: 1.6; }
+  @media (max-width: 640px) {
+    .usr-sessions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
   /* 주요 뉴스 섹터 필터 */
   .sector-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
   .sector-chip { display: inline-flex; align-items: center; gap: 5px; flex: 0 0 auto; border: 1px solid var(--line); background: var(--card); color: var(--text); padding: 5px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; cursor: pointer; max-width: 100%; white-space: nowrap; }
@@ -742,11 +692,16 @@ let usRadarBusy = false, usRadarLoadedAt = 0;
 let usSort = "chg";
 let usExpandAll = false;
 let usExpanded = {};
-let usBasis = null; // null = 자동(신선한 시간외 시세가 있으면 24시간 기준), "reg" = 정규장 기준, "ext" = 24시간 실시간
+let usSession = null; // null = 자동(지금 진행 중인 세션, 없으면 정규장)
+const US_SESSIONS = [
+  { id: "REGULAR", icon: "🇺🇸", name: "정규장", hours: "23:30~06:00" },
+  { id: "AFTER_MARKET", icon: "🌆", name: "애프터마켓", hours: "06:00~10:00" },
+  { id: "PRE_MARKET", icon: "🌅", name: "프리마켓", hours: "18:00~23:30" },
+  { id: "OVERNIGHT", icon: "🌙", name: "주간거래", hours: "10:00~18:00" }
+];
 function usEsc(s) { return String(s === null || s === undefined ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c])); }
 function usFmtIdx(v) { return (v === null || v === undefined) ? "-" : Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
 function usFmtPrice(v) { return (v === null || v === undefined) ? "-" : "$" + Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
-function usFmtPrice0(v) { return (v === null || v === undefined) ? "-" : "$" + Math.round(Number(v)).toLocaleString("en-US"); }
 function usFmtTurn(v) {
   const n = Number(v) || 0;
   if (n >= 1e12) return "$" + (n / 1e12).toFixed(2) + "T";
@@ -768,11 +723,22 @@ function usToggleAll() {
   render();
 }
 function usSetSort(s) { usSort = s; render(); }
-function usSetBasis(b) { usBasis = b; render(); }
-function usExtLabel(s) { return s === "OVERNIGHT" ? "주간" : s === "PRE_MARKET" ? "프리" : s === "AFTER_MARKET" ? "애프터" : s === "REGULAR" ? "정규" : ""; }
-function usExtTagCls(s) { return s === "OVERNIGHT" ? "" : s === "PRE_MARKET" ? " pre" : s === "AFTER_MARKET" ? " after" : " reg"; }
+function usSetSession(id) { usSession = id; render(); }
 function usExtClock(t) { return t ? String(t).trim().split(/\s+/).pop() : ""; }
-function usHasExt(s) { return !!(s && s.ext_fresh && s.ext_price !== null && s.ext_price !== undefined); }
+function usDateLabel(iso) {
+  const p = String(iso || "").split("-");
+  if (p.length !== 3) return String(iso || "");
+  const dt = new Date(Date.UTC(Number(p[0]), Number(p[1]) - 1, Number(p[2])));
+  if (isNaN(dt.getTime())) return String(iso);
+  const wd = ["일", "월", "화", "수", "목", "금", "토"][dt.getUTCDay()];
+  return Number(p[1]) + "/" + Number(p[2]) + "(" + wd + ")";
+}
+function usSessMeta(id) { return US_SESSIONS.find(x => x.id === id) || US_SESSIONS[0]; }
+function usIsLive(d, sid) {
+  if (sid === "REGULAR") return d.regular_status === "OPEN";
+  return d.ext_status === "OPEN" && (d.ext_active_count || 0) > 0 && d.ext_session_type === sid;
+}
+function usSnap(d, sid) { const s = (d.session_snapshots || {})[sid]; return (s && s.stocks) ? s : null; }
 function loadUsRadar(force) {
   if (usRadarBusy) return;
   if (!force && state.usRadar && Date.now() - usRadarLoadedAt < 60000) return;
@@ -796,8 +762,18 @@ function renderUsRadar(el) {
     loadUsRadar(false);
     return;
   }
-  const basis = usBasis || ((d.ext_fresh_count || 0) > 0 ? "ext" : "reg");
-  const isExt = basis === "ext";
+  const extLiveSid = (d.ext_status === "OPEN" && (d.ext_active_count || 0) > 0
+    && ["OVERNIGHT", "PRE_MARKET", "AFTER_MARKET"].indexOf(d.ext_session_type) >= 0) ? d.ext_session_type : null;
+  const autoSid = extLiveSid || "REGULAR";
+  const sess = (usSession && US_SESSIONS.some(x => x.id === usSession)) ? usSession : autoSid;
+  const isReg = sess === "REGULAR";
+  const sm = usSessMeta(sess);
+  const live = usIsLive(d, sess);
+  const snap = isReg ? null : usSnap(d, sess);
+  const snapStocks = snap ? snap.stocks : {};
+  const snapCount = Object.keys(snapStocks).length;
+  const noData = !isReg && snapCount === 0;
+  const sessTag = `${sm.icon} ${sm.name}`;
 
   // 테마별 종목에서 고유 종목(유니버스) 추출 · 대표 테마 = 첫 등장 테마
   const universe = [], seen = {}, themeOf = {};
@@ -807,46 +783,33 @@ function renderUsRadar(el) {
     seen[s.ticker] = true;
     universe.push(s);
   }));
-  const effOf = (s) => {
-    if (isExt && usHasExt(s)) {
-      const ec = (s.ext_chg === null || s.ext_chg === undefined) ? (Number(s.chg_1d) || 0) : Number(s.ext_chg);
-      return { price: s.ext_price, chg: ec, ext: true, session: s.ext_session || "" };
+  // 선택한 세션의 값: 정규장은 본문 값, 시간외 세션은 session_snapshots[세션].stocks
+  const valOf = (s) => {
+    if (isReg) {
+      if (s.price === null || s.price === undefined) return null;
+      return { price: s.price, chg: Number(s.chg_1d) || 0, time: null };
     }
-    return { price: s.price, chg: Number(s.chg_1d) || 0, ext: false, session: "" };
+    const q = snapStocks[s.ticker];
+    if (!q || q.price === null || q.price === undefined) return null;
+    return { price: q.price, chg: (q.chg === null || q.chg === undefined) ? 0 : Number(q.chg), time: q.time || null };
   };
   const flagOf = (s, price) => {
     if (price === null || price === undefined || !s.high_52w) {
-      return { high: !!s.is_high52, near: !!s.is_near52 };
+      return { high: !!(isReg && s.is_high52), near: !!(isReg && s.is_near52) };
     }
     const dd = (price - s.high_52w) / s.high_52w * 100;
     return { high: dd >= -1.0, near: dd >= -5.0 && dd < -1.0 };
   };
   const viewMap = {};
   universe.forEach(s => {
-    const v = effOf(s);
-    const f = (isExt && v.ext) ? flagOf(s, v.price) : { high: !!s.is_high52, near: !!s.is_near52 };
+    const v = valOf(s);
+    const f = v ? flagOf(s, v.price) : { high: false, near: false };
     viewMap[s.ticker] = Object.assign({}, s, {
-      vPrice: v.price, vChg: v.chg, vExt: v.ext, vSession: v.session, vHigh: f.high, vNear: f.near,
+      vPrice: v ? v.price : null, vChg: v ? v.chg : 0, vTime: v ? v.time : null, vOk: !!v,
+      vHigh: f.high, vNear: f.near,
       theme: themeOf[s.ticker] || s.theme || ""
     });
   });
-  const tagHtml = (s) => {
-    if (!isExt) return "";
-    if (usHasExt(s)) return `<span class="usr-ext-tag${usExtTagCls(s.ext_session)}">${usExtLabel(s.ext_session)}</span>`;
-    return `<span class="usr-ext-tag reg">정규</span>`;
-  };
-  const otherLine = (s, withPrice) => {
-    if (isExt) {
-      if (!usHasExt(s)) return "";
-      const c = Number(s.chg_1d) || 0;
-      const p = withPrice === "compact" ? usFmtPrice0(s.price) : usFmtPrice(s.price);
-      return `<span class="usr-sub ${usChgClass(c)}">정규 ${usPct(c)}${withPrice ? " · " + p : ""}</span>`;
-    }
-    if (!usHasExt(s)) return "";
-    const c = Number(s.ext_chg) || 0;
-    const p = withPrice === "compact" ? usFmtPrice0(s.ext_price) : usFmtPrice(s.ext_price);
-    return `<span class="usr-sub ${usChgClass(c)}">${usExtLabel(s.ext_session)} ${usPct(c)}${withPrice ? " · " + p : ""}</span>`;
-  };
 
   // 지수 5종 + 24시간 선물 3종
   const idxHtml = (d.indices || []).map(i => `
@@ -855,50 +818,89 @@ function renderUsRadar(el) {
       <span class="usr-idx-right"><span class="usr-idx-val">${usFmtIdx(i.price)}</span><span class="usr-idx-chg ${cls(i.chg_1d)}">${usPct(i.chg_1d)}</span></span>
     </div>`).join("");
   const futHtml = (d.futures || []).length
-    ? `<div class="usr-fut"><span class="usr-fut-label">24시간 선물</span>${d.futures.map(f => `<span class="usr-fut-item"><b>${usEsc(f.name)}</b>${usFmtIdx(f.price)} <span class="${cls(f.chg_1d)}">${usPct(f.chg_1d)}</span></span>`).join("")}</div>`
+    ? `<div class="usr-fut"><span class="usr-fut-label">24시간 선물</span>${d.futures.map(f => `<span class="usr-fut-item"><b>${usEsc(f.name)}</b>${usFmtIdx(f.price)} <span class="${cls(f.chg_1d)}">${usPct(f.chg_1d)}</span></span>`).join("")}<span class="usr-fut-note">지수는 정규장 종가 기준</span></div>`
     : "";
 
   // 빅테크 9종목
   const bigHtml = (d.bigtech || []).map(b => {
-    const v = effOf(b);
-    const vc = (Number(v.chg) || 0);
+    const v = valOf(b);
+    if (!v) {
+      return `
+    <a class="usr-big-card dim" href="https://finance.yahoo.com/quote/${encodeURIComponent(b.ticker)}" target="_blank" rel="noopener">
+      <div class="usr-big-name">${usEsc(b.name)}<small>${usEsc(b.ticker)}</small></div>
+      <div class="usr-big-chg flat">—</div>
+      <div class="usr-big-price">—</div>
+      <span class="usr-sub">이 세션 시세 없음</span>
+    </a>`;
+    }
+    const sub = isReg
+      ? ""
+      : `<span class="usr-sub">정규 ${usPct(b.chg_1d)} · $${Math.round(Number(b.price) || 0)}</span>`;
     return `
     <a class="usr-big-card" href="https://finance.yahoo.com/quote/${encodeURIComponent(b.ticker)}" target="_blank" rel="noopener">
       <div class="usr-big-name">${usEsc(b.name)}<small>${usEsc(b.ticker)}</small></div>
-      <div class="usr-big-chg ${cls(vc)}">${tagHtml(b)}${usPct(vc)}</div>
+      <div class="usr-big-chg ${cls(v.chg)}">${usPct(v.chg)}</div>
       <div class="usr-big-price">${usFmtPrice(v.price)}</div>
-      ${otherLine(b, "compact")}
+      ${sub}
     </a>`;
   }).join("");
 
-  // 테마 12개 — 선택 기준으로 평균 등락률·종목 정렬 재계산
+  // 테마 12개 — 선택 세션 기준으로 평균 등락률·종목 정렬 재계산
   const themesAll = (d.themes || []).map(t => {
     const stocks = (t.stocks || []).map(s => viewMap[s.ticker]).filter(Boolean);
-    stocks.sort((a, b) => (b.vChg - a.vChg) || ((b.turnover || 0) - (a.turnover || 0)));
-    const chgs = stocks.map(s => s.vChg);
+    const ok = stocks.filter(s => s.vOk);
+    ok.sort((a, b) => (b.vChg - a.vChg) || ((b.turnover || 0) - (a.turnover || 0)));
+    const bad = stocks.filter(s => !s.vOk);
+    const chgs = ok.map(s => s.vChg);
     const avg = chgs.length ? chgs.reduce((x, y) => x + y, 0) / chgs.length : 0;
     return Object.assign({}, t, {
-      stocks,
+      stocks: ok.concat(bad),
+      okCount: ok.length,
       avg_chg: avg,
       up_count: chgs.filter(c => c > 0).length,
       down_count: chgs.filter(c => c < 0).length
     });
   });
-  const upThemes = themesAll.filter(t => t.avg_chg > 0).length;
-  const downThemes = themesAll.filter(t => t.avg_chg < 0).length;
+  const upThemes = themesAll.filter(t => t.okCount > 0 && t.avg_chg > 0).length;
+  const downThemes = themesAll.filter(t => t.okCount > 0 && t.avg_chg < 0).length;
   const themes = themesAll.slice().sort((a, b) => usSort === "turnover"
     ? (b.total_turnover || 0) - (a.total_turnover || 0)
     : (b.avg_chg || 0) - (a.avg_chg || 0));
   const allExp = d.themes.every(t => usIsExpanded(t) || (t.stocks || []).length <= 4);
 
+  // 🌙 한국 주간 상승 테마 한 줄 요약 (선택 세션 상승 테마 상위 5 + 국내 연계 테마 뱃지)
+  const upList = themesAll.filter(t => t.okCount > 0 && t.avg_chg > 0)
+    .sort((a, b) => (b.avg_chg || 0) - (a.avg_chg || 0)).slice(0, 5);
+  const hlTitle = sess === "OVERNIGHT" ? "🌙 한국 주간 상승 테마"
+    : sess === "AFTER_MARKET" ? "🌆 애프터마켓 상승 테마"
+    : sess === "PRE_MARKET" ? "🌅 프리마켓 상승 테마" : "🇺🇸 정규장 상승 테마";
+  const hlItems = upList.map((t, i) => {
+    const kr = (t.kr_themes || []).map(k => `<span class="usr-hl-kr">국내 ${usEsc(k)}</span>`).join("");
+    return `<span class="usr-hl-item"><span class="usr-hl-rank">${i + 1}위</span><span class="usr-hl-name">${usEsc(t.name)}</span><b class="up">${usPct(t.avg_chg)}</b>${kr}</span>`;
+  }).join("");
+  const hlHtml = noData ? "" : `<div class="usr-hl${sess === "OVERNIGHT" ? " overnight" : ""}">
+    <span class="usr-hl-title">${hlTitle}</span>
+    ${hlItems || `<span class="usr-hl-none">상승 중인 테마가 없어요</span>`}
+  </div>`;
+
   const stockRow = (s) => {
+    if (!s.vOk) {
+      return `<div class="usr-stock dim">
+        <span class="usr-stock-name">${usEsc(s.name)}</span>
+        <span class="usr-tk">${usEsc(s.ticker)}</span>
+        <span class="usr-vals"><span class="usr-main"><span class="usr-none">—</span></span><span class="usr-sub">이 세션 시세 없음</span></span>
+      </div>`;
+    }
     const dot = s.vHigh ? `<span class="usr-dot high" title="52주 신고가">●</span>` : (s.vNear ? `<span class="usr-dot near" title="52주 신고가 5% 이내">○</span>` : "");
+    const sub = isReg
+      ? `<span class="usr-sub">거래대금 ${usFmtTurn(s.turnover)}</span>`
+      : `<span class="usr-sub">${s.vTime ? usEsc(usExtClock(s.vTime)) + " · " : ""}전일 정규장 종가 대비</span>`;
     return `<a class="usr-stock" href="https://finance.yahoo.com/quote/${encodeURIComponent(s.ticker)}" target="_blank" rel="noopener">
       <span class="usr-stock-name">${usEsc(s.name)}</span>
       <span class="usr-tk">${usEsc(s.ticker)}</span>${dot}
       <span class="usr-vals">
-        <span class="usr-main">${tagHtml(s)}<span class="usr-pill ${usPillClass(s.vChg)}">${usPct(s.vChg)}</span></span>
-        ${otherLine(s, false)}
+        <span class="usr-main"><span class="usr-price">${usFmtPrice(s.vPrice)}</span><span class="usr-pill ${usPillClass(s.vChg)}">${usPct(s.vChg)}</span></span>
+        ${sub}
       </span>
     </a>`;
   };
@@ -911,11 +913,14 @@ function renderUsRadar(el) {
     const kr = (t.kr_themes || []).length
       ? `<div class="usr-kr"><span class="usr-kr-label">국내</span>${t.kr_themes.map(k => `<span class="usr-kr-chip">${usEsc(k)}</span>`).join("")}</div>`
       : "";
+    const avgTxt = t.okCount > 0
+      ? `${usArrow(t.avg_chg)} ${Math.abs(Number(t.avg_chg) || 0).toFixed(2)}%`
+      : "—";
     return `<div class="usr-card">
       <div class="usr-card-head">
         <span class="usr-no">${usEsc(t.no)}</span>
         <span class="usr-card-name">${usEsc(t.name)}</span>
-        <span class="usr-card-avg ${cls(t.avg_chg)}">${usArrow(t.avg_chg)} ${Math.abs(Number(t.avg_chg) || 0).toFixed(2)}%</span>
+        <span class="usr-card-avg ${t.okCount > 0 ? cls(t.avg_chg) : ""}">${avgTxt}</span>
       </div>
       <div class="usr-bar"><div style="width:${upPct}%"></div></div>
       ${kr}
@@ -924,9 +929,9 @@ function renderUsRadar(el) {
     </div>`;
   }).join("");
 
-  // 상승 상위 15 · 52주 신고가/근접 — 선택 기준으로 재계산
+  // 상승 상위 15 · 52주 신고가/근접 — 선택 세션 기준으로 재계산
   const gainers = universe.map(s => viewMap[s.ticker])
-    .filter(s => s.vPrice !== null && s.vPrice !== undefined)
+    .filter(s => s.vOk)
     .sort((a, b) => (b.vChg - a.vChg) || ((b.turnover || 0) - (a.turnover || 0)))
     .slice(0, 15);
   const gainerHtml = gainers.map(g => `
@@ -936,62 +941,105 @@ function renderUsRadar(el) {
         <div class="usr-gainer-theme">${usEsc(g.theme)}</div>
       </div>
       <div class="usr-gainer-right">
-        <div class="usr-gainer-chg ${cls(g.vChg)}">${tagHtml(g)}${usPct(g.vChg)}</div>
-        <div class="usr-gainer-price">${usFmtPrice(g.vPrice)} · ${usFmtTurn(g.turnover)}</div>
-        ${otherLine(g, false)}
+        <div class="usr-gainer-chg ${cls(g.vChg)}">${usPct(g.vChg)}</div>
+        <div class="usr-gainer-price">${usFmtPrice(g.vPrice)} · ${isReg ? usFmtTurn(g.turnover) : (g.vTime ? usEsc(usExtClock(g.vTime)) : "-")}</div>
+        ${isReg ? "" : `<div class="usr-sub">전일 정규장 종가 대비</div>`}
       </div>
     </a>`).join("");
 
   const highRows = universe.map(s => viewMap[s.ticker])
-    .filter(s => (s.vHigh || s.vNear) && s.vPrice !== null && s.vPrice !== undefined)
+    .filter(s => (s.vHigh || s.vNear) && s.vOk)
     .sort((a, b) => (b.turnover || 0) - (a.turnover || 0))
     .slice(0, 40);
   const highCount = universe.filter(s => viewMap[s.ticker].vHigh).length;
   const nearCount = universe.filter(s => viewMap[s.ticker].vNear).length;
   const highHtml = highRows.map(h => {
     const dot = h.vHigh ? `<span class="usr-dot high" title="52주 신고가">●</span>` : `<span class="usr-dot near" title="52주 신고가 5% 이내">○</span>`;
+    const dd = h.high_52w ? (h.vPrice - h.high_52w) / h.high_52w * 100 : (Number(h.dd_52w) || 0);
     return `<a class="usr-gainer" href="https://finance.yahoo.com/quote/${encodeURIComponent(h.ticker)}" target="_blank" rel="noopener">
       <div class="usr-gainer-main">
         <div class="usr-gainer-name">${usEsc(h.name)}<small>${usEsc(h.ticker)}</small>${dot}</div>
-        <div class="usr-gainer-theme">${usEsc(h.theme)}</div>
+        <div class="usr-gainer-theme">${usEsc(h.theme)} · 52주 고점 대비 ${dd.toFixed(1)}%</div>
       </div>
       <div class="usr-gainer-right">
-        <div class="usr-gainer-chg ${cls(h.vChg)}">${tagHtml(h)}${usPct(h.vChg)}</div>
-        <div class="usr-gainer-price">${usFmtPrice(h.vPrice)} · ${usFmtTurn(h.turnover)}</div>
-        ${otherLine(h, false)}
+        <div class="usr-gainer-chg ${cls(h.vChg)}">${usPct(h.vChg)}</div>
+        <div class="usr-gainer-price">${usFmtPrice(h.vPrice)}${isReg ? " · " + usFmtTurn(h.turnover) : ""}</div>
       </div>
     </a>`;
   }).join("");
 
-  // 세션 상태 배지 (정규장 + 주간거래/프리마켓/애프터마켓)
-  const regOpen = d.regular_status === "OPEN";
-  const extLive = d.ext_status === "OPEN" && (d.ext_active_count || 0) > 0 && d.ext_session_type !== "REGULAR";
-  let extBadge = "";
-  if (d.ext_session_type === "REGULAR") {
-    extBadge = "";
-  } else if (extLive) {
-    extBadge = `<span class="usr-sess live"><i></i>${usEsc(d.ext_session_label || "시간외 진행 중")}${d.ext_as_of ? ` <small>기준 ${usEsc(usExtClock(d.ext_as_of))} KST</small>` : ""}</span>`;
-  } else if ((d.ext_fresh_count || 0) > 0 && d.ext_session_name) {
-    extBadge = `<span class="usr-sess">${usEsc(d.ext_session_label || d.ext_session_name)}${d.ext_as_of ? ` <small>기준 ${usEsc(d.ext_as_of)}</small>` : ""}</span>`;
+  // 세션 버튼 4개 (초록 점 = 지금 진행 중, 아래 줄 = 진행 중/마감 기준 시각/개장 시간)
+  const sessBtns = US_SESSIONS.map(x => {
+    const lv = usIsLive(d, x.id);
+    const sn = x.id === "REGULAR" ? null : usSnap(d, x.id);
+    const n = sn ? Object.keys(sn.stocks).length : 0;
+    let sub;
+    if (lv) sub = "진행 중";
+    else if (x.id === "REGULAR") sub = (d.trade_date ? usDateLabel(d.trade_date) + " 마감" : "마감");
+    else if (n > 0) sub = "기준 " + (sn.as_of || "-");
+    else sub = x.hours + " KST";
+    return `<button class="usr-sessbtn${sess === x.id ? " active" : ""}${lv ? " live" : ""}" onclick="usSetSession('${x.id}')">
+      <span class="usr-sessbtn-top"><i class="usr-sdot"></i>${x.icon} ${x.name}</span>
+      <span class="usr-sessbtn-sub">${usEsc(sub)}</span>
+    </button>`;
+  }).join("");
+
+  // 선택 세션 상태 배지
+  let sessBadge = "";
+  let note = "";
+  if (isReg) {
+    if (live) {
+      sessBadge = `<span class="usr-sess live"><i></i>🇺🇸 정규장 진행 중${d.trade_date ? ` <small>${usEsc(usDateLabel(d.trade_date))}</small>` : ""}</span>`;
+    } else {
+      sessBadge = `<span class="usr-sess">🇺🇸 정규장 마감 <small>${usEsc(usDateLabel(d.trade_date))} 종가 기준</small></span>`;
+    }
+    note = "정규장 시세 · 등락률 · 거래대금";
   } else {
-    extBadge = `<span class="usr-sess">${usEsc(d.ext_session_label || "시간외 세션 마감")}</span>`;
+    const baseTxt = snap && snap.base_date ? `전일 정규장(${usDateLabel(snap.base_date)}) 종가 대비` : "전일 정규장 종가 대비";
+    if (live) {
+      const asOf = (snap && snap.as_of) || d.ext_as_of || "";
+      sessBadge = `<span class="usr-sess live"><i></i>${sessTag} 진행 중${asOf ? ` <small>기준 ${usEsc(asOf)} KST</small>` : ""}</span>`;
+    } else if (snap) {
+      sessBadge = `<span class="usr-sess">${sessTag} 마감 <small>${usEsc(usDateLabel(snap.session_date))}${snap.as_of ? " · 기준 " + usEsc(snap.as_of) + " KST" : ""}</small></span>`;
+    } else {
+      sessBadge = `<span class="usr-sess">${sessTag} 시세 대기</span>`;
+    }
+    note = baseTxt + (snap && snap.seeded ? " · 직전 거래일 Yahoo 5분봉 스냅샷" : "");
   }
-  const regBadge = d.regular_status
-    ? `<span class="usr-sess ${regOpen ? "live" : ""}">${regOpen ? "<i></i>" : ""}${regOpen ? "정규장 진행 중" : "정규장 마감"}</span>`
-    : "";
+
+  const noticeTxt = sess === "PRE_MARKET"
+    ? "🌅 프리마켓 시세가 아직 수집되지 않았어요.<br>프리마켓은 18:00~23:30 KST에 열립니다."
+    : sess === "AFTER_MARKET"
+      ? "🌆 애프터마켓 시세가 아직 수집되지 않았어요.<br>애프터마켓은 06:00~10:00 KST에 열립니다."
+      : "🌙 주간거래 시세가 아직 수집되지 않았어요.<br>주간거래는 10:00~18:00 KST에 열립니다.";
+
+  const bodyHtml = noData
+    ? `<div class="usr-notice">${noticeTxt}</div>`
+    : `<div class="usr-big">${bigHtml}</div>
+    <div class="usr-body">
+      <div class="usr-themes">${themeHtml}</div>
+      <div class="usr-side">
+        <div class="usr-panel">
+          <div class="usr-panel-title">상승 상위 ${gainers.length}</div>
+          <div class="usr-panel-sub">종목 등락률 상위 · ${sessTag} 기준${isReg ? "" : " · 전일 정규장 종가 대비"}</div>
+          ${gainerHtml || `<div class="empty" style="padding:12px;">상승 종목이 없어요.</div>`}
+        </div>
+        <div class="usr-panel">
+          <div class="usr-panel-title">52주 신고가 ${highCount} · 근접 ${nearCount}</div>
+          <div class="usr-panel-sub">${sessTag} 가격 기준 · 근접 = 52주 최고가 대비 5% 이내</div>
+          ${highHtml || `<div class="empty" style="padding:12px;">52주 신고가·근접 종목이 없어요.</div>`}
+        </div>
+      </div>
+    </div>`;
 
   el.innerHTML = `<div class="usr-wrap">
     <div class="usr-top">
       <div class="usr-top-left">
-        <div class="usr-title">${usEsc(d.market_label || "🇺🇸 미증시 레이더")}</div>
-        <div class="usr-meta">오른 테마 <b class="up">${upThemes}</b> · 내린 테마 <b class="down">${downThemes}</b> <small>(${isExt ? "24시간 기준" : "정규장 기준"})</small></div>
+        <div class="usr-title">🇺🇸 미증시 레이더 <small class="usr-title-sub">${usEsc(d.market_label || "")}</small></div>
+        <div class="usr-meta">오른 테마 <b class="up">${upThemes}</b> · 내린 테마 <b class="down">${downThemes}</b> <small>(${sessTag} 기준)</small></div>
         <div class="usr-meta">${usEsc(d.as_of || "")} 갱신</div>
       </div>
       <div class="usr-controls">
-        <div class="usr-seg usr-basis">
-          <button class="${!isExt ? "active" : ""}" onclick="usSetBasis('reg')">정규장 기준</button>
-          <button class="${isExt ? "active" : ""}" onclick="usSetBasis('ext')">24시간 실시간<small>(주간·프리·애프터)</small></button>
-        </div>
         <div class="usr-seg">
           <button class="${usSort === "chg" ? "active" : ""}" onclick="usSetSort('chg')">등락률순</button>
           <button class="${usSort === "turnover" ? "active" : ""}" onclick="usSetSort('turnover')">거래대금순</button>
@@ -999,25 +1047,12 @@ function renderUsRadar(el) {
         <button class="usr-expand-all" onclick="usToggleAll()">${allExp ? "모두 접기" : "모두 펼치기"}</button>
       </div>
     </div>
-    <div class="usr-status">${regBadge}${extBadge}</div>
+    <div class="usr-sessions">${sessBtns}</div>
+    <div class="usr-status">${sessBadge}<span class="usr-sess-note">${usEsc(note)}</span></div>
     <div class="usr-idx-grid">${idxHtml}</div>
     ${futHtml}
-    <div class="usr-big">${bigHtml}</div>
-    <div class="usr-body">
-      <div class="usr-themes">${themeHtml}</div>
-      <div class="usr-side">
-        <div class="usr-panel">
-          <div class="usr-panel-title">상승 상위 ${gainers.length}</div>
-          <div class="usr-panel-sub">종목 등락률 상위 · 대표 테마${isExt ? " · 24시간 기준" : ""}</div>
-          ${gainerHtml || `<div class="empty" style="padding:12px;">상승 종목이 없어요.</div>`}
-        </div>
-        <div class="usr-panel">
-          <div class="usr-panel-title">52주 신고가 ${highCount} · 근접 ${nearCount}</div>
-          <div class="usr-panel-sub">거래대금 순 · 근접 = 52주 최고가 대비 5% 이내${isExt ? " · 24시간 기준" : ""}</div>
-          ${highHtml || `<div class="empty" style="padding:12px;">52주 신고가·근접 종목이 없어요.</div>`}
-        </div>
-      </div>
-    </div>
+    ${hlHtml}
+    ${bodyHtml}
   </div>`;
 }
 
