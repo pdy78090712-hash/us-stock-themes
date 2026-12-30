@@ -873,9 +873,8 @@ function renderUsRadar(el) {
     return { price: q.price, chg: (q.chg === null || q.chg === undefined) ? 0 : Number(q.chg), time: q.time || null };
   };
   const flagOf = (s, price) => {
-    if (price === null || price === undefined || !s.high_52w) {
-      return { high: !!(isReg && s.is_high52), near: !!(isReg && s.is_near52) };
-    }
+    if (isReg) return { high: !!s.is_high52, near: !!s.is_near52 };
+    if (price === null || price === undefined || !s.high_52w) return { high: false, near: false };
     const dd = (price - s.high_52w) / s.high_52w * 100;
     return { high: dd >= -1.0, near: dd >= -5.0 && dd < -1.0 };
   };
