@@ -584,6 +584,11 @@
   .usr-big-card.dim, .usr-stock.dim { opacity: 0.5; }
   .usr-meta small { font-size: 11.5px; font-weight: 700; }
   .usr-stock .usr-vals { gap: 0; }
+  .usr-stock { flex-direction: column; align-items: stretch; gap: 1px; }
+  .usr-stock-line1 { display: flex; align-items: center; gap: 5px; min-width: 0; }
+  .usr-stock-line1 .usr-pill { margin-left: auto; }
+  .usr-stock-line2 { display: flex; align-items: baseline; gap: 5px; min-width: 0; overflow: hidden; }
+  .usr-stock-line2 .usr-sub { overflow: hidden; text-overflow: ellipsis; }
   .usr-notice { background: var(--card); border: 1px dashed var(--line); border-radius: 12px; padding: 22px 14px; text-align: center; color: var(--sub); font-size: 14px; font-weight: 700; line-height: 1.6; }
   @media (max-width: 640px) {
     .usr-sessions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -960,21 +965,23 @@ function renderUsRadar(el) {
   const stockRow = (s) => {
     if (!s.vOk) {
       return `<div class="usr-stock dim">
-        <span class="usr-stock-name">${usEsc(s.name)}</span>
-        <span class="usr-tk">${usEsc(s.ticker)}</span>
-        <span class="usr-vals"><span class="usr-main"><span class="usr-none">—</span></span><span class="usr-sub">이 세션 시세 없음</span></span>
+        <span class="usr-stock-line1"><span class="usr-stock-name">${usEsc(s.name)}</span><span class="usr-pill flat">—</span></span>
+        <span class="usr-stock-line2"><span class="usr-tk">${usEsc(s.ticker)}</span><span class="usr-sub">이 세션 시세 없음</span></span>
       </div>`;
     }
     const dot = s.vHigh ? `<span class="usr-dot high" title="52주 신고가">●</span>` : (s.vNear ? `<span class="usr-dot near" title="52주 신고가 5% 이내">○</span>` : "");
     const sub = isReg
-      ? `<span class="usr-sub">거래대금 ${usFmtTurn(s.turnover)}</span>`
-      : `<span class="usr-sub">${s.vTime ? usEsc(usExtClock(s.vTime)) + " · " : ""}전일 정규장 종가 대비</span>`;
+      ? `거래대금 ${usFmtTurn(s.turnover)}`
+      : `${s.vTime ? usEsc(usExtClock(s.vTime)) + " · " : ""}전일 정규 종가 대비`;
     return `<a class="usr-stock" href="https://finance.yahoo.com/quote/${encodeURIComponent(s.ticker)}" target="_blank" rel="noopener">
-      <span class="usr-stock-name">${usEsc(s.name)}</span>
-      <span class="usr-tk">${usEsc(s.ticker)}</span>${dot}
-      <span class="usr-vals">
-        <span class="usr-main"><span class="usr-price">${usFmtPrice(s.vPrice)}</span><span class="usr-pill ${usPillClass(s.vChg)}">${usPct(s.vChg)}</span></span>
-        ${sub}
+      <span class="usr-stock-line1">
+        <span class="usr-stock-name">${usEsc(s.name)}</span>${dot}
+        <span class="usr-pill ${usPillClass(s.vChg)}">${usPct(s.vChg)}</span>
+      </span>
+      <span class="usr-stock-line2">
+        <span class="usr-price">${usFmtPrice(s.vPrice)}</span>
+        <span class="usr-tk">${usEsc(s.ticker)}</span>
+        <span class="usr-sub">${sub}</span>
       </span>
     </a>`;
   };
@@ -1069,7 +1076,7 @@ function renderUsRadar(el) {
     }
     note = "정규장 시세 · 등락률 · 거래대금";
   } else {
-    const baseTxt = snap && snap.base_date ? `전일 정규장(${usDateLabel(snap.base_date)}) 종가 대비` : "전일 정규장 종가 대비";
+    const baseTxt = snap && snap.base_date ? `전일 정규장 ${usDateLabel(snap.base_date)} 종가 대비` : "전일 정규장 종가 대비";
     if (live) {
       const asOf = (snap && snap.as_of) || d.ext_as_of || "";
       sessBadge = `<span class="usr-sess live"><i></i>${sessTag} 진행 중${asOf ? ` <small>기준 ${usEsc(asOf)} KST</small>` : ""}</span>`;
