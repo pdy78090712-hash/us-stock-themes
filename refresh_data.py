@@ -768,12 +768,7 @@ def main():
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
     print("Updated", OUT_PATH, "at", payload["updated"])
-    # 💼 영웅문(키움) 관심종목 그룹·시세도 함께 갱신 — 1시간 캐시, 평소엔 가격만 빠르게. 실패해도 시세판은 계속.
-    try:
-        import build_kiwoom_watchlist
-        build_kiwoom_watchlist.main([])
-    except Exception as e:  # noqa: BLE001
-        print("kiwoom watchlist refresh failed:", e)
+    # 💼 영웅문(키움) 관심종목 탭은 2026-12-30 제거 — build_kiwoom_watchlist 자동 호출도 중단(파일은 보존).
     # 🇺🇸 미증시 레이더(us-radar.json)도 함께 갱신
     try:
         import build_us_radar

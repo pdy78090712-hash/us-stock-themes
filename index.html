@@ -670,36 +670,6 @@
   .rp-lightbox-scroll { position: absolute; inset: 0; overflow: auto; -webkit-overflow-scrolling: touch; padding: 56px 8px 24px; }
   .rp-lightbox-scroll img { display: block; width: clamp(1200px, 100vw - 24px, 1890px); max-width: none; height: auto; margin: 0 auto; border-radius: 8px; }
   .rp-lightbox-close { position: fixed; z-index: 2; top: 10px; right: 10px; min-height: 44px; border: 1px solid rgba(255,255,255,0.35); background: rgba(17,24,39,0.9); color: #fff; font-size: 14px; font-weight: 800; border-radius: 999px; padding: 0 16px; cursor: pointer; }
-  /* ── 💼 영웅문 관심종목 탭 ── */
-  .kw-wrap { grid-column: 1 / -1; min-width: 0; }
-  .kw-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
-  .kw-toggle { display: inline-flex; gap: 4px; background: #eef2f7; border-radius: 999px; padding: 3px; }
-  .kw-toggle button { border: none; background: transparent; border-radius: 999px; padding: 7px 13px; font-size: 13.5px; font-weight: 800; color: var(--sub); cursor: pointer; white-space: nowrap; }
-  .kw-toggle button.on { background: #111827; color: #fff; }
-  .kw-sync { font-size: 12.5px; color: var(--sub); margin-left: auto; white-space: nowrap; }
-  .kw-search { width: 100%; border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 14px; color: var(--text); background: #fff; margin-bottom: 10px; }
-  .kw-search:focus { outline: none; border-color: #111827; }
-  .kw-chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px; scrollbar-width: none; }
-  .kw-chips::-webkit-scrollbar { display: none; }
-  .kw-chip { flex: 0 0 auto; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 7px 11px; font-size: 13px; font-weight: 700; white-space: nowrap; cursor: pointer; color: var(--text); }
-  .kw-chip.active { background: #111827; color: #fff; border-color: #111827; }
-  .kw-chip small { opacity: .6; font-weight: 700; margin-left: 3px; font-size: 11.5px; }
-  .kw-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; font-size: 15.5px; font-weight: 900; margin: 2px 0 8px; }
-  .kw-title small { font-size: 12px; font-weight: 600; color: var(--sub); }
-  .kw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
-  .kw-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); text-decoration: none; color: inherit; min-width: 0; }
-  .kw-row:hover { background: #f8fafc; }
-  .kw-row-left { min-width: 0; }
-  .kw-name { font-size: 14.5px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .kw-code { font-size: 11.5px; color: var(--sub); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .kw-row-right { text-align: right; white-space: nowrap; }
-  .kw-price { font-size: 14.5px; font-weight: 900; font-variant-numeric: tabular-nums; }
-  .kw-chg { font-size: 12.5px; font-weight: 800; margin-top: 1px; font-variant-numeric: tabular-nums; }
-  .kw-chg.up { color: var(--up); }
-  .kw-chg.down { color: var(--down); }
-  .kw-chg.flat { color: var(--sub); }
-  .kw-more { width: 100%; margin-top: 10px; border: 1px solid var(--line); background: #fff; border-radius: 12px; padding: 11px; font-size: 14px; font-weight: 800; color: var(--text); cursor: pointer; }
-  .kw-note { font-size: 12px; color: var(--sub); margin-top: 10px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -723,7 +693,6 @@
     <button class="m-tab" data-m="CLOSING" onclick="setMarket('CLOSING')">📋 시황정리</button>
     <button class="m-tab" data-m="AFTER" onclick="setMarket('AFTER')">🌙 애프터마켓</button>
     <button class="m-tab" data-m="RP" onclick="setMarket('RP')">🎯 RP</button>
-    <button class="m-tab" data-m="KIWOOM" onclick="setMarket('KIWOOM')">💼 영웅문</button>
   </div>
 
   <div id="indices" class="indices"></div>
@@ -1246,155 +1215,6 @@ function renderUsRadar(el) {
   </div>`;
 }
 
-const KIWOOM_URL = "./kiwoom-watchlist.json";
-const KW_LIVE_URL = "";
-/* ── 💼 영웅문 관심종목 탭 ── */
-let kiwoomData = null, kiwoomBusy = false, kiwoomLoadedAt = 0;
-let kwMarket = "KR", kwGroup = "ALL", kwQuery = "", kwLimit = 120;
-let kwLiveBusy = false, kwLiveAt = 0;
-function kwEsc(s) { return String(s === null || s === undefined ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c])); }
-function kwChgCls(v) { const n = Number(v) || 0; return n > 0 ? "up" : n < 0 ? "down" : "flat"; }
-function loadKiwoom(force) {
-  if (kiwoomBusy) return;
-  if (!force && kiwoomData && Date.now() - kiwoomLoadedAt < 60000) return;
-  kiwoomBusy = true;
-  fetch(KIWOOM_URL + "?t=" + Date.now(), { cache: "no-store" })
-    .then(r => r.ok ? r.json() : null)
-    .then(d => {
-      if (d && ((d.kr_groups && d.kr_groups.length) || (d.us_groups && d.us_groups.length))) {
-        kiwoomData = d;
-        kiwoomLoadedAt = Date.now();
-        if (activeMarket === "KIWOOM") render();
-      }
-    })
-    .catch(() => {})
-    .finally(() => { kiwoomBusy = false; });
-}
-function setKwMarket(m) { kwMarket = m; kwGroup = "ALL"; kwLimit = 120; render(); }
-function setKwGroup(id) { kwGroup = id; kwLimit = 120; render(); }
-function kwInput(v) { kwQuery = v; kwLimit = 120; kwRefreshResults(); }
-function kwShowMore() { kwLimit += 120; kwRefreshResults(); }
-function kwSyncLabel() {
-  if (!kiwoomData) return "";
-  const s = "마지막 동기화 " + (kiwoomData.synced_at || "-");
-  return (KW_LIVE_URL && kwLiveAt && Date.now() - kwLiveAt < 45000) ? s + " · ● 실시간" : s;
-}
-function kwRefreshResults() {
-  const el = document.getElementById("kwResults");
-  if (el) el.innerHTML = kwResultsHtml();
-  const syncEl = document.getElementById("kwSyncText");
-  if (syncEl) syncEl.textContent = kwSyncLabel();
-}
-function kwStockUrl(c) {
-  if (kwMarket === "KR") return /^[0-9A-Za-z]{6}$/.test(c) ? "https://finance.naver.com/item/main.naver?code=" + c : "";
-  return "https://finance.yahoo.com/quote/" + encodeURIComponent(c === "BRKb" ? "BRK-B" : c);
-}
-function kwResultsHtml() {
-  const d = kiwoomData;
-  if (!d) return "";
-  const isKR = kwMarket === "KR";
-  const groups = (isKR ? d.kr_groups : d.us_groups) || [];
-  const smap = (isKR ? d.kr : d.us) || {};
-  const q = (kwQuery || "").trim().toLowerCase();
-  const selected = kwGroup !== "ALL" ? groups.find(g => String(g.id) === String(kwGroup)) : null;
-  let codes = [];
-  if (selected) {
-    codes = (selected.codes || []).slice();
-  } else {
-    const seen = new Set();
-    groups.forEach(g => (g.codes || []).forEach(c => { if (!seen.has(c)) { seen.add(c); codes.push(c); } }));
-  }
-  if (q) {
-    const hit = new Set();
-    groups.forEach(g => {
-      const gHit = String(g.name || "").toLowerCase().includes(q) || String(g.id || "").toLowerCase() === q;
-      (g.codes || []).forEach(c => {
-        if (gHit) { hit.add(c); return; }
-        const info = smap[c] || {};
-        const hay = (String(info.name || "") + " " + String(info.name_en || "") + " " + c).toLowerCase();
-        if (hay.includes(q)) hit.add(c);
-      });
-    });
-    codes = codes.filter(c => hit.has(c));
-  }
-  const total = codes.length;
-  let title = selected ? `${selected.name} · ${total}종목` : `전체 ${total}종목`;
-  if (q) title = `검색 “${kwQuery.trim()}” · ${total}종목` + (selected ? ` (${selected.name})` : "");
-  if (!total) return `<div class="empty">조건에 맞는 종목이 없어요.</div>`;
-  const shown = codes.slice(0, kwLimit);
-  const rows = shown.map(c => {
-    const info = smap[c] || {};
-    const px = info.price;
-    const chg = Number(info.chg) || 0;
-    const priceTxt = (px === null || px === undefined) ? "시세 없음"
-      : (isKR ? Math.abs(Number(px)).toLocaleString("ko-KR", { maximumFractionDigits: 2 }) + "원"
-              : "$" + Number(px).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
-    const arrow = chg > 0 ? "▲" : chg < 0 ? "▼" : "▪";
-    const chgTxt = (px === null || px === undefined) ? "" : `${arrow} ${chg > 0 ? "+" : ""}${chg.toFixed(2)}%`;
-    const sub = isKR ? c : [c, info.ex || ""].filter(Boolean).join(" · ");
-    const inner = `<div class="kw-row-left"><div class="kw-name">${kwEsc(info.name || c)}</div><div class="kw-code">${kwEsc(sub)}</div></div>
-      <div class="kw-row-right"><div class="kw-price">${kwEsc(priceTxt)}</div><div class="kw-chg ${kwChgCls(chg)}">${chgTxt}</div></div>`;
-    const url = kwStockUrl(c);
-    return url ? `<a class="kw-row" href="${url}" target="_blank" rel="noopener">${inner}</a>` : `<div class="kw-row">${inner}</div>`;
-  }).join("");
-  return `<div class="kw-title">${kwEsc(title)}<small>${kwGroup === "ALL" && !q ? "그룹 칩을 누르면 그룹별로 볼 수 있어요" : ""}</small></div>
-    <div class="kw-grid">${rows}</div>
-    ${total > shown.length ? `<button type="button" class="kw-more" onclick="kwShowMore()">더 보기 (${shown.length} / ${total})</button>` : ""}
-    <div class="kw-note">키움 영웅문 관심종목 그룹을 키움증권 REST API로 불러왔어요. 가격은 ${isKR ? "네이버 실시간" : "야후 파이낸스"} 기준 · 그룹 구성은 1시간마다 새로 불러와요.</div>`;
-}
-function renderKiwoom(el) {
-  if (!kiwoomData) {
-    el.innerHTML = `<div class="kw-wrap"><div class="empty">💼 영웅문 관심종목을 불러오는 중이에요.</div></div>`;
-    loadKiwoom(false);
-    return;
-  }
-  const d = kiwoomData;
-  const isKR = kwMarket === "KR";
-  const groups = (isKR ? d.kr_groups : d.us_groups) || [];
-  const smap = (isKR ? d.kr : d.us) || {};
-  const all = new Set();
-  groups.forEach(g => (g.codes || []).forEach(c => all.add(c)));
-  const chipsHtml = [{ id: "ALL", name: "전체", n: all.size }]
-    .concat(groups.map(g => ({ id: g.id, name: g.name, n: (g.codes || []).length })))
-    .map(c => `<button type="button" class="kw-chip ${String(kwGroup) === String(c.id) ? "active" : ""}" onclick="setKwGroup('${kwEsc(c.id)}')">${kwEsc(c.name)}<small>${c.n}</small></button>`).join("");
-  el.innerHTML = `<div class="kw-wrap">
-    <div class="kw-top">
-      <div class="kw-toggle">
-        <button type="button" class="${isKR ? "on" : ""}" onclick="setKwMarket('KR')">🇰🇷 국내 (${(d.kr_groups || []).length})</button>
-        <button type="button" class="${!isKR ? "on" : ""}" onclick="setKwMarket('US')">🇺🇸 미국 (${(d.us_groups || []).length})</button>
-      </div>
-      <span class="kw-sync" id="kwSyncText">${kwEsc(kwSyncLabel())}</span>
-    </div>
-    <input class="kw-search" id="kwSearch" type="search" value="${kwEsc(kwQuery)}" placeholder="그룹명 · 종목명 · 코드 검색 (예: 반도체, 삼성전자, NVDA)" oninput="kwInput(this.value)">
-    <div class="kw-chips">${chipsHtml}</div>
-    <div id="kwResults">${kwResultsHtml()}</div>
-  </div>`;
-  if (KW_LIVE_URL) kwLivePoll();
-}
-function kwLivePoll() {
-  if (!KW_LIVE_URL || kwLiveBusy || kiwoomData === null) return;
-  if (activeMarket !== "KIWOOM" || kwGroup === "ALL") return;
-  if (Date.now() - kwLiveAt < 15000) return;
-  kwLiveBusy = true;
-  const g = kwGroup, mk = kwMarket;
-  fetch(`${KW_LIVE_URL}?market=${mk}&group=${encodeURIComponent(g)}`, { cache: "no-store" })
-    .then(r => r.ok ? r.json() : null)
-    .then(d => {
-      if (!d || !d.prices || activeMarket !== "KIWOOM" || kwMarket !== mk || String(kwGroup) !== String(g)) return;
-      const smap = mk === "KR" ? (kiwoomData.kr || {}) : (kiwoomData.us || {});
-      Object.keys(d.prices).forEach(c => {
-        if (!smap[c]) return;
-        const p = d.prices[c];
-        if (p.price !== null && p.price !== undefined) smap[c].price = p.price;
-        if (p.chg !== undefined) smap[c].chg = p.chg;
-      });
-      kwLiveAt = Date.now();
-      kwRefreshResults();
-    })
-    .catch(() => {})
-    .finally(() => { kwLiveBusy = false; });
-}
-
 function setMarket(m) {
   activeMarket = m;
   activeFilter = (m === "NEWS") ? "KR" : (m === "BRIEF" ? "morning" : "all");
@@ -1404,7 +1224,6 @@ function setMarket(m) {
   });
   if (m === "US_RADAR") loadUsRadar(false);
   if (m === "CLOSING" || m === "AFTER") loadClosing(false);
-  if (m === "KIWOOM") { kwGroup = "ALL"; kwQuery = ""; loadKiwoom(false); }
   render();
 }
 
@@ -1490,7 +1309,7 @@ function selectCalDay(ymd) { calSelected = ymd; render(); }
 function renderChart() {
   const box = document.getElementById("chartBox");
   if (!box) return;
-  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP" || activeMarket === "KIWOOM") {
+  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP") {
     box.style.display = "none";
     return;
   }
@@ -1592,7 +1411,7 @@ function renderSentBar() {
   const el = document.getElementById("sentBar");
   if (!el) return;
   const s = state.sentiment || {};
-  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP" || activeMarket === "KIWOOM") {
+  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP") {
     el.innerHTML = "";
     return;
   }
@@ -2043,7 +1862,7 @@ function render() {
   const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
   const themesEl = document.getElementById("themes");
   const swEl = document.querySelector(".search-wrap");
-  if (swEl) swEl.style.display = (activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP" || activeMarket === "KIWOOM") ? "none" : "";
+  if (swEl) swEl.style.display = (activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER" || activeMarket === "RP") ? "none" : "";
   renderSentBar();
 
   if (activeMarket === "US_RADAR") {
@@ -2135,14 +1954,6 @@ function render() {
     document.getElementById("chips").innerHTML = "";
     renderChart();
     renderRP(themesEl);
-    return;
-  }
-
-  if (activeMarket === "KIWOOM") {
-    document.getElementById("indices").style.display = "none";
-    document.getElementById("chips").innerHTML = "";
-    renderChart();
-    renderKiwoom(themesEl);
     return;
   }
 
