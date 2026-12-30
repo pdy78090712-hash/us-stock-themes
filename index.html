@@ -1286,7 +1286,7 @@ function kwRefreshResults() {
   if (syncEl) syncEl.textContent = kwSyncLabel();
 }
 function kwStockUrl(c) {
-  if (kwMarket === "KR") return /^\d{6}$/.test(c) ? "https://finance.naver.com/item/main.naver?code=" + c : "";
+  if (kwMarket === "KR") return /^[0-9A-Za-z]{6}$/.test(c) ? "https://finance.naver.com/item/main.naver?code=" + c : "";
   return "https://finance.yahoo.com/quote/" + encodeURIComponent(c === "BRKb" ? "BRK-B" : c);
 }
 function kwResultsHtml() {

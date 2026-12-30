@@ -49,7 +49,7 @@ US_KO_NAMES = {
     "LAC": "리튬 아메리카스", "LCID": "루시드", "NIO": "니오", "RIVN": "리비안",
     "SOXL": "SOXL(반도체 3X)", "SLDP": "솔리드파워", "MVST": "마이크로배스트", "CRCL": "서클",
     "SNDK": "샌디스크", "INTC": "인텔", "SKHY": "SK하이닉스(미국)", "SPCX": "스페이스X",
-    "BATT": "BATT(배터리 ETF)", "TPST": "템퍼스트 테라퓨틱스",
+    "BATT": "BATT(배터리 ETF)", "TPST": "템퍼스트 테라퓨틱스", "MRNA": "모더나",
 }
 
 
