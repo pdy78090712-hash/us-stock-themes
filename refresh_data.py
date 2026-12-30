@@ -687,8 +687,46 @@ def main():
         if os.path.exists(k_path):
             with open(k_path, "r", encoding="utf-8") as f:
                 kr_3gang = json.load(f)
-    except Exception:
-        pass
+            # Live-sync cur, chg, dist_g1, and status from fetched quotes (158/158 KR stocks)
+            kr_price_map = {}
+            for sym, q in quotes.items():
+                if sym.endswith(".KS") or sym.endswith(".KQ"):
+                    code = sym.split(".")[0].zfill(6)
+                    if q.get("price") is not None:
+                        kr_price_map[code] = (q["price"], q.get("chg_1d"))
+            updated_cnt = 0
+            for row in kr_3gang:
+                code = str(row.get("code", "")).zfill(6)
+                hit = kr_price_map.get(code)
+                if not hit or not hit[0]:
+                    continue
+                cur_val = int(round(float(hit[0])))
+                row["cur"] = cur_val
+                if hit[1] is not None:
+                    row["chg"] = round(float(hit[1]), 2)
+                g1 = row.get("g1")
+                p1 = row.get("p1")
+                g2 = row.get("g2")
+                p2 = row.get("p2")
+                if g1:
+                    row["dist_g1"] = round((cur_val - g1) / g1 * 100, 1)
+                if g2 and cur_val <= g2:
+                    row["status"] = "2번 가유포 도달"
+                elif p2 and cur_val <= p2:
+                    row["status"] = "2번 전저점 터치·이탈"
+                elif g1 and cur_val <= g1:
+                    row["status"] = "1번 가유포 도달"
+                elif p1 and cur_val <= p1:
+                    row["status"] = "1번 전저점 터치·이탈"
+                else:
+                    row["status"] = "대기"
+                updated_cnt += 1
+            if updated_cnt > 0:
+                with open(k_path, "w", encoding="utf-8") as f:
+                    json.dump(kr_3gang, f, ensure_ascii=False, indent=2)
+                print(f"Synced kr-3gang.json live prices: {updated_cnt}/{len(kr_3gang)}")
+    except Exception as e:
+        print("kr-3gang sync error:", e)
     payload = {
         "indices": [{**i, **quotes.get(i["symbol"], {})} for i in INDICES],
         "themes": sorted([
