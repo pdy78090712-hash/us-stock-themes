@@ -72,11 +72,11 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1334.64,
-      "chg_1d": -0.19,
-      "chg_5d": -0.12,
+      "price": 1334.41,
+      "chg_1d": -0.2,
+      "chg_5d": -0.14,
       "high_52w": 1587.7,
-      "dd_52w": -15.9
+      "dd_52w": -16.0
     },
     {
       "symbol": "ES=F",
@@ -2366,6 +2366,38 @@
   "news": [
     {
       "market": "KR",
+      "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU1ZsQV94eVVkQl9UQTZ5ekR4eG1wQlFadmVENE9kbWZGcks4Z25lM1ZFdkVmU3lDUnhJZnNzWEVISFE3NjE2Y3pqUlFEOE5iQmNkMDVrMU5BY03SAWBBVV95cUxNLVlKNUZTdkFQMmpieGk4UFlpb0RQSUNfdkVsZFpabHRMNU8zYmdQaTAxLXhtUk5OOUk1VDN4UEk2b211WmJ1YnBFYWxwbGxjZFAzNkdkVXRMb18wWFlRMkg?oc=5",
+      "time": "12/31 08:34",
+      "ts": 1798673649.0
+    },
+    {
+      "market": "KR",
+      "title": "대신證 \"코스피 역사적 저평가…새해 초반 분위기 반전될 것\"",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CNC1aN3NSQUd5TkRmb2hPNnpNRmxRNV9RLUd6QzRVQ2ctSUYySGEzb3BFbllGMDhJbVdnNE1UNXBrLThna3RZcGZjRng2UjNoZ0dNTHd5a3lNREw0SDZfTnFKWnNjNU15eVdIZkdIZTI?oc=5",
+      "time": "12/31 08:33",
+      "ts": 1798673604.0
+    },
+    {
+      "market": "KR",
+      "title": "[속보] \"천하의 머스크가 어쩌다가\"…\"14% 뚝\" 테슬라, 4년만에 '연간 하락세' 전망",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001278080",
+      "time": "12/31 08:25",
+      "ts": 1798673151.0
+    },
+    {
+      "market": "KR",
+      "title": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말",
+      "source": "네이버·매일경제",
+      "link": "https://n.news.naver.com/mnews/article/009/0005785095",
+      "time": "12/31 08:15",
+      "ts": 1798672508.0
+    },
+    {
+      "market": "KR",
       "title": "60조 공사 멈춘 AI데이터센터 위기설…진실 따져보니",
       "source": "네이버·아시아경제",
       "link": "https://n.news.naver.com/mnews/article/277/0005862868",
@@ -2453,6 +2485,15 @@
       "ts": 1798668493.0
     },
     {
+      "market": "US",
+      "title": "AI 불확실성 증가로 주식 하락",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+      "time": "12/31 07:05",
+      "ts": 1798668324.0,
+      "title_en": "Stocks drop as AI uncertainty mounts"
+    },
+    {
       "market": "KR",
       "title": "코스피 전망 폭 3배 넓힌 증권가…변수는 반도체 호황 지속성",
       "source": "네이버·비즈워치",
@@ -2515,15 +2556,6 @@
       "link": "https://n.news.naver.com/mnews/article/015/0005371719",
       "time": "12/31 06:31",
       "ts": 1798666269.0
-    },
-    {
-      "market": "US",
-      "title": "AI 불확실성 증가로 주식 하락",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-      "time": "12/31 06:24",
-      "ts": 1798665859.0,
-      "title_en": "Stocks drop as AI uncertainty mounts"
     },
     {
       "market": "US",
@@ -2630,6 +2662,15 @@
       "link": "https://n.news.naver.com/mnews/article/421/0009373800",
       "time": "12/31 06:00",
       "ts": 1798664400.0
+    },
+    {
+      "market": "US",
+      "title": "월스트리트가 2026년 거래 마지막 날을 마무리하면서 미국 주식은 3일 연속 하락했습니다.",
+      "source": "Pasadena Star News",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ySkFha3hVYUthNFpOUnVldWR0MHIyWXg1cE5XR3gwdzk4OXF5UVlqaTl6dURaSVhwVmJmR1ZTY29rbk9tR2RlSFBNRGVKbHE4b3ZQejdJc0JoNHFVcW1wb1h1QnFwYmtzWW9mdldFYXVmcVVTZFFUT2VEVzBaMDA?oc=5",
+      "time": "12/31 05:48",
+      "ts": 1798663725.0,
+      "title_en": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026"
     },
     {
       "market": "KR",
@@ -15504,7 +15545,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 08:17",
+      "time": "12.31(목) 08:47",
       "warning": [
         {
           "code": "331740",
@@ -16292,7 +16333,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 08:17"
+    "time": "12.31(목) 08:47"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -18704,5 +18745,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 08:17"
+  "updated": "12/31 08:47"
 }
