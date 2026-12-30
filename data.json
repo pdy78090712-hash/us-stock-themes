@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1335.06,
-      "chg_1d": -0.16,
-      "chg_5d": -0.09,
+      "price": 1334.77,
+      "chg_1d": -0.18,
+      "chg_5d": -0.11,
       "high_52w": 1587.7,
       "dd_52w": -15.9
     },
@@ -2364,6 +2364,54 @@
     }
   ],
   "news": [
+    {
+      "market": "KR",
+      "title": "2027년 코스피 전망 4300~9000…AI 이익·금리가 가른다",
+      "source": "경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcXRfdTBGdnhySFdUNXM2MU9KOFRVQWRMVUVZNV9qOXl0Vk54S1Q2QzExMG9jcmxqSmtGV2tuQklDakV2MFNudXJYSUJxekRXbTdtTDBtWk9qdw?oc=5",
+      "time": "12/31 07:39",
+      "ts": 1798670340.0
+    },
+    {
+      "market": "KR",
+      "title": "조용히 돌아온 고팍스, 비트코인 거래대금 ‘198만원’ [크립토360]",
+      "source": "네이버·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002743689",
+      "time": "12/31 07:26",
+      "ts": 1798669568.0
+    },
+    {
+      "market": "KR",
+      "title": "내년 코스피 기대치 낮추고 금리를 지켜보라",
+      "source": "네이버·데일리안",
+      "link": "https://n.news.naver.com/mnews/article/119/0003172633",
+      "time": "12/31 07:17",
+      "ts": 1798669029.0
+    },
+    {
+      "market": "KR",
+      "title": "올해 증시 막 내렸다…개미가 가장 많이 사고 판 종목은?",
+      "source": "네이버·데일리안",
+      "link": "https://n.news.naver.com/mnews/article/119/0003172632",
+      "time": "12/31 07:11",
+      "ts": 1798668669.0
+    },
+    {
+      "market": "KR",
+      "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락",
+      "source": "전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNS3dnT01Ec2FIdldNT1FGc2w0QWRmRWRMVGJ4Wi1WUnNBbjRsc2FaWWg0aFoyVWVpc3dMVHhGellUT21vNW1CemJ6MUpCNHVSTTBrNHZGeUJMNmJwRkVSVHE5VGxySmFVcDNrLWJkZw?oc=5",
+      "time": "12/31 07:08",
+      "ts": 1798668529.0
+    },
+    {
+      "market": "KR",
+      "title": "커진 산업, 쪼그라든 시장…코인의 잃어버린 1년[격변 2026]",
+      "source": "네이버·데일리안",
+      "link": "https://n.news.naver.com/mnews/article/119/0003172630",
+      "time": "12/31 07:08",
+      "ts": 1798668493.0
+    },
     {
       "market": "KR",
       "title": "코스피 전망 폭 3배 넓힌 증권가…변수는 반도체 호황 지속성",
@@ -15407,7 +15455,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 07:17",
+      "time": "12.31(목) 07:47",
       "warning": [
         {
           "code": "331740",
@@ -16195,7 +16243,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 07:17"
+    "time": "12.31(목) 07:47"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -18607,5 +18655,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 07:17"
+  "updated": "12/31 07:48"
 }
