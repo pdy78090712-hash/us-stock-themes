@@ -713,6 +713,12 @@ def main():
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
     print("Updated", OUT_PATH, "at", payload["updated"])
+    # 🇺🇸 미증시 레이더(us-radar.json)도 함께 갱신
+    try:
+        import build_us_radar
+        build_us_radar.main()
+    except Exception as e:  # noqa: BLE001
+        print("us-radar build failed:", e)
 
 
 if __name__ == "__main__":

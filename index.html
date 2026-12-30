@@ -461,6 +461,81 @@
     .cl-af-row { grid-template-columns: minmax(84px, 1.2fr) 1fr 1fr 0.75fr; font-size: 13px; }
     .cl-af-summary { font-size: 14px; }
   }
+
+  /* ── 🇺🇸 미증시 레이더(US_RADAR) 탭 ── */
+  .usr-wrap { grid-column: 1 / -1; min-width: 0; }
+  .usr-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin: 2px 2px 10px; }
+  .usr-top-left { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  .usr-title { font-size: 20px; font-weight: 900; letter-spacing: -0.3px; }
+  .usr-meta { font-size: 13.5px; color: var(--sub); font-weight: 700; white-space: nowrap; }
+  .usr-controls { display: flex; align-items: center; gap: 6px; }
+  .usr-seg { display: flex; background: var(--chip-bg); border-radius: 10px; padding: 3px; gap: 2px; }
+  .usr-seg button { border: none; background: transparent; color: var(--sub); font-size: 13px; font-weight: 800; padding: 6px 10px; border-radius: 8px; cursor: pointer; }
+  .usr-seg button.active { background: var(--card); color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,0.08); }
+  .usr-expand-all { border: 1px solid var(--line); background: var(--card); color: var(--text); font-size: 13px; font-weight: 800; padding: 7px 10px; border-radius: 9px; cursor: pointer; }
+  .usr-idx-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 7px; margin-bottom: 8px; }
+  .usr-idx { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; display: flex; align-items: baseline; justify-content: space-between; gap: 6px; min-width: 0; }
+  .usr-idx-name { font-size: 13px; font-weight: 700; color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .usr-idx-right { white-space: nowrap; flex-shrink: 0; }
+  .usr-idx-val { font-size: 15.5px; font-weight: 900; font-variant-numeric: tabular-nums; }
+  .usr-idx-chg { font-size: 13.5px; font-weight: 800; margin-left: 4px; font-variant-numeric: tabular-nums; }
+  .usr-big { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 7px; margin-bottom: 12px; }
+  .usr-big-card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; min-width: 0; text-decoration: none; color: inherit; display: block; }
+  .usr-big-name { font-size: 13px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .usr-big-name small { font-size: 11px; font-weight: 700; color: var(--sub); margin-left: 3px; }
+  .usr-big-chg { font-size: 16.5px; font-weight: 900; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .usr-big-price { font-size: 12px; font-weight: 700; color: var(--sub); margin-top: 1px; }
+  .usr-body { display: grid; grid-template-columns: minmax(0, 1fr) 292px; gap: 12px; align-items: start; }
+  .usr-themes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-items: start; min-width: 0; }
+  .usr-side { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .usr-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px 8px; min-width: 0; }
+  .usr-card-head { display: flex; align-items: center; gap: 6px; }
+  .usr-no { font-size: 14px; font-weight: 800; color: var(--sub); font-variant-numeric: tabular-nums; }
+  .usr-card-name { font-size: 16px; font-weight: 900; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .usr-card-avg { font-size: 15.5px; font-weight: 900; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .usr-bar { height: 3px; border-radius: 2px; background: #dbeafe; overflow: hidden; margin: 6px 0 5px; }
+  .usr-bar > div { height: 100%; background: #dc2626; }
+  .usr-kr { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 3px 0 4px; }
+  .usr-kr-label { font-size: 11px; font-weight: 800; color: var(--sub); background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
+  .usr-kr-chip { font-size: 11.5px; font-weight: 700; color: #3730a3; background: #eef2ff; border-radius: 5px; padding: 1px 6px; }
+  .usr-stock { display: flex; align-items: center; gap: 5px; padding: 5px 0; border-top: 1px solid #f1f5f9; text-decoration: none; color: inherit; min-height: 32px; }
+  .usr-stock:first-of-type { border-top: none; }
+  .usr-stock-name { font-size: 14px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .usr-tk { font-size: 11.5px; font-weight: 700; color: var(--sub); flex-shrink: 0; }
+  .usr-dot { font-size: 12px; line-height: 1; flex-shrink: 0; }
+  .usr-dot.high { color: #16a34a; }
+  .usr-dot.near { color: #16a34a; opacity: 0.5; }
+  .usr-pill { margin-left: auto; flex-shrink: 0; font-size: 13px; font-weight: 800; padding: 2px 7px; border-radius: 5px; min-width: 64px; text-align: right; font-variant-numeric: tabular-nums; }
+  .usr-pill.up { background: var(--up-bg); color: var(--up); }
+  .usr-pill.down { background: var(--down-bg); color: var(--down); }
+  .usr-pill.flat { background: var(--bg); color: var(--sub); }
+  .usr-more { display: block; width: 100%; margin-top: 4px; border: none; background: var(--chip-bg); color: var(--text); font-size: 12.5px; font-weight: 800; padding: 8px 8px; border-radius: 8px; cursor: pointer; }
+  .usr-panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px 6px; min-width: 0; }
+  .usr-panel-title { font-size: 15px; font-weight: 900; }
+  .usr-panel-sub { font-size: 11.5px; color: var(--sub); margin-top: 2px; line-height: 1.4; }
+  .usr-gainer { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-top: 1px solid #f1f5f9; text-decoration: none; color: inherit; }
+  .usr-gainer:first-of-type { border-top: none; }
+  .usr-gainer-main { flex: 1; min-width: 0; }
+  .usr-gainer-name { font-size: 14px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .usr-gainer-name small { font-size: 11.5px; font-weight: 700; color: var(--sub); margin-left: 4px; }
+  .usr-gainer-theme { font-size: 11px; color: var(--sub); font-weight: 600; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .usr-gainer-right { text-align: right; flex-shrink: 0; }
+  .usr-gainer-chg { font-size: 14.5px; font-weight: 900; font-variant-numeric: tabular-nums; }
+  .usr-gainer-price { font-size: 11px; color: var(--sub); font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  @media (max-width: 960px) {
+    .usr-body { grid-template-columns: 1fr; }
+    .usr-themes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .usr-big { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .usr-title { font-size: 17px; }
+    .usr-idx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .usr-idx:last-child { grid-column: 1 / -1; }
+    .usr-big { display: flex; overflow-x: auto; gap: 6px; padding-bottom: 2px; scrollbar-width: none; }
+    .usr-big::-webkit-scrollbar { display: none; }
+    .usr-big-card { flex: 0 0 104px; }
+    .usr-themes { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
@@ -474,6 +549,7 @@
 
   <div class="market-tabs">
     <button class="m-tab active" data-m="ALL" onclick="setMarket('ALL')">🇰🇷 국내 테마</button>
+    <button class="m-tab" data-m="US_RADAR" onclick="setMarket('US_RADAR')">🇺🇸 미증시</button>
     <button class="m-tab" data-m="NEWS" onclick="setMarket('NEWS')">📰 주요 뉴스</button>
     <button class="m-tab" data-m="SENT" onclick="setMarket('SENT')">🧭 심리·ADR</button>
     <button class="m-tab" data-m="CAL" onclick="setMarket('CAL')">📅 일정</button>
@@ -600,6 +676,159 @@ function fmtClock(d) {
   return `${hh}:${mm}:${ss}`;
 }
 
+let usRadarBusy = false, usRadarLoadedAt = 0;
+let usSort = "chg";
+let usExpandAll = false;
+let usExpanded = {};
+function usEsc(s) { return String(s === null || s === undefined ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c])); }
+function usFmtIdx(v) { return (v === null || v === undefined) ? "-" : Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+function usFmtPrice(v) { return (v === null || v === undefined) ? "-" : "$" + Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+function usFmtTurn(v) {
+  const n = Number(v) || 0;
+  if (n >= 1e12) return "$" + (n / 1e12).toFixed(2) + "T";
+  if (n >= 1e9) return "$" + (n / 1e9).toFixed(2) + "B";
+  if (n >= 1e6) return "$" + (n / 1e6).toFixed(2) + "M";
+  if (n >= 1e3) return "$" + (n / 1e3).toFixed(1) + "K";
+  return "$" + Math.round(n);
+}
+function usPct(v) { const n = Number(v) || 0; return (n > 0 ? "+" : "") + n.toFixed(2) + "%"; }
+function usArrow(v) { const n = Number(v) || 0; return n > 0 ? "▲" : n < 0 ? "▼" : "▪"; }
+function usPillClass(v) { const n = Number(v) || 0; return n > 0 ? "up" : n < 0 ? "down" : "flat"; }
+function usIsExpanded(t) { return (t.no in usExpanded) ? usExpanded[t.no] : usExpandAll; }
+function usToggleTheme(no, cur) { usExpanded[no] = !cur; render(); }
+function usToggleAll() {
+  const themes = (state.usRadar && state.usRadar.themes) || [];
+  usExpandAll = !themes.every(t => usIsExpanded(t) || (t.stocks || []).length <= 4);
+  usExpanded = {};
+  render();
+}
+function usSetSort(s) { usSort = s; render(); }
+function loadUsRadar(force) {
+  if (usRadarBusy) return;
+  if (!force && state.usRadar && Date.now() - usRadarLoadedAt < 60000) return;
+  usRadarBusy = true;
+  fetch("./us-radar.json?t=" + Date.now(), { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (d && Array.isArray(d.themes) && d.themes.length) {
+        state.usRadar = d;
+        usRadarLoadedAt = Date.now();
+        if (activeMarket === "US_RADAR") render();
+      }
+    })
+    .catch(() => {})
+    .finally(() => { usRadarBusy = false; });
+}
+function renderUsRadar(el) {
+  const d = state.usRadar;
+  if (!d || !Array.isArray(d.themes) || !d.themes.length) {
+    el.innerHTML = `<div class="usr-wrap"><div class="empty">🇺🇸 미증시 레이더 데이터를 불러오는 중이에요.</div></div>`;
+    loadUsRadar(false);
+    return;
+  }
+  const allExp = d.themes.every(t => usIsExpanded(t) || (t.stocks || []).length <= 4);
+  const idxHtml = (d.indices || []).map(i => `
+    <div class="usr-idx">
+      <span class="usr-idx-name">${usEsc(i.name)}</span>
+      <span class="usr-idx-right"><span class="usr-idx-val">${usFmtIdx(i.price)}</span><span class="usr-idx-chg ${cls(i.chg_1d)}">${usPct(i.chg_1d)}</span></span>
+    </div>`).join("");
+  const bigHtml = (d.bigtech || []).map(b => `
+    <a class="usr-big-card" href="https://finance.yahoo.com/quote/${encodeURIComponent(b.ticker)}" target="_blank" rel="noopener">
+      <div class="usr-big-name">${usEsc(b.name)}<small>${usEsc(b.ticker)}</small></div>
+      <div class="usr-big-chg ${cls(b.chg_1d)}">${usPct(b.chg_1d)}</div>
+      <div class="usr-big-price">${usFmtPrice(b.price)}</div>
+    </a>`).join("");
+  const themes = (d.themes || []).slice().sort((a, b) => usSort === "turnover"
+    ? (b.total_turnover || 0) - (a.total_turnover || 0)
+    : (b.avg_chg || 0) - (a.avg_chg || 0));
+  const stockRow = (s) => {
+    const dot = s.is_high52 ? `<span class="usr-dot high" title="52주 신고가">●</span>` : (s.is_near52 ? `<span class="usr-dot near" title="52주 신고가 5% 이내">○</span>` : "");
+    return `<a class="usr-stock" href="https://finance.yahoo.com/quote/${encodeURIComponent(s.ticker)}" target="_blank" rel="noopener">
+      <span class="usr-stock-name">${usEsc(s.name)}</span>
+      <span class="usr-tk">${usEsc(s.ticker)}</span>${dot}
+      <span class="usr-pill ${usPillClass(s.chg_1d)}">${usPct(s.chg_1d)}</span>
+    </a>`;
+  };
+  const themeHtml = themes.map(t => {
+    const stAll = t.stocks || [];
+    const exp = usIsExpanded(t);
+    const shown = exp ? stAll : stAll.slice(0, 4);
+    const tot = (t.up_count || 0) + (t.down_count || 0);
+    const upPct = tot ? Math.round((t.up_count || 0) / tot * 100) : 0;
+    const kr = (t.kr_themes || []).length
+      ? `<div class="usr-kr"><span class="usr-kr-label">국내</span>${t.kr_themes.map(k => `<span class="usr-kr-chip">${usEsc(k)}</span>`).join("")}</div>`
+      : "";
+    return `<div class="usr-card">
+      <div class="usr-card-head">
+        <span class="usr-no">${usEsc(t.no)}</span>
+        <span class="usr-card-name">${usEsc(t.name)}</span>
+        <span class="usr-card-avg ${cls(t.avg_chg)}">${usArrow(t.avg_chg)} ${Math.abs(Number(t.avg_chg) || 0).toFixed(2)}%</span>
+      </div>
+      <div class="usr-bar"><div style="width:${upPct}%"></div></div>
+      ${kr}
+      ${shown.map(stockRow).join("")}
+      ${stAll.length > 4 ? `<button class="usr-more" onclick="usToggleTheme('${usEsc(t.no)}', ${exp})">${exp ? "▴ 접기" : `▾ ${stAll.length - 4}종목 더 보기`}</button>` : ""}
+    </div>`;
+  }).join("");
+  const gainerHtml = (d.top_gainers || []).map(g => `
+    <a class="usr-gainer" href="https://finance.yahoo.com/quote/${encodeURIComponent(g.ticker)}" target="_blank" rel="noopener">
+      <div class="usr-gainer-main">
+        <div class="usr-gainer-name">${usEsc(g.name)}<small>${usEsc(g.ticker)}</small></div>
+        <div class="usr-gainer-theme">${usEsc(g.theme)}</div>
+      </div>
+      <div class="usr-gainer-right">
+        <div class="usr-gainer-chg ${cls(g.chg_1d)}">${usPct(g.chg_1d)}</div>
+        <div class="usr-gainer-price">${usFmtPrice(g.price)} · ${usFmtTurn(g.turnover)}</div>
+      </div>
+    </a>`).join("");
+  const highHtml = (d.high52_list || []).map(h => {
+    const dot = h.is_high52 ? `<span class="usr-dot high" title="52주 신고가">●</span>` : `<span class="usr-dot near" title="52주 신고가 5% 이내">○</span>`;
+    return `<a class="usr-gainer" href="https://finance.yahoo.com/quote/${encodeURIComponent(h.ticker)}" target="_blank" rel="noopener">
+      <div class="usr-gainer-main">
+        <div class="usr-gainer-name">${usEsc(h.name)}<small>${usEsc(h.ticker)}</small>${dot}</div>
+        <div class="usr-gainer-theme">${usEsc(h.theme)}</div>
+      </div>
+      <div class="usr-gainer-right">
+        <div class="usr-gainer-chg ${cls(h.chg_1d)}">${usPct(h.chg_1d)}</div>
+        <div class="usr-gainer-price">${usFmtPrice(h.price)} · ${usFmtTurn(h.turnover)}</div>
+      </div>
+    </a>`;
+  }).join("");
+  el.innerHTML = `<div class="usr-wrap">
+    <div class="usr-top">
+      <div class="usr-top-left">
+        <div class="usr-title">${usEsc(d.market_label || "🇺🇸 미증시 레이더")}</div>
+        <div class="usr-meta">오른 테마 <b class="up">${d.up_themes_count}</b> · 내린 테마 <b class="down">${d.down_themes_count}</b></div>
+        <div class="usr-meta">${usEsc(d.as_of || "")} 갱신</div>
+      </div>
+      <div class="usr-controls">
+        <div class="usr-seg">
+          <button class="${usSort === "chg" ? "active" : ""}" onclick="usSetSort('chg')">등락률순</button>
+          <button class="${usSort === "turnover" ? "active" : ""}" onclick="usSetSort('turnover')">거래대금순</button>
+        </div>
+        <button class="usr-expand-all" onclick="usToggleAll()">${allExp ? "모두 접기" : "모두 펼치기"}</button>
+      </div>
+    </div>
+    <div class="usr-idx-grid">${idxHtml}</div>
+    <div class="usr-big">${bigHtml}</div>
+    <div class="usr-body">
+      <div class="usr-themes">${themeHtml}</div>
+      <div class="usr-side">
+        <div class="usr-panel">
+          <div class="usr-panel-title">상승 상위 ${(d.top_gainers || []).length}</div>
+          <div class="usr-panel-sub">종목 등락률 상위 · 대표 테마</div>
+          ${gainerHtml || `<div class="empty" style="padding:12px;">상승 종목이 없어요.</div>`}
+        </div>
+        <div class="usr-panel">
+          <div class="usr-panel-title">52주 신고가 ${d.high52_count || 0} · 근접 ${d.near52_count || 0}</div>
+          <div class="usr-panel-sub">거래대금 순 · 근접 = 52주 최고가 대비 5% 이내</div>
+          ${highHtml || `<div class="empty" style="padding:12px;">52주 신고가·근접 종목이 없어요.</div>`}
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
 function setMarket(m) {
   activeMarket = m;
   activeFilter = (m === "NEWS") ? "KR" : (m === "BRIEF" ? "morning" : "all");
@@ -607,6 +836,7 @@ function setMarket(m) {
   document.querySelectorAll(".m-tab").forEach(el => {
     el.classList.toggle("active", el.dataset.m === m);
   });
+  if (m === "US_RADAR") loadUsRadar(false);
   if (m === "CLOSING" || m === "AFTER") loadClosing(false);
   render();
 }
@@ -693,7 +923,7 @@ function selectCalDay(ymd) { calSelected = ymd; render(); }
 function renderChart() {
   const box = document.getElementById("chartBox");
   if (!box) return;
-  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") {
+  if (activeMarket === "NEWS" || activeMarket === "BRIEF" || activeMarket === "CAL" || activeMarket === "SENT" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") {
     box.style.display = "none";
     return;
   }
@@ -795,7 +1025,7 @@ function renderSentBar() {
   const el = document.getElementById("sentBar");
   if (!el) return;
   const s = state.sentiment || {};
-  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") {
+  if (!s.kr_fg && !s.us_fg && !s.adr || activeMarket === "SENT" || activeMarket === "NEWS" || activeMarket === "CAL" || activeMarket === "BRIEF" || activeMarket === "NAJUDA" || activeMarket === "3GANG" || activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") {
     el.innerHTML = "";
     return;
   }
@@ -1091,8 +1321,16 @@ function render() {
   const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
   const themesEl = document.getElementById("themes");
   const swEl = document.querySelector(".search-wrap");
-  if (swEl) swEl.style.display = (activeMarket === "RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") ? "none" : "";
+  if (swEl) swEl.style.display = (activeMarket === "RADAR" || activeMarket === "US_RADAR" || activeMarket === "CLOSING" || activeMarket === "AFTER") ? "none" : "";
   renderSentBar();
+
+  if (activeMarket === "US_RADAR") {
+    document.getElementById("indices").style.display = "none";
+    document.getElementById("chips").innerHTML = "";
+    renderChart();
+    renderUsRadar(themesEl);
+    return;
+  }
 
   if (activeMarket === "RADAR") {
     document.getElementById("indices").style.display = "none";
@@ -1601,9 +1839,12 @@ async function loadData(isManual) {
   try {
     const res = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
     if (res.ok) {
+      const prevUsRadar = state.usRadar;
       state = await res.json();
+      if (prevUsRadar) state.usRadar = prevUsRadar;
       loadedAt = new Date();
       if (state.closingReports) closingLoadedAt = Date.now();
+      if (isManual && activeMarket === "US_RADAR") loadUsRadar(true);
     }
   } finally {
     if (isManual) {
