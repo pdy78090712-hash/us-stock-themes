@@ -1,5 +1,47 @@
 [
   {
+    "title": "(카더라) 트럼프 행정부, 오늘 오후 이란 관련 장관급 회의 개최 예정",
+    "time": "12/31 05:16",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "12월 FOMC 의사록 (요약)",
+    "time": "12/31 04:16",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "일론 머스크, 뉴욕타임스 보도 반박…\"앤트로픽이 차단한 게 아니라 내가 차단했다\"",
+    "time": "12/31 04:16",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "쿠바 대사 “미국의 공격 전후 어떠한 대화도 없었다…압박 속에선 협상하지 않을 것”",
+    "time": "12/31 02:16",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "(카더라) 스페이스X, 1년 넘게 앤트로픽 AI 몰래 활용해 그록 학습",
+    "time": "12/31 01:16",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
+    "title": "(카더라) 인텔, 반도체 스타트업 '로자이크랩스' 인수 가능성",
+    "time": "12/31 00:16",
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news?label_group=2"
+  },
+  {
     "title": "트럼프, 러·우 종전 기대감 표명…연내 대규모 포로 교환 예고",
     "time": "12/30 22:53",
     "market": "US",
@@ -58,48 +100,6 @@
   {
     "title": "옵션시장, 내년 초 기술주 반등에 베팅…콜옵션 매수 집중",
     "time": "12/30 17:29",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2"
-  },
-  {
-    "title": "삼성SDI, 스타플러스에너지 지분 49% 1조 800억 원에 인수",
-    "time": "12/30 17:16",
-    "market": "KR",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2"
-  },
-  {
-    "title": "SK하이닉스, ASML서 9.3조 원 규모 DUV 노광장비 도입 결정",
-    "time": "12/30 17:05",
-    "market": "KR",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2"
-  },
-  {
-    "title": "달러, FOMC 의사록 공개 앞두고 22개월 만의 최고치 근접",
-    "time": "12/30 16:59",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2"
-  },
-  {
-    "title": "헤지펀드, 2007년 이후 최대 자금 유입…대형사에 92% 쏠려",
-    "time": "12/30 16:53",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2"
-  },
-  {
-    "title": "중국 내 엔비디아 밀수 칩 유통 업체들, 합법 AI 사업으로 영역 확장",
-    "time": "12/30 16:46",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2"
-  },
-  {
-    "title": "화웨이, 올해 매출 1조 위안으로 사상 최대…내년 AI·클라우드 인프라에 집중",
-    "time": "12/30 16:36",
     "market": "US",
     "source": "세이브티커·SAVE PICK",
     "url": "https://www.saveticker.com/news?label_group=2"
