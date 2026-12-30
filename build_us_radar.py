@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """🇺🇸 미증시 레이더(us-radar.json) 생성 스크립트.
 
-Yahoo Finance 차트 API(range=1y, interval=1d)로 미국장 마감 시세·등락률·거래대금(달러)·
-52주 최고가 대비 이격률을 병렬 수집해 지수 5종, 빅테크 9종목, 미국 테마 12개,
-상승 상위 15, 52주 신고가·근접 리스트를 만든다.
+- Yahoo Finance 차트 API(range=1y, interval=1d)로 미국장 정규장 시세·등락률·거래대금(달러)·
+  52주 최고가 대비 이격률을 병렬 수집해 지수 5종(+24시간 선물 3종), 빅테크 9종목, 미국 테마 12개,
+  상승 상위 15, 52주 신고가·근접 리스트를 만든다.
+- 네이버 금융 해외주식 API(`api.stock.naver.com/stock/{code}/basic`)의 `overMarketPriceInfo`로
+  주간거래/데이마켓(`OVERNIGHT`) · 프리마켓(`PRE_MARKET`) · 애프터마켓(`AFTER_MARKET`) 시간외
+  실시간 시세를 병렬 수집해 각 종목에 `ext_price`·`ext_chg`·`ext_session`·`ext_status`·
+  `ext_time`·`ext_fresh`를 붙이고, payload 상단에 `ext_session_label`·`ext_active_count` 등
+  현재 세션 요약을 넣는다.
 """
 import concurrent.futures
 import json
@@ -28,6 +33,13 @@ INDICES = [
     ("다우", "^DJI"),
     ("필라델피아 반도체", "^SOX"),
     ("원/달러", "KRW=X"),
+]
+
+# 24시간 거래되는 미국 지수 선물(주간거래·프리·정규·애프터 시간대 보조 표시용)
+FUTURES = [
+    ("S&P500 선물", "ES=F"),
+    ("나스닥 선물", "NQ=F"),
+    ("다우 선물", "YM=F"),
 ]
 
 BIGTECH = ["AAPL", "GOOGL", "META", "NVDA", "MU", "TSLA", "AMZN", "MSFT", "CRWV"]
@@ -66,6 +78,38 @@ STOCK_NAMES = {
     # 12 우주·방산
     "RKLB": "로켓랩", "ASTS": "AST스페이스모바일", "LMT": "록히드마틴",
     "JOBY": "조비에비에이션", "KTOS": "크라토스",
+}
+
+# 네이버 금융 해외주식 코드 — 2026-12-30 api.stock.naver.com/stock/{code}/basic 전수 검증
+# (reutersCode 일치 + stockExchangeType.nationType == "USA"). 나스닥은 `.O`, NYSE는 무접미사 또는 `.K`.
+NAVER_CODES = {
+    "AAPL": "AAPL.O", "GOOGL": "GOOGL.O", "META": "META.O", "NVDA": "NVDA.O", "MU": "MU.O",
+    "TSLA": "TSLA.O", "AMZN": "AMZN.O", "MSFT": "MSFT.O", "CRWV": "CRWV.O",
+    "S": "S", "OKTA": "OKTA.O", "FTNT": "FTNT.O", "PANW": "PANW.O", "CRWD": "CRWD.O",
+    "ZS": "ZS.O", "NET": "NET",
+    "IONQ": "IONQ.K", "ARQQ": "ARQQ.O", "RGTI": "RGTI.O", "QBTS": "QBTS.O",
+    "QUBT": "QUBT.O", "LAES": "LAES.O",
+    "MRNA": "MRNA.O", "REGN": "REGN.O", "AMGN": "AMGN.O", "LLY": "LLY", "NVO": "NVO",
+    "VKTX": "VKTX.O", "VRTX": "VRTX.O",
+    "COP": "COP", "CVX": "CVX", "XOM": "XOM", "SLB": "SLB", "OXY": "OXY",
+    "SPOT": "SPOT.K", "RBLX": "RBLX.K", "DIS": "DIS", "U": "U", "NFLX": "NFLX.O",
+    "MCD": "MCD", "COST": "COST.O", "WMT": "WMT.O", "SBUX": "SBUX.O", "HD": "HD", "TGT": "TGT",
+    "PLTR": "PLTR.O", "NOW": "NOW", "SNOW": "SNOW.K", "CRM": "CRM", "DDOG": "DDOG.O",
+    "ADBE": "ADBE.O",
+    "XPEV": "XPEV.K", "RIVN": "RIVN.O", "LI": "LI.O", "NIO": "NIO", "LCID": "LCID.O",
+    "AMD": "AMD.O", "AVGO": "AVGO.O", "TSM": "TSM", "ASML": "ASML.O", "QCOM": "QCOM.O",
+    "INTC": "INTC.O", "ARM": "ARM.O",
+    "ORCL": "ORCL.K", "VRT": "VRT", "CEG": "CEG.O", "VST": "VST", "SMR": "SMR",
+    "OKLO": "OKLO.K", "ETN": "ETN", "GEV": "GEV",
+    "RKLB": "RKLB.O", "ASTS": "ASTS.O", "LMT": "LMT", "JOBY": "JOBY.K", "KTOS": "KTOS.O",
+}
+
+# 시간외 세션 한글 이름 (네이버 overMarketPriceInfo.tradingSessionType 기준)
+EXT_SESSION_KR = {
+    "OVERNIGHT": "주간거래",
+    "PRE_MARKET": "프리마켓",
+    "AFTER_MARKET": "애프터마켓",
+    "REGULAR": "정규장",
 }
 
 THEMES = [
@@ -160,6 +204,76 @@ def fetch_chart(symbol):
     raise last_err if last_err else RuntimeError(f"fetch failed: {symbol}")
 
 
+def _to_float(v):
+    if v is None:
+        return None
+    try:
+        return float(str(v).replace(",", ""))
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def fetch_naver_ext(ticker):
+    """네이버 해외주식 API에서 시간외(주간거래/프리/애프터) 실시간 시세를 가져온다.
+
+    반환: dict(ext_price, ext_chg, ext_session, ext_status, ext_time, _ext_dt) 또는 {} (데이터 없음),
+          실패 시 None.
+    """
+    code = NAVER_CODES.get(ticker)
+    if not code:
+        return None
+    url = f"https://api.stock.naver.com/stock/{urllib.parse.quote(code)}/basic"
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0",
+        "Accept": "application/json",
+        "Referer": "https://m.stock.naver.com/",
+    })
+    last_err = None
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=5) as resp:
+                d = json.loads(resp.read().decode("utf-8"))
+            o = d.get("overMarketPriceInfo") or {}
+            if not o:
+                return {}
+            price = _to_float(o.get("overPriceRaw") if o.get("overPriceRaw") is not None else o.get("overPrice"))
+            if price is None:
+                return {}
+            chg = o.get("fluctuationsRatioRaw")
+            if chg in (None, ""):
+                chg = o.get("fluctuationsRatio")
+            chg = _to_float(chg)
+            session = o.get("tradingSessionType")
+            status = o.get("overMarketStatus")
+            traded_at = o.get("localTradedAt")
+            ext_dt = None
+            if traded_at:
+                try:
+                    ext_dt = datetime.fromisoformat(str(traded_at)).astimezone(KST)
+                except Exception:  # noqa: BLE001
+                    ext_dt = None
+            return {
+                "ext_price": round(price, 2),
+                "ext_chg": round(chg, 2) if chg is not None else None,
+                "ext_session": session,
+                "ext_status": status,
+                "ext_time": ext_dt.strftime("%m/%d %H:%M") if ext_dt else None,
+                "_ext_dt": ext_dt,
+            }
+        except Exception as e:  # noqa: BLE001
+            last_err = e
+            time.sleep(0.4)
+    # 실패는 조용히 None으로 두어 전체 빌드가 깨지지 않게 한다
+    return None
+
+
+def _no_ext():
+    return {
+        "ext_price": None, "ext_chg": None, "ext_session": None,
+        "ext_status": None, "ext_time": None, "ext_fresh": False,
+    }
+
+
 def _market_label(session_date_str, meta_now=None):
     if session_date_str:
         d = datetime.strptime(session_date_str, "%Y-%m-%d").date()
@@ -172,33 +286,132 @@ def _market_label(session_date_str, meta_now=None):
         and (9, 30) <= (now_et.hour, now_et.minute) < (16, 0)
     )
     label = f"미국 {d.month}/{d.day}({WEEKDAYS[d.weekday()]}) 정규장 {'진행 중' if is_open else '마감'}"
-    return label, d.isoformat(), WEEKDAYS[d.weekday()]
+    return label, d.isoformat(), WEEKDAYS[d.weekday()], ("OPEN" if is_open else "CLOSE")
+
+
+def _regular_close_kst(trade_date_str):
+    """정규장(16:00 ET) 마감 시각을 KST aware datetime으로."""
+    if not trade_date_str:
+        return None
+    try:
+        d = datetime.strptime(trade_date_str, "%Y-%m-%d").date()
+        close_et = datetime(d.year, d.month, d.day, 16, 0, tzinfo=ET)
+        return close_et.astimezone(KST)
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _summarize_ext(ext_by_sym, trade_date_str):
+    """현재 활성/최근 시간외 세션 요약과 종목별 ext_fresh 계산."""
+    close_kst = _regular_close_kst(trade_date_str)
+    fresh_items = []
+    for sym, e in ext_by_sym.items():
+        if not e:
+            continue
+        dt = e.get("_ext_dt")
+        # 정규장 마감(16:00 ET) 이후에 체결된 시간외 시세만 "최신"으로 본다.
+        # (정규장 진행 중 네이버가 REGULAR 세션을 OPEN으로 줄 때는 정규장 시세 자체가 최신)
+        if e.get("ext_session") == "REGULAR":
+            fresh = e.get("ext_status") == "OPEN"
+        else:
+            fresh = bool(dt and close_kst and dt > close_kst)
+        e["ext_fresh"] = fresh
+        if fresh:
+            fresh_items.append(e)
+
+    active = [e for e in fresh_items if e.get("ext_status") == "OPEN"]
+    pool = active if active else fresh_items
+    if pool:
+        latest = max(pool, key=lambda e: e.get("_ext_dt") or datetime.min.replace(tzinfo=KST))
+        session = latest.get("ext_session")
+        status = "OPEN" if active else "CLOSE"
+        name = EXT_SESSION_KR.get(session, session or "")
+        label = f"{name} 진행 중" if status == "OPEN" else f"{name} 마감"
+        latest_time = latest.get("ext_time") if latest.get("ext_session") == session else max(
+            (e.get("ext_time") for e in fresh_items if e.get("ext_session") == session and e.get("ext_time")),
+            default=None,
+        )
+    else:
+        session = None
+        status = "CLOSE"
+        name = None
+        label = "시간외 세션 마감"
+        latest_time = None
+
+    return {
+        "ext_session_type": session,
+        "ext_session_name": name,
+        "ext_status": status,
+        "ext_session_label": label,
+        "ext_active_count": len(active),
+        "ext_fresh_count": len(fresh_items),
+        "ext_stock_count": sum(1 for e in ext_by_sym.values() if e and e.get("ext_price") is not None),
+        "ext_as_of": latest_time,
+    }
 
 
 def build(top_n=15, high_limit=40):
-    all_symbols = [sym for _, sym in INDICES] + list(BIGTECH)
+    all_symbols = [sym for _, sym in INDICES] + [sym for _, sym in FUTURES] + list(BIGTECH)
     for t in THEMES:
         all_symbols.extend(t["stocks"])
     all_symbols = list(dict.fromkeys(all_symbols))
 
+    stock_tickers = list(dict.fromkeys(list(BIGTECH) + [s for t in THEMES for s in t["stocks"]]))
+
     quotes = {}
+    ext_map = {}
     errors = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
-        futs = {ex.submit(fetch_chart, sym): sym for sym in all_symbols}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
+        futs = {ex.submit(fetch_chart, sym): ("chart", sym) for sym in all_symbols}
+        futs.update({ex.submit(fetch_naver_ext, tk): ("ext", tk) for tk in stock_tickers})
         for fut in concurrent.futures.as_completed(futs):
-            sym = futs[fut]
+            kind, sym = futs[fut]
             try:
-                quotes[sym] = fut.result()
+                res = fut.result()
             except Exception as e:  # noqa: BLE001
+                res = None
                 errors.append((sym, str(e)))
-                quotes[sym] = {"symbol": sym, "price": None, "chg_1d": 0.0,
-                               "turnover": 0, "high_52w": None, "dd_52w": None}
+            if kind == "chart":
+                if res is None:
+                    quotes[sym] = {"symbol": sym, "price": None, "chg_1d": 0.0,
+                                   "turnover": 0, "high_52w": None, "dd_52w": None}
+                else:
+                    quotes[sym] = res
+            else:
+                if isinstance(res, dict):
+                    ext_map[sym] = res
+                else:
+                    if res is None:
+                        errors.append((sym, "naver ext failed"))
+                    ext_map[sym] = None
 
     def flags(q):
         dd = q.get("dd_52w")
         is_high = dd is not None and dd >= -1.0
         is_near = dd is not None and -5.0 <= dd < -1.0
         return is_high, is_near
+
+    # 정규장 거래일은 S&P500(^GSPC) 일봉 기준 — 원/달러(KRW=X)는 24시간 거래라 제외
+    session_date = quotes.get("^GSPC", {}).get("session_date")
+    if not session_date:
+        session_dates = [q.get("session_date") for sym, q in quotes.items() if sym != "KRW=X" and q.get("session_date")]
+        session_date = max(session_dates) if session_dates else None
+    market_label, trade_date, weekday, regular_status = _market_label(session_date)
+
+    ext_summary = _summarize_ext(ext_map, session_date)
+
+    def ext_fields(sym):
+        e = ext_map.get(sym)
+        if not e:
+            return _no_ext()
+        return {
+            "ext_price": e.get("ext_price"),
+            "ext_chg": e.get("ext_chg"),
+            "ext_session": e.get("ext_session"),
+            "ext_status": e.get("ext_status"),
+            "ext_time": e.get("ext_time"),
+            "ext_fresh": bool(e.get("ext_fresh")),
+        }
 
     # 지수 5종
     indices_out = []
@@ -209,14 +422,25 @@ def build(top_n=15, high_limit=40):
             "price": q.get("price"), "chg_1d": q.get("chg_1d", 0.0),
         })
 
+    # 24시간 선물 3종
+    futures_out = []
+    for name, sym in FUTURES:
+        q = quotes.get(sym, {})
+        futures_out.append({
+            "name": name, "symbol": sym,
+            "price": q.get("price"), "chg_1d": q.get("chg_1d", 0.0),
+        })
+
     # 빅테크 9종목
     bigtech_out = []
     for sym in BIGTECH:
         q = quotes.get(sym, {})
-        bigtech_out.append({
+        item = {
             "name": STOCK_NAMES.get(sym, sym), "ticker": sym,
             "price": q.get("price"), "chg_1d": q.get("chg_1d", 0.0),
-        })
+        }
+        item.update(ext_fields(sym))
+        bigtech_out.append(item)
 
     # 회사 종목 맵(고유) + 대표 테마(첫 등장 순)
     unique = {}
@@ -226,13 +450,15 @@ def build(top_n=15, high_limit=40):
             if sym not in unique:
                 q = quotes.get(sym, {})
                 is_high, is_near = flags(q)
-                unique[sym] = {
+                item = {
                     "name": STOCK_NAMES.get(sym, sym), "ticker": sym,
                     "price": q.get("price"), "chg_1d": q.get("chg_1d", 0.0),
                     "turnover": q.get("turnover", 0),
                     "high_52w": q.get("high_52w"), "dd_52w": q.get("dd_52w"),
                     "is_high52": is_high, "is_near52": is_near,
                 }
+                item.update(ext_fields(sym))
+                unique[sym] = item
             if sym not in rep_theme:
                 rep_theme[sym] = t["name"]
 
@@ -260,10 +486,12 @@ def build(top_n=15, high_limit=40):
     for sym, s in unique.items():
         if s["price"] is None:
             continue
-        top_gainers.append({
+        item = {
             "name": s["name"], "ticker": sym, "theme": rep_theme.get(sym, ""),
             "chg_1d": s["chg_1d"], "price": s["price"], "turnover": s["turnover"],
-        })
+        }
+        item.update(ext_fields(sym))
+        top_gainers.append(item)
     top_gainers.sort(key=lambda x: (x["chg_1d"], x["turnover"]), reverse=True)
     top_gainers = top_gainers[:top_n]
 
@@ -271,21 +499,17 @@ def build(top_n=15, high_limit=40):
     high_candidates.sort(key=lambda s: s["turnover"], reverse=True)
     high_list = []
     for s in high_candidates[:high_limit]:
-        high_list.append({
+        item = {
             "name": s["name"], "ticker": s["ticker"], "theme": rep_theme.get(s["ticker"], ""),
             "price": s["price"], "chg_1d": s["chg_1d"], "turnover": s["turnover"],
             "high_52w": s["high_52w"], "dd_52w": s["dd_52w"],
             "is_high52": s["is_high52"], "is_near52": s["is_near52"],
-        })
+        }
+        item.update(ext_fields(s["ticker"]))
+        high_list.append(item)
     high52_count = sum(1 for s in unique.values() if s["is_high52"])
     near52_count = sum(1 for s in unique.values() if s["is_near52"])
 
-    # 정규장 거래일은 S&P500(^GSPC) 일봉 기준 — 원/달러(KRW=X)는 24시간 거래라 제외
-    session_date = quotes.get("^GSPC", {}).get("session_date")
-    if not session_date:
-        session_dates = [q.get("session_date") for sym, q in quotes.items() if sym != "KRW=X" and q.get("session_date")]
-        session_date = max(session_dates) if session_dates else None
-    market_label, trade_date, weekday = _market_label(session_date)
     now_kst = datetime.now(KST)
 
     payload = {
@@ -294,7 +518,17 @@ def build(top_n=15, high_limit=40):
         "trade_date": trade_date,
         "weekday": weekday,
         "market_label": market_label,
+        "regular_status": regular_status,
+        "ext_session_label": ext_summary["ext_session_label"],
+        "ext_session_type": ext_summary["ext_session_type"],
+        "ext_session_name": ext_summary["ext_session_name"],
+        "ext_status": ext_summary["ext_status"],
+        "ext_active_count": ext_summary["ext_active_count"],
+        "ext_fresh_count": ext_summary["ext_fresh_count"],
+        "ext_stock_count": ext_summary["ext_stock_count"],
+        "ext_as_of": ext_summary["ext_as_of"],
         "indices": indices_out,
+        "futures": futures_out,
         "bigtech": bigtech_out,
         "themes": themes_out,
         "up_themes_count": up_themes,
@@ -314,6 +548,8 @@ def main():
     size = os.path.getsize(OUT_PATH)
     print(
         f"Updated {OUT_PATH} ({size:,} bytes) at {payload['as_of']} · {payload['market_label']} · "
+        f"{payload['ext_session_label']} (활성 {payload['ext_active_count']}/{payload['ext_stock_count']}종목, "
+        f"신선 {payload['ext_fresh_count']}, 기준 {payload['ext_as_of']}) · "
         f"themes {len(payload['themes'])} (up {payload['up_themes_count']}/down {payload['down_themes_count']}) · "
         f"top1 {payload['top_gainers'][0]['name'] if payload['top_gainers'] else '-'} "
         f"{payload['top_gainers'][0]['chg_1d'] if payload['top_gainers'] else ''}% · "

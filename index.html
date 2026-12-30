@@ -536,6 +536,39 @@
     .usr-big-card { flex: 0 0 104px; }
     .usr-themes { grid-template-columns: 1fr; }
   }
+  /* ── 🇺🇸 미증시 24시간(시간외) 표시 + 주요 뉴스 섹터 필터 ── */
+  .usr-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 2px 8px; }
+  .usr-sess { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--chip-bg); color: var(--sub); white-space: nowrap; }
+  .usr-sess.live { background: #ecfdf5; color: #047857; }
+  .usr-sess.live i { width: 7px; height: 7px; border-radius: 50%; background: #10b981; display: inline-block; }
+  .usr-sess small { font-size: 11px; font-weight: 700; opacity: 0.85; }
+  .usr-fut { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: -2px 2px 10px; font-size: 12.5px; color: var(--sub); font-weight: 700; }
+  .usr-fut-label { font-size: 11.5px; font-weight: 800; color: var(--sub); background: var(--chip-bg); border-radius: 6px; padding: 2px 7px; }
+  .usr-fut-item { display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+  .usr-fut-item b { color: var(--text); font-weight: 800; }
+  .usr-controls { flex-wrap: wrap; }
+  .usr-basis button { white-space: nowrap; }
+  .usr-basis button small { font-size: 11px; font-weight: 700; opacity: 0.8; margin-left: 2px; }
+  .usr-vals { margin-left: auto; flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
+  .usr-vals .usr-pill { margin-left: 0; }
+  .usr-main { display: inline-flex; align-items: center; gap: 4px; }
+  .usr-ext-tag { font-size: 10.5px; font-weight: 800; color: #065f46; background: #d1fae5; border-radius: 4px; padding: 1px 4px; line-height: 1.35; flex-shrink: 0; }
+  .usr-ext-tag.pre { color: #92400e; background: #fef3c7; }
+  .usr-ext-tag.after { color: #3730a3; background: #e0e7ff; }
+  .usr-ext-tag.reg { color: var(--sub); background: var(--chip-bg); }
+  .usr-sub { font-size: 11px; font-weight: 700; color: var(--sub); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .usr-sub.up { color: var(--up); }
+  .usr-sub.down { color: var(--down); }
+  .usr-gainer-right .usr-sub, .usr-big-card .usr-sub { display: block; }
+  .usr-gainer-chg .usr-ext-tag, .usr-big-chg .usr-ext-tag { margin-right: 3px; vertical-align: 1px; }
+  .usr-meta small { font-size: 11.5px; font-weight: 700; }
+  .usr-stock .usr-vals { gap: 0; }
+  /* 주요 뉴스 섹터 필터 */
+  .sector-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+  .sector-chip { display: inline-flex; align-items: center; gap: 5px; flex: 0 0 auto; border: 1px solid var(--line); background: var(--card); color: var(--text); padding: 5px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; cursor: pointer; max-width: 100%; white-space: nowrap; }
+  .sector-chip .sector-cnt { font-size: 11px; font-weight: 800; color: var(--sub); background: var(--chip-bg); border-radius: 999px; padding: 1px 6px; font-variant-numeric: tabular-nums; }
+  .sector-chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .sector-chip.active .sector-cnt { background: rgba(255,255,255,0.25); color: #fff; }
 </style>
 </head>
 <body>
@@ -582,6 +615,34 @@ try {
 
 let activeMarket = "ALL";
 let activeFilter = "all";
+let newsSector = "ALL";
+const NEWS_SECTORS = [
+  { id: "ALL", label: "전체", kw: [] },
+  { id: "SEMI", label: "🔌 반도체", kw: ["반도체","하이닉스","삼성전자","hbm","d램","낸드","파운드리","엔비디아","tsmc","마이크론","ddr","메모리","창신","cxmt","기판","티엘비","한미반도체","소부장","amd"] },
+  { id: "ROBOT", label: "🦾 로봇", kw: ["로봇","휴머노이드","피지컬ai","액추에이터","감속기","두산로보틱스","레인보우","촉각센서"] },
+  { id: "SEC", label: "🛡️ 보안", kw: ["보안","해킹","사이버","랜섬웨어","유출","안랩","엑스게이트","양자암호","샌즈랩"] },
+  { id: "AI", label: "🤖 AI", kw: ["ai","인공지능","오픈ai","제미나이","구글","마이크로소프트","아마존","코어위브","에이전트","llm","gpt"] },
+  { id: "DC", label: "🏢 데이터센터", kw: ["데이터센터","데이타센터","클라우드","전력","원전","변압기","가스터빈","액침냉각","블룸에너지","발전기","smr"] },
+  { id: "SHIP", label: "🚢 조선", kw: ["조선","lng선","함정","mro","hd현대","한화오션","삼성중공업","선가","선박","유조선","해운"] },
+  { id: "BATT", label: "🔋 2차전지", kw: ["2차전지","이차전지","배터리","전고체","나트륨이온","리튬","양극재","음극재","ess","전기차","테슬라","엔켐"] },
+  { id: "BIO", label: "🧬 바이오", kw: ["바이오","제약","비만","신약","임상","모더나","일라이릴리","노보노디스크","fda","의료ai","오가노이드","바이오시밀러","알테오젠","셀트리온","위탁생산"] },
+];
+const _newsKwRe = {};
+function newsSectorMatch(text, id) {
+  const sec = NEWS_SECTORS.find(s => s.id === id);
+  if (!sec || !sec.kw.length) return true;
+  const t = String(text || "").toLowerCase();
+  if (!_newsKwRe[id]) {
+    _newsKwRe[id] = sec.kw.map(k => {
+      const e = k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const pre = /^[a-z0-9]/.test(k) ? "(?:^|[^a-z])" : "";
+      const post = /[a-z0-9]$/.test(k) ? "(?![a-z])" : "";
+      return new RegExp(pre + e + post);
+    });
+  }
+  return _newsKwRe[id].some(re => re.test(t));
+}
+function setNewsSector(id) { newsSector = id; render(); }
 let activeChart = "KOSPI_FUT";
 let viewMode = "board";
 const CLOSING_URL = "./closing-reports.json";
@@ -680,6 +741,7 @@ let usRadarBusy = false, usRadarLoadedAt = 0;
 let usSort = "chg";
 let usExpandAll = false;
 let usExpanded = {};
+let usBasis = null; // null = 자동(신선한 시간외 시세가 있으면 24시간 기준), "reg" = 정규장 기준, "ext" = 24시간 실시간
 function usEsc(s) { return String(s === null || s === undefined ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c])); }
 function usFmtIdx(v) { return (v === null || v === undefined) ? "-" : Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
 function usFmtPrice(v) { return (v === null || v === undefined) ? "-" : "$" + Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
@@ -694,6 +756,7 @@ function usFmtTurn(v) {
 function usPct(v) { const n = Number(v) || 0; return (n > 0 ? "+" : "") + n.toFixed(2) + "%"; }
 function usArrow(v) { const n = Number(v) || 0; return n > 0 ? "▲" : n < 0 ? "▼" : "▪"; }
 function usPillClass(v) { const n = Number(v) || 0; return n > 0 ? "up" : n < 0 ? "down" : "flat"; }
+function usChgClass(v) { const n = Number(v) || 0; return n > 0 ? "up" : n < 0 ? "down" : ""; }
 function usIsExpanded(t) { return (t.no in usExpanded) ? usExpanded[t.no] : usExpandAll; }
 function usToggleTheme(no, cur) { usExpanded[no] = !cur; render(); }
 function usToggleAll() {
@@ -703,6 +766,11 @@ function usToggleAll() {
   render();
 }
 function usSetSort(s) { usSort = s; render(); }
+function usSetBasis(b) { usBasis = b; render(); }
+function usExtLabel(s) { return s === "OVERNIGHT" ? "주간" : s === "PRE_MARKET" ? "프리" : s === "AFTER_MARKET" ? "애프터" : s === "REGULAR" ? "정규" : ""; }
+function usExtTagCls(s) { return s === "OVERNIGHT" ? "" : s === "PRE_MARKET" ? " pre" : s === "AFTER_MARKET" ? " after" : " reg"; }
+function usExtClock(t) { return t ? String(t).trim().split(/\s+/).pop() : ""; }
+function usHasExt(s) { return !!(s && s.ext_fresh && s.ext_price !== null && s.ext_price !== undefined); }
 function loadUsRadar(force) {
   if (usRadarBusy) return;
   if (!force && state.usRadar && Date.now() - usRadarLoadedAt < 60000) return;
@@ -726,27 +794,107 @@ function renderUsRadar(el) {
     loadUsRadar(false);
     return;
   }
-  const allExp = d.themes.every(t => usIsExpanded(t) || (t.stocks || []).length <= 4);
+  const basis = usBasis || ((d.ext_fresh_count || 0) > 0 ? "ext" : "reg");
+  const isExt = basis === "ext";
+
+  // 테마별 종목에서 고유 종목(유니버스) 추출 · 대표 테마 = 첫 등장 테마
+  const universe = [], seen = {}, themeOf = {};
+  (d.themes || []).forEach(t => (t.stocks || []).forEach(s => {
+    if (!themeOf[s.ticker]) themeOf[s.ticker] = t.name;
+    if (seen[s.ticker]) return;
+    seen[s.ticker] = true;
+    universe.push(s);
+  }));
+  const effOf = (s) => {
+    if (isExt && usHasExt(s)) {
+      const ec = (s.ext_chg === null || s.ext_chg === undefined) ? (Number(s.chg_1d) || 0) : Number(s.ext_chg);
+      return { price: s.ext_price, chg: ec, ext: true, session: s.ext_session || "" };
+    }
+    return { price: s.price, chg: Number(s.chg_1d) || 0, ext: false, session: "" };
+  };
+  const flagOf = (s, price) => {
+    if (price === null || price === undefined || !s.high_52w) {
+      return { high: !!s.is_high52, near: !!s.is_near52 };
+    }
+    const dd = (price - s.high_52w) / s.high_52w * 100;
+    return { high: dd >= -1.0, near: dd >= -5.0 && dd < -1.0 };
+  };
+  const viewMap = {};
+  universe.forEach(s => {
+    const v = effOf(s), f = flagOf(s, v.price);
+    viewMap[s.ticker] = Object.assign({}, s, {
+      vPrice: v.price, vChg: v.chg, vExt: v.ext, vSession: v.session, vHigh: f.high, vNear: f.near,
+      theme: themeOf[s.ticker] || s.theme || ""
+    });
+  });
+  const tagHtml = (s) => {
+    if (!isExt) return "";
+    if (usHasExt(s)) return `<span class="usr-ext-tag${usExtTagCls(s.ext_session)}">${usExtLabel(s.ext_session)}</span>`;
+    return `<span class="usr-ext-tag reg">정규</span>`;
+  };
+  const otherLine = (s, withPrice) => {
+    if (isExt) {
+      if (!usHasExt(s)) return "";
+      const c = Number(s.chg_1d) || 0;
+      return `<span class="usr-sub ${usChgClass(c)}">정규 ${usPct(c)}${withPrice ? " · " + usFmtPrice(s.price) : ""}</span>`;
+    }
+    if (!usHasExt(s)) return "";
+    const c = Number(s.ext_chg) || 0;
+    return `<span class="usr-sub ${usChgClass(c)}">${usExtLabel(s.ext_session)} ${usPct(c)}${withPrice ? " · " + usFmtPrice(s.ext_price) : ""}</span>`;
+  };
+
+  // 지수 5종 + 24시간 선물 3종
   const idxHtml = (d.indices || []).map(i => `
     <div class="usr-idx">
       <span class="usr-idx-name">${usEsc(i.name)}</span>
       <span class="usr-idx-right"><span class="usr-idx-val">${usFmtIdx(i.price)}</span><span class="usr-idx-chg ${cls(i.chg_1d)}">${usPct(i.chg_1d)}</span></span>
     </div>`).join("");
-  const bigHtml = (d.bigtech || []).map(b => `
+  const futHtml = (d.futures || []).length
+    ? `<div class="usr-fut"><span class="usr-fut-label">24시간 선물</span>${d.futures.map(f => `<span class="usr-fut-item"><b>${usEsc(f.name)}</b>${usFmtIdx(f.price)} <span class="${cls(f.chg_1d)}">${usPct(f.chg_1d)}</span></span>`).join("")}</div>`
+    : "";
+
+  // 빅테크 9종목
+  const bigHtml = (d.bigtech || []).map(b => {
+    const v = effOf(b);
+    const vc = (Number(v.chg) || 0);
+    return `
     <a class="usr-big-card" href="https://finance.yahoo.com/quote/${encodeURIComponent(b.ticker)}" target="_blank" rel="noopener">
       <div class="usr-big-name">${usEsc(b.name)}<small>${usEsc(b.ticker)}</small></div>
-      <div class="usr-big-chg ${cls(b.chg_1d)}">${usPct(b.chg_1d)}</div>
-      <div class="usr-big-price">${usFmtPrice(b.price)}</div>
-    </a>`).join("");
-  const themes = (d.themes || []).slice().sort((a, b) => usSort === "turnover"
+      <div class="usr-big-chg ${cls(vc)}">${tagHtml(b)}${usPct(vc)}</div>
+      <div class="usr-big-price">${usFmtPrice(v.price)}</div>
+      ${otherLine(b, true)}
+    </a>`;
+  }).join("");
+
+  // 테마 12개 — 선택 기준으로 평균 등락률·종목 정렬 재계산
+  const themesAll = (d.themes || []).map(t => {
+    const stocks = (t.stocks || []).map(s => viewMap[s.ticker]).filter(Boolean);
+    stocks.sort((a, b) => (b.vChg - a.vChg) || ((b.turnover || 0) - (a.turnover || 0)));
+    const chgs = stocks.map(s => s.vChg);
+    const avg = chgs.length ? chgs.reduce((x, y) => x + y, 0) / chgs.length : 0;
+    return Object.assign({}, t, {
+      stocks,
+      avg_chg: avg,
+      up_count: chgs.filter(c => c > 0).length,
+      down_count: chgs.filter(c => c < 0).length
+    });
+  });
+  const upThemes = themesAll.filter(t => t.avg_chg > 0).length;
+  const downThemes = themesAll.filter(t => t.avg_chg < 0).length;
+  const themes = themesAll.slice().sort((a, b) => usSort === "turnover"
     ? (b.total_turnover || 0) - (a.total_turnover || 0)
     : (b.avg_chg || 0) - (a.avg_chg || 0));
+  const allExp = d.themes.every(t => usIsExpanded(t) || (t.stocks || []).length <= 4);
+
   const stockRow = (s) => {
-    const dot = s.is_high52 ? `<span class="usr-dot high" title="52주 신고가">●</span>` : (s.is_near52 ? `<span class="usr-dot near" title="52주 신고가 5% 이내">○</span>` : "");
+    const dot = s.vHigh ? `<span class="usr-dot high" title="52주 신고가">●</span>` : (s.vNear ? `<span class="usr-dot near" title="52주 신고가 5% 이내">○</span>` : "");
     return `<a class="usr-stock" href="https://finance.yahoo.com/quote/${encodeURIComponent(s.ticker)}" target="_blank" rel="noopener">
       <span class="usr-stock-name">${usEsc(s.name)}</span>
       <span class="usr-tk">${usEsc(s.ticker)}</span>${dot}
-      <span class="usr-pill ${usPillClass(s.chg_1d)}">${usPct(s.chg_1d)}</span>
+      <span class="usr-vals">
+        <span class="usr-main">${tagHtml(s)}<span class="usr-pill ${usPillClass(s.vChg)}">${usPct(s.vChg)}</span></span>
+        ${otherLine(s, false)}
+      </span>
     </a>`;
   };
   const themeHtml = themes.map(t => {
@@ -770,38 +918,75 @@ function renderUsRadar(el) {
       ${stAll.length > 4 ? `<button class="usr-more" onclick="usToggleTheme('${usEsc(t.no)}', ${exp})">${exp ? "▴ 접기" : `▾ ${stAll.length - 4}종목 더 보기`}</button>` : ""}
     </div>`;
   }).join("");
-  const gainerHtml = (d.top_gainers || []).map(g => `
+
+  // 상승 상위 15 · 52주 신고가/근접 — 선택 기준으로 재계산
+  const gainers = universe.map(s => viewMap[s.ticker])
+    .filter(s => s.vPrice !== null && s.vPrice !== undefined)
+    .sort((a, b) => (b.vChg - a.vChg) || ((b.turnover || 0) - (a.turnover || 0)))
+    .slice(0, 15);
+  const gainerHtml = gainers.map(g => `
     <a class="usr-gainer" href="https://finance.yahoo.com/quote/${encodeURIComponent(g.ticker)}" target="_blank" rel="noopener">
       <div class="usr-gainer-main">
         <div class="usr-gainer-name">${usEsc(g.name)}<small>${usEsc(g.ticker)}</small></div>
         <div class="usr-gainer-theme">${usEsc(g.theme)}</div>
       </div>
       <div class="usr-gainer-right">
-        <div class="usr-gainer-chg ${cls(g.chg_1d)}">${usPct(g.chg_1d)}</div>
-        <div class="usr-gainer-price">${usFmtPrice(g.price)} · ${usFmtTurn(g.turnover)}</div>
+        <div class="usr-gainer-chg ${cls(g.vChg)}">${tagHtml(g)}${usPct(g.vChg)}</div>
+        <div class="usr-gainer-price">${usFmtPrice(g.vPrice)} · ${usFmtTurn(g.turnover)}</div>
+        ${otherLine(g, false)}
       </div>
     </a>`).join("");
-  const highHtml = (d.high52_list || []).map(h => {
-    const dot = h.is_high52 ? `<span class="usr-dot high" title="52주 신고가">●</span>` : `<span class="usr-dot near" title="52주 신고가 5% 이내">○</span>`;
+
+  const highRows = universe.map(s => viewMap[s.ticker])
+    .filter(s => (s.vHigh || s.vNear) && s.vPrice !== null && s.vPrice !== undefined)
+    .sort((a, b) => (b.turnover || 0) - (a.turnover || 0))
+    .slice(0, 40);
+  const highCount = universe.filter(s => viewMap[s.ticker].vHigh).length;
+  const nearCount = universe.filter(s => viewMap[s.ticker].vNear).length;
+  const highHtml = highRows.map(h => {
+    const dot = h.vHigh ? `<span class="usr-dot high" title="52주 신고가">●</span>` : `<span class="usr-dot near" title="52주 신고가 5% 이내">○</span>`;
     return `<a class="usr-gainer" href="https://finance.yahoo.com/quote/${encodeURIComponent(h.ticker)}" target="_blank" rel="noopener">
       <div class="usr-gainer-main">
         <div class="usr-gainer-name">${usEsc(h.name)}<small>${usEsc(h.ticker)}</small>${dot}</div>
         <div class="usr-gainer-theme">${usEsc(h.theme)}</div>
       </div>
       <div class="usr-gainer-right">
-        <div class="usr-gainer-chg ${cls(h.chg_1d)}">${usPct(h.chg_1d)}</div>
-        <div class="usr-gainer-price">${usFmtPrice(h.price)} · ${usFmtTurn(h.turnover)}</div>
+        <div class="usr-gainer-chg ${cls(h.vChg)}">${tagHtml(h)}${usPct(h.vChg)}</div>
+        <div class="usr-gainer-price">${usFmtPrice(h.vPrice)} · ${usFmtTurn(h.turnover)}</div>
+        ${otherLine(h, false)}
       </div>
     </a>`;
   }).join("");
+
+  // 세션 상태 배지 (정규장 + 주간거래/프리마켓/애프터마켓)
+  const regOpen = d.regular_status === "OPEN";
+  const extLive = d.ext_status === "OPEN" && (d.ext_active_count || 0) > 0 && d.ext_session_type !== "REGULAR";
+  let extBadge = "";
+  if (d.ext_session_type === "REGULAR") {
+    extBadge = "";
+  } else if (extLive) {
+    extBadge = `<span class="usr-sess live"><i></i>${usEsc(d.ext_session_label || "시간외 진행 중")}${d.ext_as_of ? ` <small>기준 ${usEsc(usExtClock(d.ext_as_of))} KST</small>` : ""}</span>`;
+  } else if ((d.ext_fresh_count || 0) > 0 && d.ext_session_name) {
+    extBadge = `<span class="usr-sess">${usEsc(d.ext_session_label || d.ext_session_name)}${d.ext_as_of ? ` <small>기준 ${usEsc(d.ext_as_of)}</small>` : ""}</span>`;
+  } else {
+    extBadge = `<span class="usr-sess">${usEsc(d.ext_session_label || "시간외 세션 마감")}</span>`;
+  }
+  const regBadge = d.regular_status
+    ? `<span class="usr-sess ${regOpen ? "live" : ""}">${regOpen ? "<i></i>" : ""}${regOpen ? "정규장 진행 중" : "정규장 마감"}</span>`
+    : "";
+
   el.innerHTML = `<div class="usr-wrap">
     <div class="usr-top">
       <div class="usr-top-left">
         <div class="usr-title">${usEsc(d.market_label || "🇺🇸 미증시 레이더")}</div>
-        <div class="usr-meta">오른 테마 <b class="up">${d.up_themes_count}</b> · 내린 테마 <b class="down">${d.down_themes_count}</b></div>
+        <div class="usr-meta">오른 테마 <b class="up">${upThemes}</b> · 내린 테마 <b class="down">${downThemes}</b> <small>(${isExt ? "24시간 기준" : "정규장 기준"})</small></div>
         <div class="usr-meta">${usEsc(d.as_of || "")} 갱신</div>
       </div>
       <div class="usr-controls">
+        <div class="usr-seg usr-basis">
+          <button class="${!isExt ? "active" : ""}" onclick="usSetBasis('reg')">정규장 기준</button>
+          <button class="${isExt ? "active" : ""}" onclick="usSetBasis('ext')">24시간 실시간<small>(주간·프리·애프터)</small></button>
+        </div>
         <div class="usr-seg">
           <button class="${usSort === "chg" ? "active" : ""}" onclick="usSetSort('chg')">등락률순</button>
           <button class="${usSort === "turnover" ? "active" : ""}" onclick="usSetSort('turnover')">거래대금순</button>
@@ -809,19 +994,21 @@ function renderUsRadar(el) {
         <button class="usr-expand-all" onclick="usToggleAll()">${allExp ? "모두 접기" : "모두 펼치기"}</button>
       </div>
     </div>
+    <div class="usr-status">${regBadge}${extBadge}</div>
     <div class="usr-idx-grid">${idxHtml}</div>
+    ${futHtml}
     <div class="usr-big">${bigHtml}</div>
     <div class="usr-body">
       <div class="usr-themes">${themeHtml}</div>
       <div class="usr-side">
         <div class="usr-panel">
-          <div class="usr-panel-title">상승 상위 ${(d.top_gainers || []).length}</div>
-          <div class="usr-panel-sub">종목 등락률 상위 · 대표 테마</div>
+          <div class="usr-panel-title">상승 상위 ${gainers.length}</div>
+          <div class="usr-panel-sub">종목 등락률 상위 · 대표 테마${isExt ? " · 24시간 기준" : ""}</div>
           ${gainerHtml || `<div class="empty" style="padding:12px;">상승 종목이 없어요.</div>`}
         </div>
         <div class="usr-panel">
-          <div class="usr-panel-title">52주 신고가 ${d.high52_count || 0} · 근접 ${d.near52_count || 0}</div>
-          <div class="usr-panel-sub">거래대금 순 · 근접 = 52주 최고가 대비 5% 이내</div>
+          <div class="usr-panel-title">52주 신고가 ${highCount} · 근접 ${nearCount}</div>
+          <div class="usr-panel-sub">거래대금 순 · 근접 = 52주 최고가 대비 5% 이내${isExt ? " · 24시간 기준" : ""}</div>
           ${highHtml || `<div class="empty" style="padding:12px;">52주 신고가·근접 종목이 없어요.</div>`}
         </div>
       </div>
@@ -1560,10 +1747,18 @@ function render() {
       { id: "US", label: "🇺🇸 미국 증시" },
     ].map(c => `<button class="chip ${curNews === c.id ? "active" : ""}" onclick="setFilter('${c.id}')">${c.label}</button>`).join("");
 
-    let newsList = (state.news || []).filter(n => n.market === curNews);
+    let baseNews = (state.news || []).filter(n => n.market === curNews);
     if (q) {
-      newsList = newsList.filter(n => (n.title || "").toLowerCase().includes(q) || (n.source || "").toLowerCase().includes(q));
+      baseNews = baseNews.filter(n => (n.title || "").toLowerCase().includes(q) || (n.source || "").toLowerCase().includes(q) || (n.title_en || "").toLowerCase().includes(q));
     }
+    const newsHay = n => `${n.title || ""} ${n.title_en || ""} ${n.source || ""}`;
+    const curSec = NEWS_SECTORS.some(s => s.id === newsSector) ? newsSector : "ALL";
+    const secCounts = {};
+    NEWS_SECTORS.forEach(s => {
+      secCounts[s.id] = s.id === "ALL" ? baseNews.length : baseNews.filter(n => newsSectorMatch(newsHay(n), s.id)).length;
+    });
+    const sectorHtml = `<div class="sector-chips">${NEWS_SECTORS.map(s => `<button class="sector-chip ${curSec === s.id ? "active" : ""}" onclick="setNewsSector('${s.id}')"><span>${s.label}</span><span class="sector-cnt">${secCounts[s.id]}</span></button>`).join("")}</div>`;
+    const newsList = curSec === "ALL" ? baseNews : baseNews.filter(n => newsSectorMatch(newsHay(n), curSec));
     const cardHtml = n => `
       <a class="news-card" href="${n.link}" target="_blank" rel="noopener">
         <div class="news-meta">
@@ -1573,7 +1768,7 @@ function render() {
         </div>
         <div class="news-title">${n.title}</div>
       </a>`;
-    themesEl.innerHTML = newsList.length ? newsList.map(cardHtml).join("") : `<div class="empty">표시할 뉴스가 없어요.</div>`;
+    themesEl.innerHTML = sectorHtml + (newsList.length ? newsList.map(cardHtml).join("") : `<div class="empty">${curSec === "ALL" ? "표시할 뉴스가 없어요." : "이 섹터에 해당하는 뉴스가 없어요."}</div>`);
     return;
   }
 
