@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1334.77,
-      "chg_1d": -0.18,
-      "chg_5d": -0.11,
+      "price": 1334.64,
+      "chg_1d": -0.19,
+      "chg_5d": -0.12,
       "high_52w": 1587.7,
       "dd_52w": -15.9
     },
@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7386.0,
-      "chg_1d": -0.75,
-      "chg_5d": -0.75,
+      "price": 7387.5,
+      "chg_1d": -0.73,
+      "chg_5d": -0.73,
       "high_52w": 7897.5,
       "dd_52w": -6.5
     },
@@ -92,19 +92,19 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27801.5,
-      "chg_1d": -1.21,
-      "chg_5d": -1.21,
+      "price": 27807.25,
+      "chg_1d": -1.19,
+      "chg_5d": -1.19,
       "high_52w": 31616.5,
-      "dd_52w": -12.1
+      "dd_52w": -12.0
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50302.0,
-      "chg_1d": -0.36,
-      "chg_5d": -0.36,
+      "price": 50305.0,
+      "chg_1d": -0.35,
+      "chg_5d": -0.35,
       "high_52w": 54884.0,
       "dd_52w": -8.3
     }
@@ -2366,6 +2366,46 @@
   "news": [
     {
       "market": "KR",
+      "title": "60조 공사 멈춘 AI데이터센터 위기설…진실 따져보니",
+      "source": "네이버·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005862868",
+      "time": "12/31 08:03",
+      "ts": 1798671780.0
+    },
+    {
+      "market": "KR",
+      "title": "[2027 정미년 전망] K-반도체 장비, 수출 장벽 더 높아졌지만…정부 지원 어디에",
+      "source": "딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tZ1RQRUs3cjMzZFJKS0VwX1kzUGZkT1lSbW1GT3JTbFh4bHZia2xydExEUkVGQWtNNUloYnJldlphNVNOLVhzSnVNY1F3Vnc?oc=5",
+      "time": "12/31 08:00",
+      "ts": 1798671600.0
+    },
+    {
+      "market": "KR",
+      "title": "삼전닉스, 마지막 날까지…개미 어쩌나 [B급기자의 B급리포트]",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001278078",
+      "time": "12/31 08:00",
+      "ts": 1798671600.0
+    },
+    {
+      "market": "KR",
+      "title": "④14년 만의 법 개정 시동…한국형 신탁 해법은[신탁의 세계]",
+      "source": "네이버·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005862850",
+      "time": "12/31 07:42",
+      "ts": 1798670520.0
+    },
+    {
+      "market": "KR",
+      "title": "美 증시, 추가 긴축 우려에 사흘째 하락…다우 5만선 붕괴 [투자360]",
+      "source": "네이버·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002743693",
+      "time": "12/31 07:40",
+      "ts": 1798670408.0
+    },
+    {
+      "market": "KR",
       "title": "2027년 코스피 전망 4300~9000…AI 이익·금리가 가른다",
       "source": "경북매일",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcXRfdTBGdnhySFdUNXM2MU9KOFRVQWRMVUVZNV9qOXl0Vk54S1Q2QzExMG9jcmxqSmtGV2tuQklDakV2MFNudXJYSUJxekRXbTdtTDBtWk9qdw?oc=5",
@@ -2598,6 +2638,15 @@
       "link": "https://n.news.naver.com/mnews/article/008/0005462256",
       "time": "12/31 05:40",
       "ts": 1798663200.0
+    },
+    {
+      "market": "US",
+      "title": "Fed 회의록 이후 세계 주식은 하락세를 유지하고 미국 재고가 증가함에 따라 석유는 하락합니다.",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+      "time": "12/31 04:43",
+      "ts": 1798659796.0,
+      "title_en": "World shares stay down after Fed minutes, oil drops as US inventories rise"
     },
     {
       "market": "KR",
@@ -15140,8 +15189,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 27801.5,
-        "chg_1d": -0.78
+        "price": 27807.25,
+        "chg_1d": -0.76
       }
     ],
     "high52": [
@@ -15455,7 +15504,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 07:47",
+      "time": "12.31(목) 08:17",
       "warning": [
         {
           "code": "331740",
@@ -16243,7 +16292,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 07:47"
+    "time": "12.31(목) 08:17"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -18655,5 +18704,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 07:48"
+  "updated": "12/31 08:17"
 }
