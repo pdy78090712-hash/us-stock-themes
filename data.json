@@ -72,11 +72,11 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1326.11,
-      "chg_1d": -0.33,
-      "chg_5d": -0.54,
+      "price": 1327.22,
+      "chg_1d": -0.25,
+      "chg_5d": -0.45,
       "high_52w": 1587.7,
-      "dd_52w": -16.5
+      "dd_52w": -16.4
     },
     {
       "symbol": "ES=F",
@@ -2366,6 +2366,14 @@
   "news": [
     {
       "market": "KR",
+      "title": "기승전 반도체…10위권서 사라진 ‘조방원’ [2026 증시 결산]",
+      "source": "시사저널",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hWHd1aHFwVTg3TV9lMXFEc2doZjhSQkpKWWRNeHRtTjRRM2xsV3lVMW5yVExOUzJEOVJWeEpVWENiVnA4a2dENmZ5bjUtQm9Ob202UWl0UXRiVTZuU2MzaWRwTWtham0zOVI4Yk5Wb9IBc0FVX3lxTE5BR1JZTkJfNVJpMVJ0MXd6RUFmMTVEUWNfYm5Icm52dHJnSkdxdUhLVVlZZ21LM2RIMGhvb0JpV3dxSXNXSUE0TnFXRGxjYURDTlFYVUtHeWlWUm5vRWdHeTFHLTNBMHhpZWNtbWlvOGlRVnM?oc=5",
+      "time": "12/31 15:12",
+      "ts": 1798697576.0
+    },
+    {
+      "market": "KR",
       "title": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
       "source": "네이버·이데일리",
       "link": "https://n.news.naver.com/mnews/article/018/0006433375",
@@ -2405,6 +2413,15 @@
       "ts": 1798693268.0
     },
     {
+      "market": "US",
+      "title": "오늘 증시 열리나요? 연말·새해 거래 시간 안내",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2tJa2NFT095ZVR1VHJJM3RpRmtrWlBKMnYyWUp1amtYMUcxdVNDV3R6aHJiaWhfaWYwSjhiMmczX3gycUpnSWZqSldLN3NHVlJGOVB3WXp6dnEtNFlzLTZsdTdXT1JITmNIamJwMGRXT1dTVWJneGw1V2Zxb2JSalZtUUtXQU01NUhFd0tkRlA4N1pzOTlwTXhKM0lCVTZyUVVxZjRka1J2RF9TUWhSSl9EYjR2RWhjTVpxSHJSdHFCWENveVQw?oc=5",
+      "time": "12/31 14:01",
+      "ts": 1798693260.0,
+      "title_en": "Is the Stock Market Open Today? Here Are the Trading Hours for New Year’s Eve and New Year’s Day."
+    },
+    {
       "market": "KR",
       "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
       "source": "매일경제 마켓",
@@ -2423,11 +2440,27 @@
     },
     {
       "market": "KR",
+      "title": "서학개미, 12월엔 앤트로픽 가장 많이 샀다…SOXL은 4위로 ‘뚝’",
+      "source": "네이버·조선비즈",
+      "link": "https://n.news.naver.com/mnews/article/366/0001215118",
+      "time": "12/31 13:08",
+      "ts": 1798690094.0
+    },
+    {
+      "market": "KR",
       "title": "폐장 앞두고 일주일 만에 3.3조 몰린 이곳...머니마켓액티브 ETF",
       "source": "네이버·이데일리",
       "link": "https://n.news.naver.com/mnews/article/018/0006433318",
       "time": "12/31 13:06",
       "ts": 1798689976.0
+    },
+    {
+      "market": "KR",
+      "title": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화",
+      "source": "AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PUnFjNzdqTmZDcnlzalAwY01XS25OLTRPTlRNd0NYdHhJUkRjZVFlZDBMSDBHdUtIRlhrMy1kQ20yNlpYR0xyekhfaFhKY05XV1dyVDR3MF85TjU0VEdtclBJRzZBNHJGT0E?oc=5",
+      "time": "12/31 13:02",
+      "ts": 1798689768.0
     },
     {
       "market": "KR",
@@ -16060,7 +16093,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 15:17",
+      "time": "12.31(목) 15:47",
       "warning": [
         {
           "code": "331740",
@@ -16848,7 +16881,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 15:17"
+    "time": "12.31(목) 15:47"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -19260,5 +19293,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 15:17"
+  "updated": "12/31 15:47"
 }
