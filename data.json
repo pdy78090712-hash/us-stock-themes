@@ -72,11 +72,11 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1329.52,
-      "chg_1d": -0.08,
-      "chg_5d": -0.28,
+      "price": 1329.87,
+      "chg_1d": -0.05,
+      "chg_5d": -0.25,
       "high_52w": 1587.7,
-      "dd_52w": -16.3
+      "dd_52w": -16.2
     },
     {
       "symbol": "ES=F",
@@ -2366,11 +2366,35 @@
   "news": [
     {
       "market": "KR",
+      "title": "폐장 앞두고 일주일 만에 3.3조 몰린 이곳...머니마켓액티브 ETF",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006433318",
+      "time": "12/31 13:06",
+      "ts": 1798689976.0
+    },
+    {
+      "market": "KR",
+      "title": "코인 3배 대박에 집까지 샀던 서동주…'280만닉스'에 들어갔다가 손실 무려",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001278105",
+      "time": "12/31 13:02",
+      "ts": 1798689726.0
+    },
+    {
+      "market": "KR",
       "title": "스페이스X·앤스로픽·델·우버…美 거부들의 주식 기부",
       "source": "네이버·조선일보",
       "link": "https://n.news.naver.com/mnews/article/023/0004018567",
       "time": "12/31 13:01",
       "ts": 1798689666.0
+    },
+    {
+      "market": "KR",
+      "title": "‘GDP 4.5만 달러’의 역설…‘반도체 외끌이’ 넘어 동반성장 새 판 짠다",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mOVVXLUZuZzR4MGt4U3pRd0trWWxtY2xucVFMVWE0ckFqdkJQUm9OMVZKTkNDd2Z6eG5Xb3dJTXo4NFZkUG5BUVhiTzhldFIzd1VLLXp5MXdIUlV5TjZyYUdBbjc?oc=5",
+      "time": "12/31 13:00",
+      "ts": 1798689600.0
     },
     {
       "market": "KR",
@@ -2411,6 +2435,14 @@
       "link": "https://t.me/shmstory/9384",
       "time": "12/31 12:19",
       "ts": 1798687149.0
+    },
+    {
+      "market": "KR",
+      "title": "538% 폭등한 '이 주식'…올해 상승률 휩쓴 테마주는?",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006433308",
+      "time": "12/31 12:13",
+      "ts": 1798686791.0
     },
     {
       "market": "KR",
@@ -15947,7 +15979,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 13:17",
+      "time": "12.31(목) 13:47",
       "warning": [
         {
           "code": "331740",
@@ -16735,7 +16767,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 13:17"
+    "time": "12.31(목) 13:47"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -19147,5 +19179,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 13:17"
+  "updated": "12/31 13:47"
 }
