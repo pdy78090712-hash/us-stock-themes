@@ -72,19 +72,19 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1327.99,
-      "chg_1d": -0.19,
-      "chg_5d": -0.39,
+      "price": 1326.11,
+      "chg_1d": -0.33,
+      "chg_5d": -0.54,
       "high_52w": 1587.7,
-      "dd_52w": -16.4
+      "dd_52w": -16.5
     },
     {
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7377.5,
-      "chg_1d": -1.37,
-      "chg_5d": -1.37,
+      "price": 7374.75,
+      "chg_1d": -1.41,
+      "chg_5d": -1.41,
       "high_52w": 7897.5,
       "dd_52w": -6.6
     },
@@ -92,19 +92,19 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27813.5,
-      "chg_1d": -1.32,
-      "chg_5d": -1.32,
+      "price": 27770.5,
+      "chg_1d": -1.47,
+      "chg_5d": -1.47,
       "high_52w": 31616.5,
-      "dd_52w": -12.0
+      "dd_52w": -12.2
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50152.0,
-      "chg_1d": -1.35,
-      "chg_5d": -1.35,
+      "price": 50146.0,
+      "chg_1d": -1.37,
+      "chg_5d": -1.37,
       "high_52w": 54884.0,
       "dd_52w": -8.6
     }
@@ -2366,6 +2366,22 @@
   "news": [
     {
       "market": "KR",
+      "title": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006433375",
+      "time": "12/31 14:44",
+      "ts": 1798695856.0
+    },
+    {
+      "market": "KR",
+      "title": "코인 시총 상위 10종 1조1000억달러 증발…감소분 87%가 4분기 [크립토브리핑]",
+      "source": "네이버·파이낸셜뉴스",
+      "link": "https://n.news.naver.com/mnews/article/014/0005627263",
+      "time": "12/31 14:41",
+      "ts": 1798695669.0
+    },
+    {
+      "market": "KR",
       "title": "주식은 21% 뛰고 엔화·국채는 뚝…2027년 일본 경제의 두 얼굴",
       "source": "네이버·이데일리",
       "link": "https://n.news.naver.com/mnews/article/018/0006433351",
@@ -2412,6 +2428,14 @@
       "link": "https://n.news.naver.com/mnews/article/018/0006433318",
       "time": "12/31 13:06",
       "ts": 1798689976.0
+    },
+    {
+      "market": "KR",
+      "title": "코인 3배 잭팟에 집까지 샀던 서동주…'280만닉스'에 들어갔다가 손실 무려",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001278105",
+      "time": "12/31 13:02",
+      "ts": 1798689726.0
     },
     {
       "market": "KR",
@@ -2605,6 +2629,14 @@
       "link": "https://n.news.naver.com/mnews/article/003/0014416890",
       "time": "12/31 10:32",
       "ts": 1798680751.0
+    },
+    {
+      "market": "KR",
+      "title": "D램·낸드 가격 상승 공식 '흔들'···삼성전자·SK하이닉스 내년 실적은",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aN3V1dlRJTm9JWU56cjhGNTNuYzBGWllDaFBaSEhhSC1LY3VsdU1NbTZXTG9scXdUZzhNY04tSXUtc3NfYWswM0Z3d2RZSjVkN3ItVUtoSl9OYXB1V1FoUkpxTXZQRFpreWg1cmlFbVNjd9IBdkFVX3lxTFBINDIwS1U1NDBfS3pKS1FjNUpsUlJ2NFc5RktMWUJHbEstNktOOUtrMmNXT1pvclJWcmlONUg0M3Rya0otVE5Ud0pVSlpWSnQ1bHZ3YUtyQXMwd0I4M2lwMm5TUkRON3JIN0N3QV9PY19tYUhjRGc?oc=5",
+      "time": "12/31 10:32",
+      "ts": 1798680748.0
     },
     {
       "market": "KR",
@@ -15437,6 +15469,13 @@
     ],
     "KOSPI_FUT": [
       {
+        "t": "11/10",
+        "o": 820.7,
+        "h": 824.95,
+        "l": 802.95,
+        "c": 812.1
+      },
+      {
         "t": "11/11",
         "o": 803.2,
         "h": 838.2,
@@ -15680,13 +15719,6 @@
         "h": 789.45,
         "l": 780.3,
         "c": 785.45
-      },
-      {
-        "t": "12/31",
-        "o": 785.05,
-        "h": 789.45,
-        "l": 780.3,
-        "c": 785.45
       }
     ]
   },
@@ -15713,8 +15745,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 27813.5,
-        "chg_1d": -0.74
+        "price": 27770.5,
+        "chg_1d": -0.89
       }
     ],
     "high52": [
@@ -16028,7 +16060,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 14:47",
+      "time": "12.31(목) 15:17",
       "warning": [
         {
           "code": "331740",
@@ -16816,7 +16848,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 14:47"
+    "time": "12.31(목) 15:17"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -19228,5 +19260,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 14:47"
+  "updated": "12/31 15:17"
 }
