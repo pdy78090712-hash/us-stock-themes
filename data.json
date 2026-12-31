@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1331.02,
-      "chg_1d": 0.04,
-      "chg_5d": -0.17,
+      "price": 1331.23,
+      "chg_1d": 0.05,
+      "chg_5d": -0.15,
       "high_52w": 1587.7,
       "dd_52w": -16.2
     },
@@ -2366,6 +2366,54 @@
   "news": [
     {
       "market": "KR",
+      "title": "“떨어질 때 사라” 믿었는데…비트코인, 17년 만에 2년 연속 하락 ‘충격’",
+      "source": "네이버·매일경제",
+      "link": "https://n.news.naver.com/mnews/article/009/0005785210",
+      "time": "12/31 11:29",
+      "ts": 1798684155.0
+    },
+    {
+      "market": "KR",
+      "title": "시총 톱10서 사라진 ‘조방원’...삼성전기·셀트리온이 대체",
+      "source": "네이버·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002743875",
+      "time": "12/31 11:24",
+      "ts": 1798683860.0
+    },
+    {
+      "market": "KR",
+      "title": "“온통 주식 얘기였는데”…‘포모’에 뛰어들고 ‘빚투’에 주저앉고",
+      "source": "네이버·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002743874",
+      "time": "12/31 11:24",
+      "ts": 1798683857.0
+    },
+    {
+      "market": "KR",
+      "title": "유가·반도체가 휩쓴 한 해…금 13년 만 ‘최악’",
+      "source": "네이버·헤럴드경제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002743873",
+      "time": "12/31 11:23",
+      "ts": 1798683801.0
+    },
+    {
+      "market": "KR",
+      "title": "올해만 45% 추락한 비트코인…믿었던 '반등 공식' 깨졌다",
+      "source": "네이버·한국경제TV",
+      "link": "https://n.news.naver.com/mnews/article/215/0001278097",
+      "time": "12/31 11:13",
+      "ts": 1798683181.0
+    },
+    {
+      "market": "KR",
+      "title": "월가 7곳 만장일치로 “내년에 ‘이 회사’ 오른다”…‘최대 48% 상승’ 바라본다는데",
+      "source": "네이버·서울경제",
+      "link": "https://n.news.naver.com/mnews/article/011/0004698390",
+      "time": "12/31 11:11",
+      "ts": 1798683070.0
+    },
+    {
+      "market": "KR",
       "title": "새해부터 증권채 2兆 '격돌'…NH투자증권도 최대 6000억 조달 [fn마켓워치]",
       "source": "네이버·파이낸셜뉴스",
       "link": "https://n.news.naver.com/mnews/article/014/0005627142",
@@ -2403,6 +2451,15 @@
       "link": "https://n.news.naver.com/mnews/article/018/0006433245",
       "time": "12/31 10:30",
       "ts": 1798680609.0
+    },
+    {
+      "market": "US",
+      "title": "매파적인 Fed 회의록 이후 아시아 주식이 하락할 예정: 시장 마무리",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+      "time": "12/31 10:27",
+      "ts": 1798680420.0,
+      "title_en": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap"
     },
     {
       "market": "KR",
@@ -15136,6 +15193,13 @@
         "h": 5239.77,
         "l": 5172.13,
         "c": 5238.44
+      },
+      {
+        "t": "12/30",
+        "o": 5160.62,
+        "h": 5188.46,
+        "l": 5137.86,
+        "c": 5177.8
       }
     ],
     "KOSPI_FUT": [
@@ -15731,7 +15795,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 11:17",
+      "time": "12.31(목) 11:47",
       "warning": [
         {
           "code": "331740",
@@ -16519,7 +16583,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 11:17"
+    "time": "12.31(목) 11:47"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -18931,5 +18995,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 11:17"
+  "updated": "12/31 11:47"
 }
