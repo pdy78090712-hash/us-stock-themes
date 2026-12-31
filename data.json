@@ -72,41 +72,41 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1327.22,
-      "chg_1d": -0.25,
-      "chg_5d": -0.45,
+      "price": 1328.23,
+      "chg_1d": -0.17,
+      "chg_5d": -0.38,
       "high_52w": 1587.7,
-      "dd_52w": -16.4
+      "dd_52w": -16.3
     },
     {
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7374.75,
-      "chg_1d": -1.41,
-      "chg_5d": -1.41,
+      "price": 7363.25,
+      "chg_1d": -1.56,
+      "chg_5d": -1.56,
       "high_52w": 7897.5,
-      "dd_52w": -6.6
+      "dd_52w": -6.8
     },
     {
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27770.5,
-      "chg_1d": -1.47,
-      "chg_5d": -1.47,
+      "price": 27721.0,
+      "chg_1d": -1.65,
+      "chg_5d": -1.65,
       "high_52w": 31616.5,
-      "dd_52w": -12.2
+      "dd_52w": -12.3
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50146.0,
-      "chg_1d": -1.37,
-      "chg_5d": -1.37,
+      "price": 50080.0,
+      "chg_1d": -1.49,
+      "chg_5d": -1.49,
       "high_52w": 54884.0,
-      "dd_52w": -8.6
+      "dd_52w": -8.8
     }
   ],
   "themes": [
@@ -2366,11 +2366,36 @@
   "news": [
     {
       "market": "KR",
+      "title": "SK하이닉스, 핵심 조직 서린빌딩으로…반도체 중심 경영 가속",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ZW0xd2s3OElFcTlweFNUZkxXVV9JTFRRZ2EwLU9DaTNLcGc2cHZxTXc1UlJhZ3RWdzJPRXVKZlZwcVBQZ21yUEVnSWtSb0tCTzk4dkdvdy1hd1V1UXI0bEg4cWM?oc=5",
+      "time": "12/31 15:53",
+      "ts": 1798700032.0
+    },
+    {
+      "market": "KR",
+      "title": "비트코인 5.47% 급등, 5만달러선 탈환…우리 돈 약 6757만원",
+      "source": "네이버·강원도민일보",
+      "link": "https://n.news.naver.com/mnews/article/654/0000220075",
+      "time": "12/31 15:47",
+      "ts": 1798699640.0
+    },
+    {
+      "market": "KR",
       "title": "기승전 반도체…10위권서 사라진 ‘조방원’ [2026 증시 결산]",
       "source": "시사저널",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hWHd1aHFwVTg3TV9lMXFEc2doZjhSQkpKWWRNeHRtTjRRM2xsV3lVMW5yVExOUzJEOVJWeEpVWENiVnA4a2dENmZ5bjUtQm9Ob202UWl0UXRiVTZuU2MzaWRwTWtham0zOVI4Yk5Wb9IBc0FVX3lxTE5BR1JZTkJfNVJpMVJ0MXd6RUFmMTVEUWNfYm5Icm52dHJnSkdxdUhLVVlZZ21LM2RIMGhvb0JpV3dxSXNXSUE0TnFXRGxjYURDTlFYVUtHeWlWUm5vRWdHeTFHLTNBMHhpZWNtbWlvOGlRVnM?oc=5",
       "time": "12/31 15:12",
       "ts": 1798697576.0
+    },
+    {
+      "market": "US",
+      "title": "아시아 증시 하락, 이란 브렌트유 반등 보고서: 시장 마무리",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+      "time": "12/31 14:57",
+      "ts": 1798696631.0,
+      "title_en": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap"
     },
     {
       "market": "KR",
@@ -2387,6 +2412,14 @@
       "link": "https://n.news.naver.com/mnews/article/014/0005627263",
       "time": "12/31 14:41",
       "ts": 1798695669.0
+    },
+    {
+      "market": "KR",
+      "title": "AI 투자에 달라진 증시 판도…코스피 반도체 독주·코스닥 바이오 약화",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ia05LLWNPWWZzYTJCLVpxakxRNHBaSWpGOHpsMmp1dHgzUHcyZ1dRbjB6TUFYUGhFQW5ITWNiOU9Mcl9YQjRLQlpTSHVESHBSUDZlOXRhSXJSd3BN?oc=5",
+      "time": "12/31 14:31",
+      "ts": 1798695060.0
     },
     {
       "market": "KR",
@@ -2430,13 +2463,12 @@
       "ts": 1798692267.0
     },
     {
-      "market": "US",
-      "title": "아시아 증시 하락, 이란 브렌트유 반등 보고서: 시장 마무리",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+      "market": "KR",
+      "title": "EU서 철회된 규제 사례까지 거론…공정위, 네이버·두나무 불허 타당성 도마",
+      "source": "네이버·더팩트",
+      "link": "https://n.news.naver.com/mnews/article/629/0000566981",
       "time": "12/31 13:28",
-      "ts": 1798691280.0,
-      "title_en": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap"
+      "ts": 1798691289.0
     },
     {
       "market": "KR",
@@ -15502,13 +15534,6 @@
     ],
     "KOSPI_FUT": [
       {
-        "t": "11/10",
-        "o": 820.7,
-        "h": 824.95,
-        "l": 802.95,
-        "c": 812.1
-      },
-      {
         "t": "11/11",
         "o": 803.2,
         "h": 838.2,
@@ -15752,6 +15777,13 @@
         "h": 789.45,
         "l": 780.3,
         "c": 785.45
+      },
+      {
+        "t": "12/31",
+        "o": 785.05,
+        "h": 789.45,
+        "l": 780.3,
+        "c": 785.45
       }
     ]
   },
@@ -15778,8 +15810,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 27770.5,
-        "chg_1d": -0.89
+        "price": 27721.0,
+        "chg_1d": -1.07
       }
     ],
     "high52": [
@@ -16093,7 +16125,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 15:47",
+      "time": "12.31(목) 16:17",
       "warning": [
         {
           "code": "331740",
@@ -16881,7 +16913,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 15:47"
+    "time": "12.31(목) 16:17"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -19293,5 +19325,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 15:47"
+  "updated": "12/31 16:17"
 }
