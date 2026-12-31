@@ -72,11 +72,11 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1332.55,
-      "chg_1d": 0.15,
-      "chg_5d": -0.05,
+      "price": 1333.17,
+      "chg_1d": 0.2,
+      "chg_5d": -0.01,
       "high_52w": 1587.7,
-      "dd_52w": -16.1
+      "dd_52w": -16.0
     },
     {
       "symbol": "ES=F",
@@ -2366,6 +2366,14 @@
   "news": [
     {
       "market": "KR",
+      "title": "中 \"美 반도체 규제, 기술 자립 계기\"…AI기업 국산칩 적용 확대",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtU3FQbm9aQkVOcFdHdmVFYVNTUFBjakFWTUJNVm9reVlJNVc1UlpvMTIzUUhJaFpONmc1dlA4Z3QtbUtYWXVycnd5TFJSZTdPZVNKdUFRV0drWmpmazZZRDNyTWFkdDg?oc=5",
+      "time": "12/31 10:40",
+      "ts": 1798681200.0
+    },
+    {
+      "market": "KR",
       "title": "'테슬라 너마저' 주가 14%↓'뚝'…스페이스X 상장 부담됐나",
       "source": "네이버·이코노미스트",
       "link": "https://n.news.naver.com/mnews/article/243/0000107773",
@@ -2799,6 +2807,15 @@
       "link": "https://n.news.naver.com/mnews/article/421/0009373800",
       "time": "12/31 06:00",
       "ts": 1798664400.0
+    },
+    {
+      "market": "US",
+      "title": "미국 증시는 연준 회의록에서 추가 금리 인상 암시 후 하락",
+      "source": "Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHhkUUJMeWFHMmRDbnNoS0dOdnFsRjBsXzNYV0k5U25QSFRqWmFBYXNrZTZIa0VKcDB2bkUxci14d0dKODQ5NnNaVk9QanBoQUFjOXRvaUw2eWRMVXNuUEhoajREZVpub1lKTmJwS1RtbkZuRkdNVk52ZW1zVTJ5Y2FWWi0?oc=5",
+      "time": "12/31 05:50",
+      "ts": 1798663805.0,
+      "title_en": "US stocks slip after Fed minutes hint at further interest rate rises"
     },
     {
       "market": "US",
@@ -15682,7 +15699,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 10:17",
+      "time": "12.31(목) 10:47",
       "warning": [
         {
           "code": "331740",
@@ -16470,7 +16487,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 10:18"
+    "time": "12.31(목) 10:47"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -18882,5 +18899,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 10:18"
+  "updated": "12/31 10:47"
 }
