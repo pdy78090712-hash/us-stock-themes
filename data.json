@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1332.77,
-      "chg_1d": 0.17,
-      "chg_5d": -0.04,
+      "price": 1332.55,
+      "chg_1d": 0.15,
+      "chg_5d": -0.05,
       "high_52w": 1587.7,
       "dd_52w": -16.1
     },
@@ -82,9 +82,9 @@
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7383.75,
-      "chg_1d": -0.78,
-      "chg_5d": -0.78,
+      "price": 7386.5,
+      "chg_1d": -0.74,
+      "chg_5d": -0.74,
       "high_52w": 7897.5,
       "dd_52w": -6.5
     },
@@ -92,19 +92,19 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27793.75,
-      "chg_1d": -1.24,
-      "chg_5d": -1.24,
+      "price": 27825.5,
+      "chg_1d": -1.13,
+      "chg_5d": -1.13,
       "high_52w": 31616.5,
-      "dd_52w": -12.1
+      "dd_52w": -12.0
     },
     {
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50280.0,
-      "chg_1d": -0.4,
-      "chg_5d": -0.4,
+      "price": 50252.0,
+      "chg_1d": -0.46,
+      "chg_5d": -0.46,
       "high_52w": 54884.0,
       "dd_52w": -8.4
     }
@@ -2366,6 +2366,22 @@
   "news": [
     {
       "market": "KR",
+      "title": "'테슬라 너마저' 주가 14%↓'뚝'…스페이스X 상장 부담됐나",
+      "source": "네이버·이코노미스트",
+      "link": "https://n.news.naver.com/mnews/article/243/0000107773",
+      "time": "12/31 10:03",
+      "ts": 1798678989.0
+    },
+    {
+      "market": "KR",
+      "title": "\"내가 왕년엔 9000이었는데\"…결국 제자리 찾아간 코스피",
+      "source": "네이버·뉴시스",
+      "link": "https://n.news.naver.com/mnews/article/003/0014416590",
+      "time": "12/31 09:45",
+      "ts": 1798677913.0
+    },
+    {
+      "market": "KR",
       "title": "동부건설, 하이닉스 반도체시설 수주… 3213억원 규모",
       "source": "뉴스핌",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjcjV6RmEzLUpUelpfMG9hOVVZNTlsa2gwMlJkdnZFTG11SjhmSWNmMktNRE5UdlExN2h2am14cXNZRjNUblo4SjUyaXBKa01jUmdrVWdHWDJNNWlR?oc=5",
@@ -2460,6 +2476,14 @@
       "link": "https://n.news.naver.com/mnews/article/215/0001278082",
       "time": "12/31 08:53",
       "ts": 1798674821.0
+    },
+    {
+      "market": "KR",
+      "title": "SK하이닉스 여주 행복AI스터디랩, 반년 새 참여자 1.9배",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIRFBfSDFDOTJrRDEtNkdRbWpxeFNqczRhRlM0SXJwT083SFdzRTdSUTllS3R3OHhXWE1nVWhsMnBwQWxWR2ZIYTY5aHhWUFlCdm82U05UQzJ2VTFq?oc=5",
+      "time": "12/31 08:48",
+      "ts": 1798674480.0
     },
     {
       "market": "KR",
@@ -15343,8 +15367,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 27793.75,
-        "chg_1d": -0.81
+        "price": 27825.5,
+        "chg_1d": -0.7
       }
     ],
     "high52": [
@@ -15658,7 +15682,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 09:47",
+      "time": "12.31(목) 10:17",
       "warning": [
         {
           "code": "331740",
@@ -16446,7 +16470,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 09:47"
+    "time": "12.31(목) 10:18"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -18858,5 +18882,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 09:47"
+  "updated": "12/31 10:18"
 }
