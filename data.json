@@ -72,19 +72,19 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1329.87,
-      "chg_1d": -0.05,
-      "chg_5d": -0.25,
+      "price": 1328.18,
+      "chg_1d": -0.18,
+      "chg_5d": -0.38,
       "high_52w": 1587.7,
-      "dd_52w": -16.2
+      "dd_52w": -16.3
     },
     {
       "symbol": "ES=F",
       "name": "🇺🇸 S&P500 미니선물",
       "market": "US",
-      "price": 7380.0,
-      "chg_1d": -0.83,
-      "chg_5d": -0.83,
+      "price": 7377.5,
+      "chg_1d": -1.37,
+      "chg_5d": -1.37,
       "high_52w": 7897.5,
       "dd_52w": -6.6
     },
@@ -92,9 +92,9 @@
       "symbol": "NQ=F",
       "name": "🇺🇸 나스닥100 미니선물",
       "market": "US",
-      "price": 27827.25,
-      "chg_1d": -1.12,
-      "chg_5d": -1.12,
+      "price": 27813.5,
+      "chg_1d": -1.32,
+      "chg_5d": -1.32,
       "high_52w": 31616.5,
       "dd_52w": -12.0
     },
@@ -102,9 +102,9 @@
       "symbol": "YM=F",
       "name": "🇺🇸 다우 미니선물",
       "market": "US",
-      "price": 50178.0,
-      "chg_1d": -0.61,
-      "chg_5d": -0.61,
+      "price": 50152.0,
+      "chg_1d": -1.35,
+      "chg_5d": -1.35,
       "high_52w": 54884.0,
       "dd_52w": -8.6
     }
@@ -2366,6 +2366,39 @@
   "news": [
     {
       "market": "KR",
+      "title": "中 비트코인 채굴기 제조·판매 금지 추진…비트코인 호재되나",
+      "source": "네이버·매일경제",
+      "link": "https://n.news.naver.com/mnews/article/009/0005785264",
+      "time": "12/31 14:05",
+      "ts": 1798693509.0
+    },
+    {
+      "market": "KR",
+      "title": "지수보다 '반도체 3배' 더 담았다⋯서학개미 SOXL에 '5조' 뭉칫돈",
+      "source": "네이버·아이뉴스24",
+      "link": "https://n.news.naver.com/mnews/article/031/0001088626",
+      "time": "12/31 14:01",
+      "ts": 1798693268.0
+    },
+    {
+      "market": "KR",
+      "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qVUtVUXVXelBscXZCWVk2TGktQTJFMkR1YlVjU3lza2QtV2FRMEg5a3g2ZWlFN3Nzc19kYTVNVW53UzYzVmtnRkl1RW1MSk1fQUE?oc=5",
+      "time": "12/31 13:44",
+      "ts": 1798692267.0
+    },
+    {
+      "market": "US",
+      "title": "아시아 증시 하락, 이란 브렌트유 반등 보고서: 시장 마무리",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+      "time": "12/31 13:28",
+      "ts": 1798691280.0,
+      "title_en": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap"
+    },
+    {
+      "market": "KR",
       "title": "폐장 앞두고 일주일 만에 3.3조 몰린 이곳...머니마켓액티브 ETF",
       "source": "네이버·이데일리",
       "link": "https://n.news.naver.com/mnews/article/018/0006433318",
@@ -2419,6 +2452,14 @@
       "link": "https://t.me/YeouidoStory2/121894",
       "time": "12/31 12:44",
       "ts": 1798688657.0
+    },
+    {
+      "market": "KR",
+      "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
+      "source": "네이버·매일경제",
+      "link": "https://n.news.naver.com/mnews/article/009/0005785228",
+      "time": "12/31 12:44",
+      "ts": 1798688650.0
     },
     {
       "market": "KR",
@@ -2648,7 +2689,7 @@
     },
     {
       "market": "US",
-      "title": "AI 불확실성 확대에 미국 증시 하락",
+      "title": "AI 불확실성 증가로 주식 하락",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
       "time": "12/31 09:03",
@@ -2657,7 +2698,7 @@
     },
     {
       "market": "US",
-      "title": "AI 불확실성 증가로 주식 하락",
+      "title": "AI 불확실성 확대에 미국 증시 하락",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
       "time": "12/31 09:03",
@@ -2923,7 +2964,7 @@
     },
     {
       "market": "US",
-      "title": "오늘 미국 증시: 연준 2027년 추가 금리 인상 시사에 다우·S&P 500 하락",
+      "title": "오늘 미국 주식 시장: 연준이 2027년에 추가 금리 인상을 신호하면서 다우존스와 S&P 500이 하락했습니다.",
       "source": "Beinsure",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5",
       "time": "12/31 06:23",
@@ -2932,7 +2973,7 @@
     },
     {
       "market": "US",
-      "title": "오늘 미국 주식 시장: 연준이 2027년에 추가 금리 인상을 신호하면서 다우존스와 S&P 500이 하락했습니다.",
+      "title": "오늘 미국 증시: 연준 2027년 추가 금리 인상 시사에 다우·S&P 500 하락",
       "source": "Beinsure",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5",
       "time": "12/31 06:23",
@@ -2950,7 +2991,7 @@
     },
     {
       "market": "US",
-      "title": "연준 의사록 대기 속 연말 장세 관망 [시장 마감]",
+      "title": "Fed 회의록이 다가옴에 따라 주식은 연말을 향해 표류합니다: 시장이 마무리됩니다",
       "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
       "time": "12/31 06:13",
@@ -2959,7 +3000,7 @@
     },
     {
       "market": "US",
-      "title": "Fed 회의록이 다가옴에 따라 주식은 연말을 향해 표류합니다: 시장이 마무리됩니다",
+      "title": "연준 의사록 대기 속 연말 장세 관망 [시장 마감]",
       "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
       "time": "12/31 06:13",
@@ -3108,7 +3149,7 @@
     },
     {
       "market": "US",
-      "title": "2026년 연말·2027년 신정 미국 증시 개장·휴장 시간 안내",
+      "title": "2027년 섣달 그믐날 및 설날 주식 시장 시간",
       "source": "The Palm Beach Post",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2JrblBYMDBfSzBibC1GaF9TemQ0RUZ3QzcxR1BaNGFaWkpzZjZ2R1NOaHliN0YyZ3BQcGdEWWZKYU8xY3FBclA1Uk9QYXBWZ0pXaHYwMmZacDdOZEhnX2g3WU9WQVJpYl9tRTVYYU5QQVFGMldGRjFNejBIUFA0YUU4ZmZsM3EtQTI4RzVjOU4yTWtKdExMYVBtV1NKcG1NMVd3TWtYSQ?oc=5",
       "time": "12/31 04:18",
@@ -3117,7 +3158,7 @@
     },
     {
       "market": "US",
-      "title": "2027년 섣달 그믐날 및 설날 주식 시장 시간",
+      "title": "2026년 연말·2027년 신정 미국 증시 개장·휴장 시간 안내",
       "source": "The Palm Beach Post",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2JrblBYMDBfSzBibC1GaF9TemQ0RUZ3QzcxR1BaNGFaWkpzZjZ2R1NOaHliN0YyZ3BQcGdEWWZKYU8xY3FBclA1Uk9QYXBWZ0pXaHYwMmZacDdOZEhnX2g3WU9WQVJpYl9tRTVYYU5QQVFGMldGRjFNejBIUFA0YUU4ZmZsM3EtQTI4RzVjOU4yTWtKdExMYVBtV1NKcG1NMVd3TWtYSQ?oc=5",
       "time": "12/31 04:18",
@@ -3184,7 +3225,7 @@
     },
     {
       "market": "US",
-      "title": "오늘 미국 증시: 연준 의사록 소화 속 S&P 500 선물 소폭 상승",
+      "title": "오늘 미국 주식 시장: 트레이더들이 Fed 회의록을 분석함에 따라 S&P 500 선물이 상승했습니다.",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGFKdlpUdmNodldjejlCUWVlN3YzTmZ1aF83c0VfSVI5RC1GVnFsQ3RMNjk4Q0VvOERGYnktZGl1WHVvSWtETGctMmF3WVlXbTZWcTF4ci1MUjdCNnBsVFBjTUlqUWV5LXV4ZWpjRllQbmlJZlFPV25BRXZ5U1lYMDlNY3JoMDQwY19Lcm90ck1wUQ?oc=5",
       "time": "12/30 22:09",
@@ -3193,7 +3234,7 @@
     },
     {
       "market": "US",
-      "title": "오늘 미국 주식 시장: 트레이더들이 Fed 회의록을 분석함에 따라 S&P 500 선물이 상승했습니다.",
+      "title": "오늘 미국 증시: 연준 의사록 소화 속 S&P 500 선물 소폭 상승",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGFKdlpUdmNodldjejlCUWVlN3YzTmZ1aF83c0VfSVI5RC1GVnFsQ3RMNjk4Q0VvOERGYnktZGl1WHVvSWtETGctMmF3WVlXbTZWcTF4ci1MUjdCNnBsVFBjTUlqUWV5LXV4ZWpjRllQbmlJZlFPV25BRXZ5U1lYMDlNY3JoMDQwY19Lcm90ck1wUQ?oc=5",
       "time": "12/30 22:09",
@@ -15664,8 +15705,8 @@
       {
         "key": "NQ=F",
         "name": "나스닥 선물",
-        "price": 27827.25,
-        "chg_1d": -0.69
+        "price": 27813.5,
+        "chg_1d": -0.74
       }
     ],
     "high52": [
@@ -15979,7 +16020,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 13:47",
+      "time": "12.31(목) 14:17",
       "warning": [
         {
           "code": "331740",
@@ -16767,7 +16808,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 13:47"
+    "time": "12.31(목) 14:17"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -19179,5 +19220,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 13:47"
+  "updated": "12/31 14:17"
 }
