@@ -72,9 +72,9 @@
       "symbol": "KRW=X",
       "name": "원/달러",
       "market": "US",
-      "price": 1331.8,
-      "chg_1d": 0.09,
-      "chg_5d": -0.11,
+      "price": 1332.77,
+      "chg_1d": 0.17,
+      "chg_5d": -0.04,
       "high_52w": 1587.7,
       "dd_52w": -16.1
     },
@@ -2366,11 +2366,51 @@
   "news": [
     {
       "market": "KR",
+      "title": "동부건설, 하이닉스 반도체시설 수주… 3213억원 규모",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjcjV6RmEzLUpUelpfMG9hOVVZNTlsa2gwMlJkdnZFTG11SjhmSWNmMktNRE5UdlExN2h2am14cXNZRjNUblo4SjUyaXBKa01jUmdrVWdHWDJNNWlR?oc=5",
+      "time": "12/31 09:32",
+      "ts": 1798677120.0
+    },
+    {
+      "market": "KR",
       "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
       "source": "디일렉",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GdF9sbTR3NXRtSGR3Yi1PNUZacE9UbEQtVFROd2NNQTljYU1KdWRyS0dwa1VPNUxfb0pRQlVhaHZCTUVTVzdwa2pWQWdCa3FGZWI5V1Y0dXpTZU9VM3Q0Mnp1SVpFdw?oc=5",
       "time": "12/31 09:14",
       "ts": 1798676053.0
+    },
+    {
+      "market": "KR",
+      "title": "'이번 겨울 별로 안 춥더니…' 뜻밖의 '수익률 대박' 터졌다 [종목+]",
+      "source": "네이버·한국경제",
+      "link": "https://n.news.naver.com/mnews/article/015/0005371753",
+      "time": "12/31 09:09",
+      "ts": 1798675752.0
+    },
+    {
+      "market": "KR",
+      "title": "외국인 순매도·사이드카·서킷브레이커…역대급 롤러코스피 만들었다[숫자로 본 2026 코스피]",
+      "source": "네이버·아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005862903",
+      "time": "12/31 09:07",
+      "ts": 1798675657.0
+    },
+    {
+      "market": "KR",
+      "title": "'삼전서 2억원 수익'에도 개미 눈물…김구라 \"팔아야 내 돈\" 일침",
+      "source": "네이버·이코노미스트",
+      "link": "https://n.news.naver.com/mnews/article/243/0000107765",
+      "time": "12/31 09:06",
+      "ts": 1798675569.0
+    },
+    {
+      "market": "KR",
+      "title": "삼전닉스가 띄우고 끌어내렸다…요동친 올해 코스피",
+      "source": "네이버·이데일리",
+      "link": "https://n.news.naver.com/mnews/article/018/0006433149",
+      "time": "12/31 09:05",
+      "ts": 1798675509.0
     },
     {
       "market": "KR",
@@ -2388,6 +2428,14 @@
       "time": "12/31 09:03",
       "ts": 1798675380.0,
       "title_en": "Stocks drop as AI uncertainty mounts"
+    },
+    {
+      "market": "KR",
+      "title": "의무공개매수법 공백기에 또 불거진 '경영권 프리미엄' 논란",
+      "source": "네이버·비즈워치",
+      "link": "https://n.news.naver.com/mnews/article/648/0000053916",
+      "time": "12/31 09:00",
+      "ts": 1798675211.0
     },
     {
       "market": "KR",
@@ -2548,6 +2596,15 @@
       "link": "https://n.news.naver.com/mnews/article/119/0003172630",
       "time": "12/31 07:08",
       "ts": 1798668493.0
+    },
+    {
+      "market": "US",
+      "title": "세계 주식은 매파적인 Fed 회의록, 석유 하락 이후에도 하락세를 유지합니다.",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+      "time": "12/31 07:04",
+      "ts": 1798668296.0,
+      "title_en": "World shares stay down after hawkish Fed minutes, oil drops"
     },
     {
       "market": "KR",
@@ -15010,13 +15067,6 @@
     ],
     "KOSPI_FUT": [
       {
-        "t": "11/10",
-        "o": 820.7,
-        "h": 824.95,
-        "l": 802.95,
-        "c": 812.1
-      },
-      {
         "t": "11/11",
         "o": 803.2,
         "h": 838.2,
@@ -15256,6 +15306,13 @@
       },
       {
         "t": "12/30",
+        "o": 785.05,
+        "h": 789.45,
+        "l": 780.3,
+        "c": 785.45
+      },
+      {
+        "t": "12/31",
         "o": 785.05,
         "h": 789.45,
         "l": 780.3,
@@ -15601,7 +15658,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "12.31(목) 09:17",
+      "time": "12.31(목) 09:47",
       "warning": [
         {
           "code": "331740",
@@ -16389,7 +16446,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "12.31(목) 09:17"
+    "time": "12.31(목) 09:47"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -18801,5 +18858,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "12/31 09:17"
+  "updated": "12/31 09:47"
 }
