@@ -1,5 +1,21 @@
 [
   {
+    "title": "중국, 미국의 중국산 자동차 판매 금지에 보복 예고",
+    "time": "01/01 19:42",
+    "ts": 1798800120,
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news"
+  },
+  {
+    "title": "트럼프, 이란 추가 공습 우려 속 \"임박한 건 없어\"",
+    "time": "01/01 19:38",
+    "ts": 1798799880,
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news"
+  },
+  {
     "title": "오픈AI·앤트로픽·메타, AI 안전성 점검할 독립 기관 선임",
     "time": "01/01 08:47",
     "market": "US",
@@ -102,21 +118,5 @@
     "source": "세이브티커·SAVE PICK",
     "url": "https://www.saveticker.com/news?label_group=2",
     "ts": 1798705500
-  },
-  {
-    "title": "미 10년물 국채금리, 2001년 이후 처음 5% 웃돌며 한 해 마감 전망",
-    "time": "12/31 17:21",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2",
-    "ts": 1798705260
-  },
-  {
-    "title": "미 상원 예산위원장, “미국, 결국 부채 위기 맞을 가능성 커”",
-    "time": "12/31 17:07",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2",
-    "ts": 1798704420
   }
 ]
