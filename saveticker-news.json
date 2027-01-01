@@ -1,5 +1,37 @@
 [
   {
+    "title": "경제학자들 “올해 AI발 대규모 일자리 감소 없을 것”",
+    "time": "01/01 20:13",
+    "ts": 1798801980,
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news"
+  },
+  {
+    "title": "구버전 아이폰 3대 중 1대 해킹 위험…사이트 접속만으로 감염 가능성",
+    "time": "01/01 20:07",
+    "ts": 1798801620,
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news"
+  },
+  {
+    "title": "월가가 주목하는 2027년 리스크, AI 혼란부터 부채 위기까지",
+    "time": "01/01 20:00",
+    "ts": 1798801200,
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news"
+  },
+  {
+    "title": "앤트로픽 “2년 치 이용자 데이터, 외부 업체에 의도치 않게 전송”",
+    "time": "01/01 19:49",
+    "ts": 1798800540,
+    "market": "US",
+    "source": "세이브티커·SAVE PICK",
+    "url": "https://www.saveticker.com/news"
+  },
+  {
     "title": "중국, 미국의 중국산 자동차 판매 금지에 보복 예고",
     "time": "01/01 19:42",
     "ts": 1798800120,
@@ -86,37 +118,5 @@
     "source": "세이브티커·SAVE PICK",
     "url": "https://www.saveticker.com/news?label_group=2",
     "ts": 1798717920
-  },
-  {
-    "title": "중국, CFETS 위안화 지수 비중 조정…달러 낮추고 유로 높여",
-    "time": "12/31 19:35",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2",
-    "ts": 1798713300
-  },
-  {
-    "title": "(카더라) 이스라엘, 이란 공습 재개 가능성 속 안보 내각 소집",
-    "time": "12/31 18:36",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2",
-    "ts": 1798709760
-  },
-  {
-    "title": "암호화폐 주요 소식 [12/31 00시~12/31 18시]",
-    "time": "12/31 18:15",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2",
-    "ts": 1798708500
-  },
-  {
-    "title": "유가, 미국의 이란 추가 공습 검토 보도에 급등",
-    "time": "12/31 17:25",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "url": "https://www.saveticker.com/news?label_group=2",
-    "ts": 1798705500
   }
 ]
