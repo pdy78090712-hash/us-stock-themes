@@ -2365,6 +2365,22 @@
   ],
   "news": [
     {
+      "title": "이란 외무장관 “모즈타바 하메네이 생존…호르무즈 해협 봉쇄”",
+      "source": "세이브티커·SAVE PICK",
+      "time": "01/02 22:31",
+      "market": "US",
+      "ts": 1798896660,
+      "url": "https://www.saveticker.com/news"
+    },
+    {
+      "market": "KR",
+      "title": "곽노정 SK하이닉스 대표 \"현실 직시하고 긴장의 끈 조여야\"",
+      "source": "디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yTGZLRUQ3ck5FTi1zUi03cTlNY0JaOFhCQ3Ziel9zUGJsMUVETWZxMG1OSkNuZUpNWEgyNW12LWt2YlpuTjhib3kwcHQwVlMzUHR5X2o1Nk9zOHF0eVBtSkRZaFluQQ?oc=5",
+      "time": "01/02 22:16",
+      "ts": 1798895816.0
+    },
+    {
       "title": "[종합] 중동 전쟁 다시 격화…미군, 호르무즈 해협 선박 보호 지원 중단",
       "source": "세이브티커·SAVE PICK",
       "time": "01/02 22:06",
@@ -18689,7 +18705,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "01.02(토) 22:17",
+      "time": "01.02(토) 22:47",
       "warning": [
         {
           "code": "331740",
@@ -19477,7 +19493,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "01.02(토) 22:17"
+    "time": "01.02(토) 22:47"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -21889,5 +21905,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "01/02 22:17"
+  "updated": "01/02 22:47"
 }
