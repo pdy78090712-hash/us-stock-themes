@@ -474,8 +474,8 @@
           "price": 29600.0,
           "chg_1d": -0.17,
           "chg_5d": -0.5,
-          "high_52w": 50200.0,
-          "dd_52w": -41.0,
+          "high_52w": 48150.0,
+          "dd_52w": -38.5,
           "market": "KR"
         },
         {
@@ -1874,8 +1874,8 @@
           "price": 97000.0,
           "chg_1d": 6.48,
           "chg_5d": 6.48,
-          "high_52w": 140400.0,
-          "dd_52w": -30.9,
+          "high_52w": 134700.0,
+          "dd_52w": -28.0,
           "market": "KR"
         },
         {
@@ -2269,8 +2269,8 @@
           "price": 389.99,
           "chg_1d": 0.63,
           "chg_5d": -1.02,
-          "high_52w": 458.34,
-          "dd_52w": -14.9,
+          "high_52w": 457.55,
+          "dd_52w": -14.8,
           "market": "US"
         },
         {
@@ -2364,6 +2364,14 @@
     }
   ],
   "news": [
+    {
+      "market": "KR",
+      "title": "“혜택도 없는데 뭐하러 담나요”…8분의 1 토막, 부모들 등돌린 어린이펀드",
+      "source": "네이버·매일경제",
+      "link": "https://n.news.naver.com/mnews/article/009/0005785977",
+      "time": "01/02 21:15",
+      "ts": 1798892110.0
+    },
     {
       "market": "KR",
       "title": "작년에만 100척 넘게 인천 들어온 크루즈…\"서울 안 가도 볼거리 많아요\"",
@@ -2936,7 +2944,7 @@
     },
     {
       "market": "US",
-      "title": "이란 전쟁 재점화…2027년 증시 출발 험난",
+      "title": "이란 전쟁이 재점화됩니다. 시장은 2027년부터 험난한 출발을 앞두고 있습니다.",
       "source": "Barron's",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5",
       "time": "01/02 09:38",
@@ -3138,7 +3146,7 @@
     },
     {
       "market": "KR",
-      "title": "“인류가 지능을 남길 리 없다”…반도체 고점론에 반기 든 사장님 [이광식의 칩코노미]",
+      "title": "\"인류가 지능을 남길 리 없다\"…반도체 고점론에 반기 든 사장님 [이광식의 칩코노미]",
       "source": "한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82RmRSMGtzZ3E5ZFN5WHdlRTdzMGxlbXpsMjhvV0xLc2lVdTJGelFlclpqcWZMWXRBZkphY3dCRElyaUpKNGRLQjBoZ0xDdWp2MjBnaVBzUmNFdw?oc=5",
       "time": "01/02 07:00",
@@ -3217,6 +3225,15 @@
       "url": "https://www.saveticker.com/news"
     },
     {
+      "market": "US",
+      "title": "오늘 주식시장이 열리나요? 2027년 설날 거래시간 및 재개장",
+      "source": "AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5",
+      "time": "01/02 01:45",
+      "ts": 1798821938.0,
+      "title_en": "Is the stock market open today? New Year's Day 2027 trading hours and reopening"
+    },
+    {
       "market": "KR",
       "title": "신수정 북구청장, AI·반도체 산업 육성…5대 주권도시 추진",
       "source": "매일일보",
@@ -3247,6 +3264,15 @@
       "link": "https://t.me/YeouidoStory2/121916",
       "time": "01/01 23:48",
       "ts": 1798814894.0
+    },
+    {
+      "market": "US",
+      "title": "주식 시장은 2027년으로 향하는 드문 경고를 보내고 있습니다. 역사가 말하는 다음은 일어날 수 있는 일입니다.",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX2F5Q3NuUVBsb3hCZ3pyRE1zSVIxRU91RE4tUjRKWlBYMmY2MnZINXRjelhCaTlRVTV5STFiZ0FWd3B3T0ZQVGVHcDFzYUVKdjRKbjFrRXhqVGdoN0w1VWY3RXRXaWtYd2ZkNlZ4SzFmRi1YWGh5alIxM3M5MGFjS2VZbUduczlLdDdTSzRSNVpDR1o1ZTdQMTduc0JmTkd2OVFXdkFJOF95NTZITTdKVVlReGVBRk90cnhKUnZFU1UzSmU0XzJEeGZPUFRiQkstbFdlMERQcWNWZkZldEd3Qg?oc=5",
+      "time": "01/01 22:20",
+      "ts": 1798809602.0,
+      "title_en": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next."
     },
     {
       "market": "KR",
@@ -3295,6 +3321,15 @@
       "link": "https://t.me/YeouidoStory2/121914",
       "time": "01/01 20:52",
       "ts": 1798804372.0
+    },
+    {
+      "market": "US",
+      "title": "2027년 주식시장 예측 10가지",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83LUpYUmVBekxBSjVLZEFkcmpHejhsSG1iaG1zb3hYZnlYclZsN1pnTTh2RUtVTWp0QmVkTjdPUDZKMUlwLXJVS0NkQjhmVTFyQVRQS0FUdnNQZFIyWlFNQzdrdGFONFVjLTJnc2hsekw5Zw?oc=5",
+      "time": "01/01 20:51",
+      "ts": 1798804260.0,
+      "title_en": "10 Stock Market Predictions for 2027"
     },
     {
       "title": "중국, 첫 AI 종합 규제법 초안 공개…“항상 인간 통제 아래 둬야”",
@@ -4369,6 +4404,15 @@
       "time": "01/01 05:09",
       "ts": 1798747740.0,
       "title_en": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran"
+    },
+    {
+      "market": "US",
+      "title": "2027년 투자 전망: 향후 6개월간 주식 시장 전망 - US News",
+      "source": "Money",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVG5DUW56S0xlWmpKa0UxNHJfdlNsN0piNmswbFNfQ051QXJXTkN4cm5sN2NQazluejdpTEl5YVJqR2l5eHpjeVRxT29EYjNXNkZQY19ieXZsYlBCdy1reXNhYjEyYlhEU05nMTBDbXc1bEJaMHc?oc=5",
+      "time": "01/01 04:54",
+      "ts": 1798746840.0,
+      "title_en": "Investment Outlook 2027: Stock Market Forecast for the Next 6 Months - U.S. News"
     },
     {
       "market": "KR",
@@ -14287,14 +14331,6 @@
       "time": "12/27 01:25",
       "ts": 1798302349.0,
       "title_en": "Is the stock market open today, December 26? No, it reopens Monday; New Year's hours explained"
-    },
-    {
-      "market": "KR",
-      "title": "12월 24일 차트바닥에서 평소대비 거래랑 20,131% 터진 동일제강 기업분석 리포트 왜 터졌는지 나오는건 아니고..",
-      "source": "텔레그램·여의도스토리",
-      "link": "https://t.me/YeouidoStory2/121601",
-      "time": "12/26 20:54",
-      "ts": 1798286044.0
     }
   ],
   "cafe_digest": {
@@ -18645,7 +18681,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "01.02(토) 20:17",
+      "time": "01.02(토) 21:47",
       "warning": [
         {
           "code": "331740",
@@ -19433,7 +19469,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "01.02(토) 20:17"
+    "time": "01.02(토) 21:47"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -21845,5 +21881,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "01/02 20:17"
+  "updated": "01/02 21:47"
 }
