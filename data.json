@@ -2365,6 +2365,22 @@
   ],
   "news": [
     {
+      "title": "테슬라 4분기 인도량 511,037 대 (예상: 481,925 대)",
+      "source": "세이브티커·SAVE PICK",
+      "time": "01/02 23:02",
+      "market": "US",
+      "ts": 1798898520,
+      "url": "https://www.saveticker.com/news"
+    },
+    {
+      "title": "📌2027년 1월 1주 차 주요 일정",
+      "source": "세이브티커·SAVE PICK",
+      "time": "01/02 22:49",
+      "market": "US",
+      "ts": 1798897740,
+      "url": "https://www.saveticker.com/news"
+    },
+    {
       "title": "이란 외무장관 “모즈타바 하메네이 생존…호르무즈 해협 봉쇄”",
       "source": "세이브티커·SAVE PICK",
       "time": "01/02 22:31",
@@ -2395,6 +2411,15 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005785977",
       "time": "01/02 21:15",
       "ts": 1798892110.0
+    },
+    {
+      "market": "US",
+      "title": "트럼프의 이란 전쟁 재확대는 투자자들이 향후 2년 동안 어떻게 행동해야 하는지를 바꿀 수 있다",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUTFJRk03UVoydTdHVHVudWx0QlF2VTd4QlZ1UDR6NlBqUFhNOVJ5T19MeXN5SW50VWJhdWtjMUtEVEMtRk9qY21qTl9YckNGeFJMNnhMZmtTbjU2bVZGaDRuLU1PNV9neTdtNWRkZE14eXVsd0pDMlg4ZEd1MTRsZ254VFhqWTIxbzdhZmYxVkdVcm4wMXhMQU5qeHptVmxpaWhUOFUyLXRNeTdtZHpUWVpCMjF0ZWVES2NocUdqT0ZITkdsbG0yM0o2VWptVjVJRGlXWmVidmxzcDZMYnBYUFVIUXBTcXc?oc=5",
+      "time": "01/02 20:44",
+      "ts": 1798890297.0,
+      "title_en": "Trump's re-escalation of the Iran war could change how investors need to play the next two years"
     },
     {
       "market": "KR",
@@ -18705,7 +18730,7 @@
     "market_alerts": {
       "as_of": "2026-12-30",
       "source": "한국거래소(KRX) 정보데이터시스템 · 네이버 금융 일봉",
-      "time": "01.02(토) 22:47",
+      "time": "01.02(토) 23:17",
       "warning": [
         {
           "code": "331740",
@@ -19493,7 +19518,7 @@
       "note": "해제 가까운 순 · 투자경고·위험은 판정일 종가가 해제 기준가 미만이면 다음 거래일 해제 · 단기과열은 마지막 날 종가가 연장 기준가 이상이면 3일 연장 · 날짜와 기준가는 직접 계산한 값이라 거래소 발표와 다를 수 있음",
       "krx_refreshed": false
     },
-    "time": "01.02(토) 22:47"
+    "time": "01.02(토) 23:17"
   },
   "closingReports": {
     "updated": "2026-12-30T20:06:05+09:00",
@@ -21905,5 +21930,5 @@
       "tag": "나주다"
     }
   ],
-  "updated": "01/02 22:47"
+  "updated": "01/02 23:17"
 }
