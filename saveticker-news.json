@@ -1,5 +1,13 @@
 [
   {
+    "title": "이스라엘, 이란 나탄즈 핵시설 공격 중",
+    "source": "세이브티커·SAVE PICK",
+    "time": "01/02 20:11",
+    "market": "US",
+    "ts": 1798888260,
+    "url": "https://www.saveticker.com/news"
+  },
+  {
     "title": "백악관, 이란 관련 기밀문건 공개",
     "time": "01/02 14:21",
     "market": "US",
@@ -96,12 +104,5 @@
     "market": "US",
     "source": "세이브티커·SAVE PICK",
     "ts": 1798851780
-  },
-  {
-    "title": "미국·이스라엘, 이란 공격 재개…이란도 중동 미군기지 보복 공격",
-    "time": "01/02 09:52",
-    "market": "US",
-    "source": "세이브티커·SAVE PICK",
-    "ts": 1798851120
   }
 ]
